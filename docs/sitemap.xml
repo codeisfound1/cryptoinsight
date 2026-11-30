@@ -2,9 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://cryptohieu.com/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://cryptohieu.com/#diem-tin-crypto-30112026-luc-1331-tong-quan-thi-truong-va-cac-su-kien-trong-diem</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796020314/cryptohieuqua/posts/diem-tin-crypto-30112026-luc-1331-tong-quan-thi-truong-va-cac-su-kien-trong-diem.jpg</image:loc>
+      <image:title>Điểm tin crypto 30/11/2026 lúc 13:31: Tổng quan thị trường và các sự kiện trọng điểm</image:title>
+      <image:caption>Điểm tin crypto 30/11/2026 lúc 13:31: Tổng quan thị trường và các sự kiện trọng điểm</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://cryptohieu.com/#diem-tin-crypto-29112026-luc-0235-tong-hop-10-tin-quan-trong-va-phan-tich-tac-do</loc>
