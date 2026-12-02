@@ -2,9 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://cryptohieu.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://cryptohieu.com/#diem-tin-crypto-02122026-luc-1632-cac-xu-huong-rut-von-etf-quy-dinh-token-va-hoa</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796203934/cryptohieuqua/posts/diem-tin-crypto-02122026-luc-1632-cac-xu-huong-rut-von-etf-quy-dinh-token-va-hoa.jpg</image:loc>
+      <image:title>Điểm tin crypto 02/12/2026 lúc 16:32: Các xu hướng rút vốn ETF, quy định token và hoạt động hack</image:title>
+      <image:caption>Điểm tin crypto 02/12/2026 lúc 16:32: Các xu hướng rút vốn ETF, quy định token và hoạt động hack</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://cryptohieu.com/#diem-tin-crypto-01122026-luc-2135-cac-su-kien-trong-tam-anh-huong-toi-bitcoin-de</loc>
