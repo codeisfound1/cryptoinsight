@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1796242909812",
+      "title": "Điểm tin crypto 02/12/2026 lúc 03:21: An ninh quốc gia, quy định thuế và áp lực thị trường",
+      "summary": "NSA thúc đẩy chuyển đổi sang mật mã hậu lượng tử, Bitcoin có thể rơi tới 50.000 USD, trong khi Hàn Quốc hoãn thuế crypto đến 2029; các diễn biến này tạo áp lực lên nhà đầu tư Việt Nam về rủi ro an ninh và chính sách thuế.",
+      "content": "<p>Thị trường tiền mã hoá ngày 02/12/2026 chứng kiến một loạt tin tức đa chiều, từ an ninh quốc gia, quy định thuế, đến các động thái của các công ty lớn. Các sự kiện này không chỉ ảnh hưởng tới giá Bitcoin và các đồng altcoin mà còn tạo ra những xu hướng mới cho nhà đầu tư Việt Nam, nhất là trong bối cảnh nền kinh tế đang chuyển sang số hoá nhanh chóng.</p><h2>1. NSA kêu gọi chuyển đổi nhanh sang mật mã hậu lượng tử</h2><p>The NSA (Cơ quan An ninh Quốc gia Mỹ) vừa khẩn cấp các hệ thống an ninh quốc gia chuyển sang <strong>post‑quantum cryptography</strong> (mật mã hậu lượng tử) và chuẩn CNSA 2.0, sau khi nghiên cứu lưới (lattice) của Anthropic cho thấy các thuật toán hiện tại có thể bị phá vỡ bởi máy tính lượng tử. Điều này đặt ra câu hỏi về độ an toàn của các ví và sàn giao dịch hiện đang dùng các thuật toán RSA/ECC truyền thống. Đối với nhà đầu tư Việt Nam, việc theo dõi các dự án chuyển đổi sang các thuật toán mới (ví dụ: Dilithium, Falcon) là cần thiết để tránh rủi ro mất tài sản do tấn công mạng.</p><h2>2. CryptoQuant dự báo Bitcoin có thể tụt về 50.000 USD</h2><p>The Block đưa tin CryptoQuant cảnh báo rằng nếu nhu cầu mua Bitcoin tiếp tục yếu, giá có thể giảm tới mức 50.000 USD, với mức hỗ trợ chính ở 53.000 USD. Dữ liệu on‑chain cho thấy lượng giao dịch lớn đang chuyển sang các ví lạnh, dấu hiệu giảm thanh khoản. Nhà đầu tư Việt Nam nên cân nhắc giảm vị thế rủi ro cao, đồng thời theo dõi các chỉ báo như <em>hashrate</em> và <em>mempool</em> để đánh giá sức mạnh mạng lưới.</p><h2>3. Hàn Quốc hoãn thuế crypto đến 2029</h2><p>Quốc hội Hàn Quốc đã thông qua dự luật hoãn thuế 22% đối với lợi nhuận crypto đến năm 2029 và cho phép bù trừ lỗ trong vòng ba năm. Đây là lần thứ tư hoãn thuế, phản ánh áp lực từ cộng đồng và doanh nghiệp. Đối với thị trường châu Á, quyết định này tạo ra một môi trường đầu tư hấp dẫn hơn, có thể kéo dòng vốn vào các sàn giao dịch châu Á, trong đó có các sàn Việt Nam.</p><h2>4. Metaplanet mở rộng sang Mỹ với Superplanet trên Nasdaq</h2><p>Metaplanet, công ty quản lý quỹ Bitcoin, sẽ niêm yết con công ty con Superplanet trên Nasdaq (ticker SUPA) và sở hữu khoảng 130 triệu USD Bitcoin. Sự kiện này cho thấy sự chấp nhận ngày càng tăng của các tổ chức tài chính truyền thống đối với Bitcoin như một tài sản dự trữ. Các nhà đầu tư Việt Nam có thể xem xét các sản phẩm ETF hoặc quỹ tương tự để tiếp cận Bitcoin mà không cần tự quản lý ví.</p><h2>5. FalconX cân nhắc tăng vốn trước IPO Mỹ</h2><p>Crypto prime broker FalconX đang xem xét việc huy động vốn mới trước khi lên sàn chứng khoán Mỹ. Việc này cho thấy nhu cầu tăng cường thanh khoản và dịch vụ cho các nhà giao dịch chuyên nghiệp. Nếu FalconX thành công, nó có thể cung cấp nhiều cặp giao dịch hơn, giảm spread và cải thiện trải nghiệm cho nhà đầu tư Việt Nam khi sử dụng các sàn quốc tế.</p><h2>6. B2C2 nhận BitLicense cho giao dịch OTC tại New York</h2><p>B2C2 đã được cấp BitLicense, cho phép cung cấp dịch vụ giao dịch OTC (over‑the‑counter) cho các tổ chức tại New York. Điều này mở rộng mạng lưới thanh khoản và tạo điều kiện cho các nhà đầu tư tổ chức mua bán khối lượng lớn mà không gây biến động giá. Các nhà đầu tư Việt Nam có thể tận dụng dịch vụ này thông qua các đối tác địa phương để thực hiện giao dịch khối lượng lớn một cách an toàn.</p><h2>7. Telegram bổ sung staking Gram và thị trường dự đoán TON</h2><p>Telegram đang triển khai staking cho token Gram và hỗ trợ thị trường dự đoán trên nền TON (Telegram Open Network). Việc này không chỉ tăng tính năng cho hệ sinh thái TON mà còn tạo ra các cơ hội kiếm lợi nhuận từ staking và dự đoán giá. Đối với người dùng Việt Nam, việc tham gia staking Gram có thể mang lại lãi suất ổn định, tuy nhiên cần chú ý tới rủi ro về biến động giá và quy định pháp lý.</p><h2>8. California kiện Kalshi là hoạt động cờ bạc bất hợp pháp</h2><p>Kalshi, một nền tảng thị trường dự đoán tại Mỹ, bị bang California cáo buộc là hoạt động cờ bạc bất hợp pháp. Đây là một trong nhiều vụ kiện đang diễn ra với các nền tảng dự đoán, làm dấy lên câu hỏi về khung pháp lý cho các sản phẩm tài chính phi truyền thống. Nhà đầu tư Việt Nam nên cẩn trọng khi tham gia các nền tảng dự đoán quốc tế, tránh vi phạm luật pháp địa phương.</p><h2>9. Bernie Sanders coi AI là “khẩn cấp quốc gia” và kêu gọi cấm siêu trí tuệ</h2><p>Senator Bernie Sanders đã đề xuất coi AI là khẩn cấp quốc gia và yêu cầu cấm phát triển siêu trí tuệ. Mặc dù không trực tiếp liên quan tới crypto, tuyên bố này phản ánh lo ngại chung về công nghệ AI, một yếu tố ngày càng được tích hợp vào các dự án blockchain (ví dụ: AI‑driven trading bots). Các nhà đầu tư cần theo dõi cách quy định AI có thể ảnh hưởng tới các dự án DeFi và NFT.</p><h2>10. Trump SEC picks và thời gian quyết định</h2><p>Đề cử của Trump cho SEC và CFTC đang chờ xác nhận của Thượng viện trước khi Quốc hội mới họp vào tháng 1. Nếu không được phê duyệt kịp thời, quá trình bổ nhiệm sẽ bị lùi lại, gây ra khoảng trống trong việc đưa ra các quy định mới cho crypto. Sự không chắc chắn này có thể làm chậm tiến trình pháp lý, ảnh hưởng tới các dự án đang chờ cấp phép.</p><h2>Nhận định thị trường</h2><p>Những tin tức trên cho thấy thị trường crypto đang đứng trước ba trục quan trọng: an ninh công nghệ (NSA, AI), chính sách thuế và quy định (Hàn Quốc, California, SEC), và dòng vốn tổ chức (Metaplanet, FalconX, B2C2). Khi an ninh mạng được nâng cao, các nhà đầu tư sẽ cảm thấy an tâm hơn, nhưng đồng thời chi phí chuyển đổi sang các thuật toán mới có thể tăng. Việc hoãn thuế ở Hàn Quốc và mở rộng dịch vụ OTC tại Mỹ tạo môi trường đầu tư thuận lợi, có thể kéo vốn vào châu Á, trong khi các vụ kiện pháp lý vẫn là rủi ro tiềm ẩn.</p><h2>Khuyến nghị nhà đầu tư</h2><p>1. <strong>Giảm rủi ro Bitcoin</strong>: Nếu hỗ trợ 53.000 USD không giữ vững, cân nhắc giảm vị thế hoặc chuyển sang các stablecoin để bảo toàn vốn.<br/>2. <strong>Đa dạng hoá danh mục</strong>: Bổ sung các tài sản có tính năng staking (Gram, các token DeFi) để tạo nguồn thu nhập thụ động.<br/>3. <strong>Theo dõi quy định</strong>: Giữ mắt tới các đề xuất luật AI và các vụ kiện liên quan tới dự đoán thị trường; tránh giao dịch trên các nền tảng chưa được cấp phép.<br/>4. <strong>Tận dụng dịch vụ OTC</strong>: Nếu cần mua/bán khối lượng lớn, lựa chọn các nhà cung cấp có BitLicense như B2C2 để giảm slippage.<br/>5. <strong>Chuẩn bị chuyển đổi mật mã</strong>: Đối với các ví và nền tảng lưu trữ, ưu tiên những nhà cung cấp đã công bố kế hoạch hỗ trợ post‑quantum cryptography.<br/>6. <strong>Giám sát dòng vốn châu Á</strong>: Với việc Hàn Quốc hoãn thuế, có khả năng dòng vốn sẽ chảy vào các sàn châu Á, tạo cơ hội tăng thanh khoản cho các đồng có tính thanh khoản cao như ETH và BNB.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research — <em>The Block</em></li>\n<li>[2] Metaplanet expands into US as Bitcoin treasury firms face growing pressure — <em>Cointelegraph</em></li>\n<li>[3] Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing — <em>CoinDesk</em></li>\n<li>[4] California calls out Kalshi as illegal gambling operation in latest state lawsuit — <em>CoinDesk</em></li>\n<li>[5] CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak — <em>The Block</em></li>\n<li>[6] Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence — <em>Decrypt</em></li>\n<li>[7] South Korean parliament passes bill delaying crypto tax until 2029 — <em>Cointelegraph</em></li>\n<li>[8] Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul — <em>The Block</em></li>\n<li>[9] Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules — <em>Decrypt</em></li>\n<li>[10] B2C2 wins BitLicense for New York OTC crypto trading — <em>The Block</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "crypto",
+        "thị trường",
+        "điểm tin",
+        "regulation",
+        "AI"
+      ],
+      "readTime": 9,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796242909/cryptohieuqua/posts/diem-tin-crypto-02122026-luc-0321-an-ninh-quoc-gia-quy-dinh-thue-va-ap-luc-thi-t.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796242909/cryptohieuqua/posts/diem-tin-crypto-02122026-luc-0321-an-ninh-quoc-gia-quy-dinh-thue-va-ap-luc-thi-t.jpg",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-02122026-luc-0321-an-ninh-quoc-gia-quy-dinh-thue-va-ap-luc-thi-t",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Điểm tin crypto 02/12/2026 lúc 03:21: An ninh quốc gia, quy định thuế và áp lực thị trường"
+      },
+      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
+      "sourceTitle": "The Block / Cointelegraph / CoinDesk / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
+          "source": "The Block"
+        },
+        {
+          "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
+          "url": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+          "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
+          "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak",
+          "url": "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531",
+          "source": "The Block"
+        },
+        {
+          "title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
+          "url": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
+          "source": "Decrypt"
+        },
+        {
+          "title": "South Korean parliament passes bill delaying crypto tax until 2029",
+          "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524",
+          "source": "The Block"
+        },
+        {
+          "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
+          "url": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
+          "source": "Decrypt"
+        },
+        {
+          "title": "B2C2 wins BitLicense for New York OTC crypto trading",
+          "url": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011",
+          "source": "The Block"
+        }
+      ],
+      "publishedAt": "2026-12-02T20:21:49.812Z",
+      "slug": "diem-tin-crypto-02122026-luc-0321-an-ninh-quoc-gia-quy-dinh-thue-va-ap-luc-thi-t"
+    },
+    {
       "id": "1796203934640",
       "title": "Điểm tin crypto 02/12/2026 lúc 16:32: Các xu hướng rút vốn ETF, quy định token và hoạt động hack",
       "summary": "Thị trường crypto ngày 2/12/2026 chứng kiến dòng rút vốn mạnh từ Bitcoin ETF, các biện pháp pháp lý đối với token hoá cổ phiếu và stablecoin, cùng tin tức liên quan đến hack và quy định cá cược. Những diễn biến này tạo áp lực giảm thanh khoản và tăng rủi ro cho nhà đầu tư Việt Nam.",
@@ -37940,16 +38021,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/382459/brazil-mercado-bitcoin-will-refund-users-40-million-hack",
-    "https://decrypt.co/382458/elon-musk-tesla-spacex-block-okx-ice-tokenized-stock",
-    "https://decrypt.co/382420/five-ways-north-korea-breaks-into-crypto-firms-and-how-binance-was-hacked",
-    "https://decrypt.co/382423/epidemic-hacked-freezers-spreads-europe",
-    "https://www.coindesk.com/policy/2026/11/03/justin-sun-seeks-sanctions-against-trump-linked-world-liberty-financial-over-uae-ties",
-    "https://www.coindesk.com/tech/2026/11/03/south-korea-s-president-says-country-needs-a-cybersecurity-czar-following-usd6-3-billion-binance-hack",
-    "https://cointelegraph.com/magazine/wall-street-killed-bitcoins-wild-rallies-markus-thielen?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/binance-fake-job-interviews-compromised-ai-tool-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/business/2026/11/03/amazon-tesla-and-spacex-join-okx-ice-tokenized-stock-objections-as-deadline-looms",
-    "https://www.theblock.co/news/web3/2026-11-03-french-bank-credit-mutuel-arkea-exploited-zachxbt-432607",
     "https://www.coindesk.com/policy/2026/11/03/democrats-surge-toward-senate-house-majorities-with-crypto-braced-for-new-direction",
     "https://www.coindesk.com/markets/2026/11/04/bitcoin-briefly-sinks-to-usd75-700-as-bets-on-a-democratic-sweep-rattle-markets",
     "https://www.theblock.co/news/regulation/2026-11-03-sherrod-brown-defeats-jon-husted-432495",
@@ -38439,10 +38510,19 @@
     "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
     "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
     "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
-    "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
+    "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+    "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
+    "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531",
+    "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
+    "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524",
+    "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
+    "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011"
   ],
   "publishedBatchKeys": [
-    "https://cointelegraph.com/magazine/we-are-back-bitcoins-23-rally-on-us-debt-policy-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/defi/2026-08-23-defi-lending-protocol-term-finance-loses-an-estimated-8-5-million-to-governance-exploit-412543|https://www.coindesk.com/policy/2026/08/23/regulation-crypto-is-here-state-of-crypto",
     "https://decrypt.co/376318/pakistan-sets-september-5-deadline-for-crypto-firms-to-register|https://www.coindesk.com/business/2026/08/24/standard-chartered-first-bank-to-distribute-anchorpoint-s-hong-kong-dollar-stablecoin|https://cointelegraph.com/news/sbi-fasset-round-1b-valuation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/376415/hugging-face-13-billion-sale-month-after-openai-hack|https://cointelegraph.com/news/cftc-us-soldier-polymarket-bet-prediction-market-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/376416/strive-buys-81-million-bitcoin-more-shares",
     "https://cointelegraph.com/news/india-tokenized-bonds-digital-rupee?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/tech/2026/08/25/a-3-token-move-just-triggered-usd36-million-in-ethereum-defi-liquidations|https://decrypt.co/376420/grayscale-launches-zcash-etf-following-critical-privacy-flaw-that-rocked-the-cryptocurrency",
@@ -38641,6 +38721,7 @@
     "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger|https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148|https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
     "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230|https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme|https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
-    "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992|https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop"
+    "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992|https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
+    "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534|https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing"
   ]
 }
