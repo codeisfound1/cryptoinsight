@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1796499330863",
+      "title": "Điểm tin crypto 05/12/2026 lúc 02:35: Bitcoin di chuyển, sụt giá và cuộc đua an ninh post‑quantum",
+      "summary": "Bitcoin đầu tiên trị giá 414 triệu USD lần đầu di chuyển, giá Bitcoin sụt dưới 42.000 USD và Binance công bố nâng cấp bảo mật post‑quantum. Các tin tức về Ripple, Kraken, AI và vụ lừa đảo Coinbase cũng làm dấy lên những rủi ro và cơ hội cho nhà đầu tư Việt Nam.",
+      "content": "<p>Thị trường tiền mã hoá ngày 05/12/2026 tiếp tục biến động mạnh khi một loạt tin tức quan trọng đồng thời xuất hiện, từ việc di chuyển khối lượng Bitcoin cổ nhất, sụt giá mạnh, tới các bước tiến trong bảo mật post‑quantum và các vụ lừa đảo tài chính. Đối với nhà đầu tư Việt Nam, những diễn biến này không chỉ ảnh hưởng tới giá cả mà còn mở ra các xu hướng dài hạn về an ninh, quy định và tiềm năng sinh lời.</p><h2>1. $414 triệu Bitcoin khai thác sớm lần đầu di chuyển</h2><p>The Block báo cáo rằng 414 triệu USD giá trị Bitcoin được khai thác trong những ngày đầu của mạng lưới đã được chuyển ra các địa chỉ mới trong tuần này. Hầu hết giao dịch được cho là do một “early miner” chứ không phải Satoshi Nakamoto. Sự di chuyển này gây chú ý vì các đồng Bitcoin cổ thường được giữ im lặng trong hơn một thập kỷ, và bất kỳ chuyển tiền nào cũng có thể tạo áp lực bán ra hoặc ngược lại, tùy thuộc vào mục đích của người nắm giữ.</p><p><strong>Ảnh hưởng:</strong> Nếu người sở hữu quyết định bán, có thể gây áp lực giảm giá ngắn hạn; nếu giữ, sẽ không có tác động lớn. Đối với nhà đầu tư Việt Nam, cần theo dõi khối lượng giao dịch trên các sàn trong 24 giờ tới để đánh giá xu hướng.</p><h2>2. Bitcoin sụt dưới 42.000 USD</h2><p>The WatcherGuru (Telegram) đưa tin Bitcoin đã giảm xuống dưới mức 42.000 USD, một mức hỗ trợ quan trọng đã bị phá vỡ. Động lực giảm giá xuất phát từ lo ngại về lãi suất tăng của các ngân hàng trung ương và áp lực bán ra từ các quỹ đầu tư lớn.</p><p><strong>Ảnh hưởng:</strong> Giá giảm mạnh có thể kích hoạt các lệnh margin call, làm tăng thanh khoản bán ra và kéo dài xu hướng giảm. Nhà đầu tư Việt Nam nên cân nhắc giảm vị thế rủi ro hoặc chuyển sang các đồng stablecoin để bảo toàn vốn.</p><h2>3. Binance công bố nâng cấp bảo mật post‑quantum</h2><p>Cointelegraph đưa tin Binance sẽ triển khai nâng cấp bảo mật post‑quantum, bao gồm di chuyển cold‑wallet và đầu tư ít nhất 10 triệu USD cho nghiên cứu bảo mật. Đây là phản ứng trước lo ngại về khả năng máy tính lượng tử phá vỡ các thuật toán mã hoá hiện tại (ECDSA, RSA).</p><p><strong>Giải thích:</strong> “Post‑quantum” là thuật ngữ chỉ các giải pháp mã hoá không bị phá vỡ bởi máy tính lượng tử. Việc Binance đầu tư mạnh vào lĩnh vực này cho thấy xu hướng toàn ngành chuẩn bị cho kỷ nguyên lượng tử.</p><p><strong>Ảnh hưởng:</strong> Các sàn lớn tăng cường bảo mật sẽ làm giảm rủi ro hack, tạo niềm tin cho nhà đầu tư, đồng thời có thể thu hút dòng vốn mới vào các đồng có nền tảng bảo mật mạnh.</p><h2>4. Ripple đẩy nhanh kế hoạch quantum‑safe cho XRP</h2><p>The Block và Decrypt đưa tin Ripple CEO cho biết mục tiêu bảo vệ XRP Ledger trước máy tính lượng tử đã được đẩy lên năm 2027, thay vì 2028 như dự kiến trước. Điều này đồng nghĩa với việc Ripple sẽ ưu tiên phát triển các thuật toán lattice‑based và hash‑based để thay thế ECDSA.</p><p><strong>Ảnh hưởng:</strong> Việc chuẩn bị sớm giúp XRP duy trì vị thế an toàn trong môi trường tài chính ngày càng quan tâm tới bảo mật. Nhà đầu tư Việt Nam có thể xem XRP như một lựa chọn “đầu tư an toàn” hơn so với các đồng chưa có lộ trình post‑quantum.</p><h2>5. Các dự án crypto chuyển sang quantum‑safe</h2><p>Decrypt tổng hợp các dự án từ Bitcoin, Zcash tới các mạng lưới nhỏ hơn đã triển khai hoặc đang thử nghiệm các giải pháp post‑quantum. Một số dự án đã áp dụng thuật toán Dilithium hoặc Falcon để bảo vệ giao dịch.</p><p><strong>Ảnh hưởng:</strong> Sự chuyển đổi này tạo ra cơ hội đầu tư vào các dự án “đầu tiên” áp dụng công nghệ mới, nhưng cũng tiềm ẩn rủi ro về tính ổn định và tương thích ngược.</p><h2>6. Payward (Kraken) nhận điều kiện OCC cho ngân hàng quốc gia</h2><p>The Block báo cáo Payward, công ty mẹ của Kraken, đã nhận được phê duyệt có điều kiện từ OCC (Office of the Comptroller of the Currency) để thành lập ngân hàng quốc gia. Dù có phản đối từ Bank Policy Institute, việc này mở ra khả năng Kraken cung cấp dịch vụ ngân hàng truyền thống cho khách hàng.</p><p><strong>Ảnh hưởng:</strong> Nếu thành công, Kraken có thể tích hợp tài khoản ngân hàng và ví crypto, giảm chi phí chuyển tiền và tăng tính thanh khoản cho người dùng Việt Nam.</p><h2>7. Trách nhiệm tài chính khi AI hỗ trợ hack</h2><p>Decrypt đưa tin các công ty lớn chưa rõ ai sẽ chịu trách nhiệm tài chính khi AI được dùng để thực hiện các cuộc tấn công mạng. Khi AI giảm chi phí và thời gian tấn công, các doanh nghiệp có thể phải trả tiền bồi thường cho thiệt hại.</p><p><strong>Ảnh hưởng:</strong> Các dự án crypto sử dụng AI trong bảo mật hoặc giao dịch cần xem xét bảo hiểm rủi ro và tuân thủ quy định pháp lý, đặc biệt khi hoạt động tại Việt Nam.</p><h2>8. Tổng hợp tin tức crypto hôm nay</h2><p>Cointelegraph cung cấp bản tin tổng hợp các xu hướng hàng ngày, bao gồm biến động giá Bitcoin, DeFi, Web3 và các quy định mới. Đây là nguồn thông tin nhanh chóng để nhà đầu tư cập nhật diễn biến thị trường.</p><h2>9. Vụ lừa đảo Coinbase trị giá 6 triệu USD tại Bronx</h2><p>Cointelegraph đưa tin một người đàn ông ở Bronx bị buộc tội lừa đảo hơn 50 khách hàng Coinbase, gây mất tổng cộng 6 triệu USD. Hình thức lừa đảo là giả danh nhân viên hỗ trợ của Coinbase để lấy thông tin đăng nhập.</p><p><strong>Ảnh hưởng:</strong> Cảnh báo mạnh mẽ cho người dùng Việt Nam về việc bảo vệ thông tin đăng nhập và không bao giờ cung cấp mật khẩu cho bất kỳ ai, kể cả khi họ tự xưng là hỗ trợ kỹ thuật.</p><h2>10. Trump Media chuyển 25 triệu USD để trả margin call</h2><p>Cointelegraph báo cáo Trump Media đã chuyển 25 triệu USD để đáp ứng margin call trên khoản vay có tài sản bảo đảm là Bitcoin, sau khi khoản vay 450 triệu USD gặp áp lực thanh khoản.</p><p><strong>Ảnh hưởng:</strong> Sự kiện này cho thấy rủi ro khi sử dụng Bitcoin làm tài sản bảo đảm cho vay, đặc biệt trong môi trường giá biến động mạnh. Nhà đầu tư Việt Nam nên cân nhắc rủi ro margin call khi vay dựa trên crypto.</p><h2>Nhận định thị trường chung</h2><p>Trong tuần này, thị trường crypto đang chịu áp lực giảm giá do lãi suất tăng và lo ngại về an ninh lượng tử. Tuy nhiên, các bước tiến trong bảo mật post‑quantum của Binance, Ripple và nhiều dự án khác cho thấy ngành đang chuẩn bị cho một giai đoạn mới, nơi an toàn sẽ trở thành yếu tố quyết định. Việc các sàn lớn như Kraken mở rộng sang ngân hàng truyền thống cũng hứa hẹn tăng tính thanh khoản và hợp pháp hoá.</p><p>Đối với nhà đầu tư Việt Nam, xu hướng này đồng nghĩa với việc cần đa dạng hoá danh mục, giảm phụ thuộc vào Bitcoin duy nhất và chú trọng vào các đồng có lộ trình bảo mật rõ ràng (XRP, các dự án post‑quantum) cũng như các nền tảng uy tín (Binance, Kraken).</p><h2>Khuyến nghị nhà đầu tư</h2><p>1. <strong>Giảm rủi ro:</strong> Xem xét cắt giảm phần vị thế Bitcoin nếu giá tiếp tục dưới 42.000 USD và chuyển sang stablecoin hoặc các đồng có bảo mật post‑quantum.</p><p>2. <strong>Đầu tư chiến lược:</strong> Xem xét tăng cân cho XRP và các dự án đang triển khai công nghệ post‑quantum, vì chúng có tiềm năng duy trì giá trị trong dài hạn.</p><p>3. <strong>Đa dạng hoá:</strong> Thêm vào danh mục các đồng có nền tảng ngân hàng hoặc ví tích hợp (Kraken, Binance) để tận dụng lợi thế thanh khoản và bảo mật.</p><p>4. <strong>Quản lý rủi ro bảo mật:</strong> Sử dụng xác thực đa yếu tố (2FA), không chia sẻ thông tin đăng nhập và cân nhắc bảo hiểm tài sản kỹ thuật số nếu có.</p><p>5. <strong>Theo dõi tin tức:</strong> Đăng ký các nguồn tin uy tín (The Block, Decrypt, Cointelegraph) để nắm kịp các thay đổi về quy định và công nghệ.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] $414 million of the earliest bitcoin ever mined started moving for the first time this week — <em>The Block</em></li>\n<li>[2] Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP — <em>Decrypt</em></li>\n<li>[3] Kraken parent Payward wins conditional OCC approval for national trust bank — <em>The Block</em></li>\n<li>[4] If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know — <em>Decrypt</em></li>\n<li>[5] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[6] Binance announces post-quantum upgrade for blockchain security — <em>Cointelegraph</em></li>\n<li>[7] From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe — <em>Decrypt</em></li>\n<li>[8] JUST IN: Bitcoin crashes under $42,000. — <em>WatcherGuru (Telegram)</em></li>\n<li>[9] Bronx man charged with $6M crypto theft in Coinbase impersonation fraud — <em>Cointelegraph</em></li>\n<li>[10] Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "xrp",
+        "binance",
+        "kraken",
+        "post-quantum",
+        "thị trường"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796499330/cryptohieuqua/posts/diem-tin-crypto-05122026-luc-0235-bitcoin-di-chuyen-sut-gia-va-cuoc-dua-an-ninh-.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796499330/cryptohieuqua/posts/diem-tin-crypto-05122026-luc-0235-bitcoin-di-chuyen-sut-gia-va-cuoc-dua-an-ninh-.jpg",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-05122026-luc-0235-bitcoin-di-chuyen-sut-gia-va-cuoc-dua-an-ninh-",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Điểm tin crypto 05/12/2026 lúc 02:35: Bitcoin di chuyển, sụt giá và cuộc đua an ninh post‑quantum"
+      },
+      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+      "sourceTitle": "The Block / Decrypt / Cointelegraph / WatcherGuru (Telegram)",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+          "source": "The Block"
+        },
+        {
+          "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+          "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+          "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+          "source": "The Block"
+        },
+        {
+          "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+          "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Binance announces post-quantum upgrade for blockchain security",
+          "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+          "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+          "source": "Decrypt"
+        },
+        {
+          "title": "JUST IN: Bitcoin crashes under $42,000.",
+          "url": "https://t.me/WatcherGuru/16582",
+          "source": "WatcherGuru (Telegram)"
+        },
+        {
+          "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+          "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+          "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-05T19:35:30.863Z",
+      "slug": "diem-tin-crypto-05122026-luc-0235-bitcoin-di-chuyen-sut-gia-va-cuoc-dua-an-ninh-"
+    },
+    {
       "id": "1796451563615",
       "title": "Điểm tin crypto 05/12/2026 lúc 13:19: Bitcoin giảm, Metaplanet bán BTC, Trump Media rủi ro, Fidelity mở ETF NEAR",
       "summary": "Ngày 05/12/2026, Bitcoin giảm dưới $48.000, các quỹ tiền mã hoá lớn như Metaplanet và Twenty One Capital thay đổi chiến lược lưu trữ, Trump Media phải trả $25 triệu để tránh margin call, trong khi Fidelity chuẩn bị ra mắt ETF cho NEAR và Hyperliquid. Những diễn biến này cho thấy xu hướng giảm ngắn hạn nhưng vẫn có tiềm năng tăng trưởng dài hạn cho các dự án DeFi và ETF mới.",
@@ -38425,15 +38506,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.theblock.co/news/regulation/2026-11-06-trump-administration-moves-closer-allowing-crypto-401k-retirement-plans-435939",
-    "https://cointelegraph.com/news/strive-buys-bitcoin-october-top-btc-corporate-holders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/markets/2026-11-06-binance-hackers-swap-stolen-tokens-124-million-bitcoin-exchange-plans-withdrawal-reopenings-435930",
-    "https://cointelegraph.com/markets/bitcoin-price-under-75k-crypto-markets-tech-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/382730/us-sanctions-45-more-targets-tied-to-alleged-crypto-scam-empire-prince-group",
-    "https://www.coindesk.com/policy/2026/11/06/u-s-prediction-markets-regulator-issues-demand-that-clashes-directly-with-courts",
-    "https://decrypt.co/382718/crypto-card-provider-gnosis-pay-hackers-customer-data",
-    "https://decrypt.co/382717/bitcoin-price-11-week-low-crypto-liquidations-ai-stock",
-    "https://decrypt.co/382716/anthropic-ipo-valuation-could-fall-to-1-trillion-after-ai-stock-rout-report",
     "https://www.theblock.co/news/business/2026-11-06-strives-bitcoin-gains-509-million-q3-profit-btc-buying-ramps-up-435907",
     "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
     "https://cointelegraph.com/news/us-treasury-bans-mexc-over-alleged-16b-illicit-transactions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -38924,10 +38996,18 @@
     "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
     "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-    "https://t.me/WatcherGuru/16564"
+    "https://t.me/WatcherGuru/16564",
+    "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+    "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+    "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+    "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+    "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+    "https://t.me/WatcherGuru/16582",
+    "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/tech/2026/08/27/bitcoin-researchers-propose-quantum-fix-that-would-not-crowd-out-transactions|https://cointelegraph.com/markets/bitcoin-etf-inflows-slow-232-million-btc-under-80k?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/376757/openai-agentic-chatgpt-work-signs-in-without-you|https://cointelegraph.com/news/virtu-tradeweb-complete-onchain-repo-using-marshall-islands-digital-bond?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/376752/billion-bitcoin-options-expire-what-it-means",
     "https://www.theblock.co/news/regulation/2026-08-28-uk-tax-crypto-capital-gains-412993|https://cointelegraph.com/markets/ena-rises-10-ethena-token-buyback-proposal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bitgo-nydig-trading-arm-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/policy/2026/08/28/kalshi-takes-legal-blow-in-court-ruling-confirming-state-powers-over-prediction-markets|https://decrypt.co/376846/bitcoin-rally-stalls-sentiment-bullish|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -39126,6 +39206,7 @@
     "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
     "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january|https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
     "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668|https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679|https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-    "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718|https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761|https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750"
+    "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718|https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761|https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+    "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781|https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp|https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
   ]
 }
