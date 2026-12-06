@@ -2,9 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://cryptohieu.com/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://cryptohieu.com/#diem-tin-crypto-06122026-luc-1303-bitcoin-sut-gia-ai-phat-hien-lo-hong-va-cuoc-d</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796536990/cryptohieuqua/posts/diem-tin-crypto-06122026-luc-1303-bitcoin-sut-gia-ai-phat-hien-lo-hong-va-cuoc-d.jpg</image:loc>
+      <image:title>Điểm tin crypto 06/12/2026 lúc 13:03: Bitcoin sụt giá, AI phát hiện lỗ hổng, và cuộc đua an ninh lượng tử</image:title>
+      <image:caption>Điểm tin crypto 06/12/2026 lúc 13:03: Bitcoin sụt giá, AI phát hiện lỗ hổng, và cuộc đua an ninh lượng tử</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://cryptohieu.com/#diem-tin-crypto-05122026-luc-0235-bitcoin-di-chuyen-sut-gia-va-cuoc-dua-an-ninh-</loc>
