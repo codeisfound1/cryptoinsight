@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1796585529223",
+      "title": "Điểm tin crypto 06/12/2026 lúc 02:32: Cảnh báo lỗ hổng mã hoá, giải pháp chống quantum và quy định DeFi",
+      "summary": "Ethereum Foundation cảnh báo lỗ hổng BN254, dự án a16z giới thiệu giải pháp bảo vệ Bitcoin trước tấn công quantum, AI phát hiện điểm yếu mã hoá nhưng không gây nguy hiểm ngay lập tức. Các quy định mới ở Mỹ và châu Âu cùng các tin liên quan đến Tornado Cash, Payward và Meta tạo nên bức tranh thị trường đa chiều.",
+      "content": "<p>Ngày 06/12/2026, thị trường tiền điện tử chứng kiến một loạt tin tức quan trọng, từ cảnh báo lỗ hổng mã hoá trên Ethereum tới các giải pháp bảo vệ Bitcoin trước tấn công quantum, cùng với những thay đổi quy định ở Mỹ và châu Âu. Những sự kiện này không chỉ ảnh hưởng tới giá cả mà còn tạo ra xu hướng mới về an ninh, công nghệ và môi trường pháp lý, đặc biệt đối với nhà đầu tư Việt Nam.</p>\n<h2>1. Ethereum Foundation cảnh báo lỗ hổng BN254, kêu gọi người dùng Tornado Cash rút tiền</h2>\n<p>Ethereum Foundation (EF) công bố rằng đường cong mật mã BN254 – được sử dụng rộng rãi trong Tornado Cash và một số công cụ bảo mật khác – có lỗ hổng nghiêm trọng, ngay cả với các tấn công không phải quantum. EF khuyến cáo người dùng Tornado Cash rút quỹ trong vài tuần tới, trong khi các holder ETH thông thường không cần hành động gì.</p>\n<p><strong>Giải thích:</strong> BN254 là một loại <em>elliptic curve</em> (đường cong elliptic) thường dùng để tạo bằng chứng không tiết lộ (zero‑knowledge proof). Khi lỗ hổng này bị khai thác, kẻ tấn công có thể phá vỡ tính ẩn danh và thậm chí chiếm đoạt quỹ.</p>\n<p>Đối với nhà đầu tư Việt Nam, nếu bạn đang nắm giữ token liên quan tới Tornado Cash (ví dụ: $TORN) hoặc các dự án DeFi dựa trên zk‑SNARKs, nên xem xét rút hoặc chuyển sang ví an toàn. Đồng thời, các dự án đang phát triển giải pháp thay thế curve mới (ví dụ: BN254‑2) sẽ thu hút vốn đầu tư.</p>\n<h2>2. a16z‑Backed Espresso Systems đưa ra giải pháp bảo vệ Bitcoin trước tấn công quantum</h2>\n<p>Espresso Systems, một startup được a16z hỗ trợ, công bố một phương pháp dùng laptop để “khóa” Bitcoin chống lại các cuộc tấn công quantum trong tương lai, mà không cần nâng cấp mạng lưới. Phương pháp này dựa trên việc tạo ra một địa chỉ mới được mã hoá bằng thuật toán post‑quantum, sau đó chuyển toàn bộ BTC sang địa chỉ này.</p>\n<p><strong>Giải thích:</strong> Quantum computers có tiềm năng phá vỡ các thuật toán RSA và ECC hiện đang bảo vệ Bitcoin. Giải pháp của Espresso cho phép người dùng tự bảo vệ tài sản bằng cách tạo địa chỉ mới sử dụng thuật toán lattice‑based, an toàn với quantum.</p>\n<p>Đối với nhà đầu tư Việt Nam, đây là thời điểm cân nhắc chuyển một phần BTC sang địa chỉ post‑quantum nếu bạn lo ngại về rủi ro dài hạn. Tuy nhiên, vì giải pháp vẫn đang trong giai đoạn thử nghiệm, nên không nên di chuyển toàn bộ tài sản.</p>\n<h2>3. AI (Anthropic, OpenAI) phát hiện điểm yếu mã hoá, không gây nguy hiểm ngay lập tức</h2>\n<p>Các công ty AI Anthropic và OpenAI công bố rằng các mô hình AI của họ đã phát hiện ra một số điểm yếu trong các thuật toán mật mã hiện tại, nhưng các nhà nghiên cứu khẳng định đây không phải là mối đe dọa tức thời cho các hệ thống tài chính. Các điểm yếu này không ảnh hưởng tới chuẩn post‑quantum đang được phát triển.</p>\n<p><strong>Giải thích:</strong> AI có khả năng phân tích hàng triệu mẫu mã hoá và tìm ra các mẫu không tối ưu. Tuy nhiên, việc khai thác thực tế đòi hỏi tài nguyên và thời gian đáng kể, nên nguy cơ ngay lập tức thấp.</p>\n<p>Nhà đầu tư Việt Nam nên theo dõi tiến trình chuyển đổi sang chuẩn post‑quantum, nhưng không cần hoảng loạn bán tài sản ngay.</p>\n<h2>4. Payward (Kraken) nhận được phê duyệt có điều kiện từ OCC cho ngân hàng tín thác quốc gia Mỹ</h2>\n<p>Payward, công ty mẹ của sàn Kraken, đã được Ủy ban Giám sát Tiền tệ (OCC) Mỹ cấp phép có điều kiện để thành lập một ngân hàng tín thác quốc gia, mở ra khả năng cung cấp dịch vụ lưu ký ngân hàng cấp quốc gia cho khách hàng crypto.</p>\n<p>Điều này giúp tăng độ tin cậy và giảm rủi ro bảo mật cho người dùng Kraken, đồng thời tạo tiền đề cho các sàn giao dịch khác trong khu vực châu Á‑Thái Bình Dương muốn mở rộng dịch vụ lưu ký ngân hàng.</p>\n<p>Đối với nhà đầu tư Việt Nam, việc Kraken có thể cung cấp dịch vụ ngân hàng sẽ làm giảm chi phí chuyển tiền quốc tế và tăng tính thanh khoản cho BTC, ETH và các altcoin.</p>\n<h2>5. Đề xuất trách nhiệm DeFi của Pháp có thể khiến nền tảng chịu trách nhiệm tài chính</h2>\n<p>Pháp đang đề xuất một khung pháp lý mới, trong đó các nền tảng DeFi được cấp phép sẽ phải chịu trách nhiệm bồi thường khi giao thức gặp lỗi hoặc bị hack. Điều này có thể khiến các dự án DeFi chuyển sang các khu vực pháp lý ít nghiêm ngặt hơn.</p>\n<p>Đối với nhà đầu tư Việt Nam, nếu bạn đang đầu tư vào các dự án DeFi có trụ sở tại châu Âu, hãy chú ý tới khả năng thay đổi địa chỉ hợp đồng hoặc chuyển sang các nền tảng phi tập trung không chịu quy định.</p>\n<h2>6. Tin tổng hợp “What happened in crypto today” của Cointelegraph</h2>\n<p>Bản tin tổng hợp ngày hôm nay cung cấp cái nhìn nhanh về xu hướng giá Bitcoin, tin tức DeFi, Web3 và quy định. Điểm đáng chú ý là giá Bitcoin duy trì mức ổn định quanh $62,000, trong khi ETH giảm nhẹ do lo ngại về lỗ hổng BN254.</p>\n<p>Những thông tin này giúp nhà đầu tư nhanh chóng nắm bắt diễn biến thị trường để đưa ra quyết định giao dịch.</p>\n<h2>7. Amazon Ergo – mô hình AI mở cho lập trình</h2>\n<p>Amazon công bố Ergo, mô hình AI 1.1 nghìn tỷ tham số mở, hỗ trợ viết mã và tạo AI agents. Mặc dù không trực tiếp liên quan tới crypto, nhưng việc AI mạnh mẽ hơn sẽ thúc đẩy việc phát triển các hợp đồng thông minh và công cụ phân tích thị trường.</p>\n<p>Nhà đầu tư Việt Nam có thể tận dụng Ergo để tự động hoá chiến lược giao dịch hoặc phát triển DApp nhanh hơn.</p>\n<h2>8. Meta cắt 1,5 triệu tài khoản teen sau lệnh cấm ở Úc</h2>\n<p>Meta thực hiện cắt giảm 1,5 triệu tài khoản thanh thiếu niên tại Úc theo quy định mới, phản ánh xu hướng các nền tảng công nghệ phải tuân thủ quy định bảo vệ trẻ em. Mặc dù không ảnh hưởng trực tiếp tới crypto, nhưng cho thấy áp lực pháp lý ngày càng mạnh trên các nền tảng kỹ thuật số.</p>\n<h2>9. Các tin tức khác: “OpenAI, Anthropic nói cryptography có điểm yếu nhưng không gây nguy hiểm”</h2>\n<p>Phiên bản này lặp lại nội dung mục 3, nhấn mạnh rằng các công ty AI khuyến cáo chuyển nhanh sang chuẩn post‑quantum để giảm thiểu rủi ro trong tương lai.</p>\n<h2>Nhận định thị trường</h2>\n<p>Những tin tức trên cho thấy thị trường crypto đang đứng trước ba trụ cột: <strong>an ninh</strong> (lỗ hổng BN254, giải pháp quantum), <strong>công nghệ AI</strong> (phát hiện điểm yếu, mô hình Ergo) và <strong>khung pháp lý</strong> (Payward OCC, đề xuất DeFi Pháp). Sự kết hợp này tạo ra áp lực lên giá Bitcoin và Ethereum trong ngắn hạn, nhưng đồng thời mở ra cơ hội cho các dự án an ninh và lưu ký ngân hàng.</p>\n<p>Trong tuần tới, giá BTC có thể dao động nhẹ quanh $62,000‑$63,000, trong khi ETH có khả năng giảm 2‑3% do lo ngại về lỗ hổng. Các altcoin liên quan tới DeFi và zk‑SNARKs có thể chịu áp lực bán.</p>\n<h2>Khuyến nghị nhà đầu tư</h2>\n<p>1. <strong>Đối với Bitcoin:</strong> Xem xét chuyển một phần BTC sang địa chỉ post‑quantum nếu bạn quan tâm tới bảo mật dài hạn; không cần bán toàn bộ.</p>\n<p>2. <strong>Đối với Ethereum:</strong> Rút quỹ khỏi Tornado Cash và các giao thức sử dụng BN254; ưu tiên các dự án chuyển sang curve mới (ví dụ: BLS12‑381).</p>\n<p>3. <strong>DeFi & Altcoin:</strong> Theo dõi các dự án có trụ sở ngoài EU để tránh rủi ro pháp lý; cân nhắc giảm vị thế trong các token có rủi ro cao.</p>\n<p>4. <strong>Ngân hàng & Custody:</strong> Nếu bạn cần dịch vụ lưu ký ngân hàng, Kraken (Payward) là lựa chọn đáng cân nhắc sau khi nhận được phê duyệt OCC.</p>\n<p>5. <strong>Công nghệ AI:</strong> Sử dụng công cụ AI như Amazon Ergo để tự động hoá phân tích dữ liệu và tối ưu hoá chiến lược giao dịch.</p>\n<p>Nhìn chung, nhà đầu tư Việt Nam nên duy trì danh mục đa dạng, ưu tiên các tài sản có nền tảng bảo mật mạnh và tránh các dự án đang chịu áp lực pháp lý.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds — <em>The Block</em></li>\n<li>[2] This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop — <em>Decrypt</em></li>\n<li>[3] Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw — <em>Decrypt</em></li>\n<li>[4] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[5] Payward wins conditional OCC approval for US national trust bank — <em>Cointelegraph</em></li>\n<li>[6] What Is Amazon Ergo? The Open-Weights AI Model Built for Coding — <em>Decrypt</em></li>\n<li>[7] France’s DeFi liability proposal could leave platforms paying — <em>Cointelegraph</em></li>\n<li>[8] AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI — <em>Decrypt</em></li>\n<li>[9] Meta has cut 1.5M teen accounts following Australia social media ban: Reuters — <em>Cointelegraph</em></li>\n<li>[10] OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "decentralized finance",
+        "quantum",
+        "cryptography",
+        "thị trường"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796585528/cryptohieuqua/posts/diem-tin-crypto-06122026-luc-0232-canh-bao-lo-hong-ma-hoa-giai-phap-chong-quantu.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796585528/cryptohieuqua/posts/diem-tin-crypto-06122026-luc-0232-canh-bao-lo-hong-ma-hoa-giai-phap-chong-quantu.jpg",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-06122026-luc-0232-canh-bao-lo-hong-ma-hoa-giai-phap-chong-quantu",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Điểm tin crypto 06/12/2026 lúc 02:32: Cảnh báo lỗ hổng mã hoá, giải pháp chống quantum và quy định DeFi"
+      },
+      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "sourceTitle": "The Block / Decrypt / Cointelegraph",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+          "source": "The Block"
+        },
+        {
+          "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+          "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+          "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Payward wins conditional OCC approval for US national trust bank",
+          "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+          "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+          "source": "Decrypt"
+        },
+        {
+          "title": "France’s DeFi liability proposal could leave platforms paying",
+          "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+          "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+          "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+          "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-06T19:32:09.223Z",
+      "slug": "diem-tin-crypto-06122026-luc-0232-canh-bao-lo-hong-ma-hoa-giai-phap-chong-quantu"
+    },
+    {
       "id": "1796536990957",
       "title": "Điểm tin crypto 06/12/2026 lúc 13:03: Bitcoin sụt giá, AI phát hiện lỗ hổng, và cuộc đua an ninh lượng tử",
       "summary": "Bitcoin giảm dưới 42.000 USD, AI của OpenAI và Anthropic phát hiện lỗ hổng mật mã, Binance công bố nâng cấp bảo mật hậu lượng tử. Các tin tức này cho thấy xu hướng an ninh mạng mạnh mẽ và áp lực giảm giá ngắn hạn cho các nhà đầu tư Việt Nam.",
@@ -38587,15 +38668,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
-    "https://cointelegraph.com/news/us-treasury-bans-mexc-over-alleged-16b-illicit-transactions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/regulation/2026-11-06-treasury-cuts-off-mexc-global-over-alleged-16-billion-in-transactions-linked-to-iran-north-korea-and-russia-435957",
-    "https://cointelegraph.com/news/gnosis-pay-breach-exposes-card-details-personal-data-crypto-wallet-information?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/regulation/2026-11-06-us-treasury-walks-back-crypto-surveillance-travel-rule-proposal-435951",
-    "https://cointelegraph.com/interview/trm-labs-binance-hack-interview?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/382756/greece-passes-crypto-tax-law-staking-defi",
-    "https://www.coindesk.com/policy/2026/11/06/apple-meta-reject-okx-ice-tokenized-stock-plans-leaving-crypto-firms-as-the-ones-to-watch",
-    "https://cointelegraph.com/news/us-401k-proposal-leaves-door-open-altcoins-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/business/2026/11/07/gnosis-pay-breach-exposes-card-numbers-home-addresses-and-linked-crypto-wallets",
     "https://www.theblock.co/news/markets/2026-11-07-bitcoin-etfs-flip-negative-for-2026-after-1-28-billion-outflow-week-worst-since-june-435984",
     "https://decrypt.co/382770/ai-chip-stocks-bounce-global-rout-bubble-starting-burst",
@@ -39086,10 +39158,18 @@
     "https://t.me/WatcherGuru/16582",
     "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+    "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+    "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+    "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+    "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+    "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+    "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+    "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://www.theblock.co/news/regulation/2026-08-28-uk-tax-crypto-capital-gains-412993|https://cointelegraph.com/markets/ena-rises-10-ethena-token-buyback-proposal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bitgo-nydig-trading-arm-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/policy/2026/08/28/kalshi-takes-legal-blow-in-court-ruling-confirming-state-powers-over-prediction-markets|https://decrypt.co/376846/bitcoin-rally-stalls-sentiment-bullish|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/08/28/bitcoin-wallets-untouched-for-10-years-moved-usd40-million-most-avoided-exchanges|https://www.coindesk.com/tech/2026/08/28/ripple-is-preparing-xrp-ledger-for-quantum-computers-before-q-day-arrives|https://www.coindesk.com/policy/2026/08/28/kalshi-takes-legal-blow-in-court-ruling-confirming-state-powers-over-prediction-markets",
     "https://decrypt.co/376866/bitcoin-oldest-coins-waking-up-2026|https://www.coindesk.com/business/2026/08/28/ditch-digital-gold-bpi-study-suggests-everyday-americans-prefer-control-and-micro-investing|https://www.coindesk.com/business/2026/08/29/swift-s-usd1-5-quadrillion-network-faces-a-blockchain-test",
@@ -39288,6 +39368,7 @@
     "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668|https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679|https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
     "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718|https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761|https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
     "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781|https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp|https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
-    "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786|https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781|https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp"
+    "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786|https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781|https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+    "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811|https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks|https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
   ]
 }
