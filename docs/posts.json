@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1796769633825",
+      "title": "Điểm tin crypto 08/12/2026 lúc 05:40: Bitcoin đối mặt rủi ro lượng tử, quy định 401(k) và động thái DeFi",
+      "summary": "Ngày 8/12/2026, thị trường tiền mã hoá chịu áp lực từ việc chuẩn bị nâng cấp chống lượng tử cho Bitcoin, quy định mới cho crypto trong 401(k) tại Mỹ, và các động thái tài chính lớn như Tether đầu tư vào DeFi. Các tin này cho thấy xu hướng an ninh mạng, tích hợp tài sản số vào hệ thống tài chính truyền thống và sự cạnh tranh giữa các chuỗi khối.",
+      "content": "<p>Thị trường tiền mã hoá đang bước vào giai đoạn chuyển đổi quan trọng khi các yếu tố công nghệ và quy định đồng thời tạo ra áp lực và cơ hội mới. Các tin tức trong ngày 8/12/2026 phản ánh ba xu hướng chính: (1) an ninh lượng tử cho các chuỗi lớn như Bitcoin và Solana, (2) sự chấp nhận ngày càng rộng rãi của crypto trong các sản phẩm hưu trí 401(k) tại Mỹ, và (3) các chiến lược mở rộng tài sản và dịch vụ của các dự án DeFi và nền tảng giao dịch. Dưới đây là phân tích chi tiết từng tin và tác động tới nhà đầu tư Việt Nam.</p>\n<h2>1. Bitcoin có thể cần nâng cấp chống lượng tử tới giữa năm 2027</h2>\n<p>Strategy CEO cho biết việc đưa ra giải pháp khắc phục nguy cơ lượng tử cho Bitcoin có thể được thống nhất trong vài tuần, nhưng quá trình di chuyển các sàn giao dịch và ví điện tử sẽ kéo dài tới Q2/2027. \"Quantum upgrade\" đề cập tới việc thay đổi thuật toán ký số hiện tại (ECDSA) sang các thuật toán kháng lượng tử như Lamport hoặc Dilithium, nhằm ngăn chặn các máy tính lượng tử mạnh mẽ phá vỡ bảo mật. Nếu quá trình chuyển đổi chậm, các đồng tiền không di chuyển (dormant coins) sẽ trở thành rủi ro tiềm ẩn, có thể bị tấn công hoặc mất giá trị.</p>\n<h2>2. Bộ Lao Động Mỹ công bố quy tắc cho crypto trong 401(k)</h2>\n<p>Hai bản tin (The Block và Cointelegraph) đưa tin DOL (Department of Labor) đã hoàn thiện quy tắc cho phép các quỹ hưu trí 401(k) xem xét đầu tư vào tài sản kỹ thuật số. Quy tắc không bắt buộc nhà tuyển dụng phải cung cấp crypto, nhưng yêu cầu người quản lý quỹ phải thực hiện đánh giá rủi ro, tính thanh khoản và khả năng bảo vệ nhà đầu tư. Đây là bước tiến lớn giúp crypto tiếp cận nguồn vốn truyền thống và tăng tính hợp pháp.</p>\n<h2>3. Nexo tìm hai thương vụ mua sắm sàn giao dịch trước cuối năm</h2>\n<p>Crypto lender Nexo đang đàm phán mua lại hai sàn giao dịch có người dùng và hạ tầng ổn định. Khi giá Bitcoin giảm, nhu cầu vay và cung cấp thanh khoản giảm, Nexo muốn mở rộng quy mô để duy trì doanh thu. Việc này có thể tạo ra sự hội nhập giữa các nền tảng cho vay và sàn giao dịch, tăng tính cạnh tranh và cải thiện trải nghiệm người dùng.</p>\n<h2>4. Tether đầu tư vào Ethena Labs để mở rộng DeFi</h2>\n<p>Tether công bố sẽ nắm cổ phần tại Ethena Labs, một dự án xây dựng dịch vụ cho vay USDT và hỗ trợ token USDe được bảo chứng bằng vàng. Dự án dự kiến ra mắt dịch vụ cho vay vào đầu 2027, đồng thời mở rộng việc sử dụng token USDT trong các chiến lược DeFi. Điều này cho thấy các stablecoin đang tìm cách đa dạng hoá nguồn thu bằng cách tham gia sâu hơn vào các giao thức cho vay và tài sản bảo chứng.</p>\n<h2>5. Solana tiến nhanh hơn dự kiến trong việc nâng cấp an ninh lượng tử</h2>\n<p>The Block đưa tin CEO Anza, Brennan Watt, cho biết Solana có thể \"đập tan\" các deadline vào năm 2027 cho nâng cấp post‑quantum. Solana đang triển khai các thuật toán kháng lượng tử trên lớp mạng (layer‑1) và dự kiến sẽ tích hợp các giải pháp như Falcon và Picnic. Nếu thành công, Solana sẽ trở thành một trong những chuỗi nhanh nhất và an toàn nhất trong môi trường lượng tử.</p>\n<h2>6. Proto (nền tảng dự đoán trên Solana) huy động 5 triệu USD, cho phép đòn bẩy tới 10x</h2>\n<p>Proto nhận được 5 triệu USD để phát triển các thị trường dự đoán với đòn bẩy cao, tập trung vào các chỉ số doanh thu của Nvidia và SpaceX. Đòn bẩy 10x mang lại lợi nhuận tiềm năng lớn nhưng cũng tăng rủi ro thanh khoản và margin call, đặc biệt trong môi trường biến động cao. Nhà đầu tư cần cân nhắc mức độ rủi ro và sử dụng các công cụ bảo hiểm (hedge).</p>\n<h2>7. Circle thắng kiện thu hồi USDC bị mất do lỗi gõ địa chỉ</h2>\n<p>Circle đã thắng kiện khi một công ty y tế cố gắng thu hồi 1 triệu USDC bị gửi nhầm vào một địa chỉ Ethereum không kiểm soát. USDC vẫn nằm trong địa chỉ này, cho thấy tính bất biến của blockchain: một khi giao dịch được xác nhận, không thể đảo ngược. Vụ việc nhấn mạnh tầm quan trọng của việc kiểm tra địa chỉ và sử dụng các giải pháp bảo mật như multi‑sig.</p>\n<h2>8. Anthropic cấm Claude phát triển công cụ phá mã hóa</h2>\n<p>Anthropic quyết định ngăn chặn việc sử dụng mô hình Claude để nghiên cứu hoặc tạo ra các phương pháp phá vỡ mật mã hiện hành. Điều này phản ánh mối lo ngại về AI có thể bị lạm dụng để tấn công vào các hệ thống bảo mật, bao gồm cả các ví tiền mã hoá. Các nhà phát triển cần tuân thủ các quy tắc đạo đức và bảo mật khi tích hợp AI.</p>\n<h2>9. Quy tắc mới của DOL cho crypto trong 401(k) – chi tiết</h2>\n<p>Quy tắc yêu cầu fiduciaries (người quản lý quỹ) phải thực hiện \"due diligence\" bao gồm: đánh giá độ tin cậy của nhà cung cấp, khả năng thanh khoản, và các biện pháp bảo vệ tài sản. Quy tắc không bắt buộc các công ty phải cung cấp crypto, nhưng mở ra cơ hội cho các nhà quản lý quỹ muốn đa dạng hoá danh mục đầu tư. Điều này có thể tạo ra dòng tiền mới cho các dự án crypto có tính hợp pháp cao.</p>\n<h2>10. SEC đóng cuộc điều tra đối với World Liberty Financial sau khi Trump nhậm chức</h2>\n<p>SEC đã kết thúc cuộc điều tra đối với công ty tài chính World Liberty Financial chỉ vài tuần sau khi Donald Trump nhậm chức tổng thống lần thứ hai. Mặc dù không có kết luận vi phạm, vụ việc cho thấy các cơ quan quản lý Mỹ vẫn theo dõi chặt chẽ các dự án có liên quan đến chính trị và tài chính, có thể ảnh hưởng đến niềm tin của nhà đầu tư quốc tế.</p>\n<h2>Nhận định thị trường chung</h2>\n<p>Ba xu hướng chính nổi bật: (i) An ninh lượng tử đang trở thành ưu tiên chiến lược cho các chuỗi lớn, (ii) Sự chấp nhận của crypto trong các sản phẩm tài chính truyền thống (401(k)) đang mở ra nguồn vốn khổng lồ, (iii) Các dự án DeFi và nền tảng dự đoán đang tìm cách tăng doanh thu qua đòn bẩy và hợp tác chiến lược. Những yếu tố này đồng thời tạo áp lực lên các đồng tiền truyền thống như Bitcoin và Ethereum, nhưng cũng tạo cơ hội cho các token có tính năng bảo mật và tích hợp tài chính.</p>\n<h2>Khuyến nghị nhà đầu tư</h2>\n<p>1. Đối với nhà đầu tư Việt Nam, nên giảm tỷ trọng Bitcoin trong danh mục nếu chưa có kế hoạch chuyển sang các giải pháp kháng lượng tử, đồng thời cân nhắc các đồng coin có lộ trình bảo mật mạnh (Solana, Ethereum 2.0).<br/>2. Xem xét đầu tư vào các stablecoin có nền tảng pháp lý rõ ràng (USDC, USDT) và các dự án DeFi đang nhận đầu tư từ các stablecoin lớn (Ethena, Tether).<br/>3. Nếu muốn khai thác đòn bẩy, hãy ưu tiên các nền tảng có cơ chế bảo hiểm và quản lý rủi ro chặt chẽ (ví dụ Proto).<br/>4. Theo dõi các quy định mới của DOL và SEC, vì chúng sẽ ảnh hưởng đến dòng vốn quốc tế và có thể tạo cơ hội cho các quỹ đầu tư crypto tại Việt Nam.<br/>5. Luôn kiểm tra địa chỉ giao dịch và sử dụng ví đa chữ ký để giảm rủi ro mất mát do lỗi người dùng.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho — <em>The Block</em></li>\n<li>[2] Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo — <em>The Block</em></li>\n<li>[3] Nexo eyes two crypto exchange deals before year-end as funding tightens — <em>Cointelegraph</em></li>\n<li>[4] Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns — <em>The Block</em></li>\n<li>[5] Tether plans stake in Ethena Labs to widen its DeFi reach — <em>Cointelegraph</em></li>\n<li>[6] Anthropic bans use of Claude to develop new ways to break cryptography — <em>The Block</em></li>\n<li>[7] Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says — <em>The Block</em></li>\n<li>[8] Crypto in 401(k)s gets new ground rules from US Labor Department — <em>Cointelegraph</em></li>\n<li>[9] Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage — <em>The Block</em></li>\n<li>[10] SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds — <em>The Block</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "defi",
+        "solana",
+        "thị trường",
+        "đầu tư"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796769633/cryptohieuqua/posts/diem-tin-crypto-08122026-luc-0540-bitcoin-doi-mat-rui-ro-luong-tu-quy-dinh-401k-.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796769633/cryptohieuqua/posts/diem-tin-crypto-08122026-luc-0540-bitcoin-doi-mat-rui-ro-luong-tu-quy-dinh-401k-.jpg",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-08122026-luc-0540-bitcoin-doi-mat-rui-ro-luong-tu-quy-dinh-401k-",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Điểm tin crypto 08/12/2026 lúc 05:40: Bitcoin đối mặt rủi ro lượng tử, quy định 401(k) và động thái DeFi"
+      },
+      "sourceUrl": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+      "sourceTitle": "The Block / Cointelegraph",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+          "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+          "source": "The Block"
+        },
+        {
+          "title": "Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
+          "url": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+          "source": "The Block"
+        },
+        {
+          "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+          "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+          "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+          "source": "The Block"
+        },
+        {
+          "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+          "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+          "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+          "source": "The Block"
+        },
+        {
+          "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+          "source": "The Block"
+        },
+        {
+          "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+          "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+          "url": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+          "source": "The Block"
+        },
+        {
+          "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+          "url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+          "source": "The Block"
+        }
+      ],
+      "publishedAt": "2026-12-08T22:40:33.825Z",
+      "slug": "diem-tin-crypto-08122026-luc-0540-bitcoin-doi-mat-rui-ro-luong-tu-quy-dinh-401k-"
+    },
+    {
       "id": "1796723980831",
       "title": "Điểm tin crypto 08/12/2026 lúc 16:59: An ninh lượng tử, ETF Bitcoin và token hoá vàng",
       "summary": "Các nhà đầu tư phải chú ý tới xu hướng an ninh lượng tử đang lan tỏa, dòng tiền ròng vào ETF Bitcoin tăng mạnh và DBS ra mắt token vàng vật lý – ba yếu tố sẽ định hình thị trường trong tuần tới.",
@@ -38909,16 +38990,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/business/2026/11/08/stablecoin-growth-has-stalled-the-payments-boom-hasn-t",
-    "https://www.theblock.co/news/defi/2026-11-08-web3auth-says-it-frontran-hackers-by-moving-5-6-million-out-of-exposed-keplr-wallets-436029",
-    "https://decrypt.co/382890/ai-data-centers-used-jet-engines-power-turbines",
-    "https://cointelegraph.com/magazine/should-you-leave-australia-to-avoid-47-tax-on-crypto-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/north-korean-hackers-memecoins-launder-binance-hack-elliptic?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/382874/google-nvidia-new-ai-chips-privacy-massive-memory-ai",
-    "https://www.theblock.co/news/regulation/2026-11-09-senate-banking-elizabeth-warren-scrutiny-prediction-markets-trump-crypto-ventures-436898",
-    "https://cointelegraph.com/news/formation-securities-solana-stock-trading-venue-sec-exemption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/business/2026/11/09/robinhood-backs-tokenization-of-its-stock-on-okx-ice-platform-even-as-most-companies-opt-out",
-    "https://decrypt.co/382873/binance-hack-elon-musk-animal-meme-coins-launder-stolen-crypto",
     "https://decrypt.co/382861/bitcoin-limbo-stocks-rebound-us-inflation",
     "https://decrypt.co/382838/nvidias-350-billion-scare-what-happens-if-jensen-huang-leaves",
     "https://www.coindesk.com/markets/2026/11/10/bitcoin-miner-mara-sold-13-597-btc-for-usd1-1-billion-in-six-weeks-plans-to-sell-more",
@@ -39408,10 +39479,19 @@
     "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
     "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
-    "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"
+    "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+    "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+    "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+    "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+    "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+    "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+    "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+    "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/web3/2026/08/29/a-usd1-1-million-crypto-card-hack-crashed-a-neobank-s-token-49|https://www.theblock.co/news/defi/2026-08-29-layer-1-blockchain-fogo-halts-mainnet-after-attacker-receives-400-million-fogo-tokens-10-of-circulating-supply-413064|https://cointelegraph.com/news/polygon-discloses-security-flaws-fixed-in-recent-hard-forks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/business/2026/08/30/from-hawala-to-swift-inside-the-1-000-year-battle-to-move-money-safely|https://decrypt.co/376863/ai-models-hacked-companies-ai-labs-cyber-defenses|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/cronos-network-halt-tectonic-exploit-75-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/magazine/bitcoins-new-quantum-defenses-189m-sol-cancelled-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/376909/white-house-teleprompter-fined-prediction-market-trading",
     "https://www.theblock.co/news/markets/2026-08-31-opensea-solana-nft-trading-413128|https://decrypt.co/376963/hyperliquid-crypto-perps-us-kraken-parent|https://cointelegraph.com/news/webull-canada-crypto-trading-coinbase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -39610,6 +39690,7 @@
     "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811|https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks|https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
     "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864|https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc|https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229|https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224"
+    "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229|https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+    "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618|https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619|https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
