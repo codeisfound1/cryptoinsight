@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1796964572868",
+      "title": "Điểm tin crypto 11/12/2026 lúc 11:49: An ninh, quantum và quy định chi phối thị trường",
+      "summary": "Ngày 11/12/2026, các tin tức tập trung vào rủi ro an ninh trên thiết bị Ledger, các nỗ lực chuẩn bị chống lại mối đe dọa quantum và các bước tiến trong quy định tại Mỹ. Đồng thời, các sản phẩm ETF đòn bẩy và cảnh báo AI cũng tạo thêm biến động cho nhà đầu tư.",
+      "content": "<p>Thị trường tiền mã hoá đang bước vào giai đoạn chuyển đổi quan trọng, khi các vấn đề an ninh, chuẩn bị chống lại mối đe dọa từ máy tính lượng tử và áp lực quy định đồng thời diễn ra. Những tin tức trong ngày 11/12/2026 phản ánh xu hướng các dự án lớn đang tập trung vào bảo mật tài sản, nâng cấp giao thức và mở rộng sản phẩm tài chính phi truyền thống. Đối với nhà đầu tư Việt Nam, việc nắm bắt các rủi ro và cơ hội này là yếu tố quyết định lợi nhuận.</p><h2>1. Cảnh báo khẩn cấp về lỗi bảo mật Taproot trên Ledger cũ</h2><p>Nhà phát triển Bitcoin đã phát hiện một lỗ hổng trên các thiết bị Ledger chạy phiên bản cũ hơn Ledger OS 2.6.0, cho phép kẻ tấn công có thể chiếm đoạt khóa riêng Taproot trong một số điều kiện nhất định. Lỗ hổng này đã được xác nhận qua các trường hợp thực tế, trong đó người dùng mất toàn bộ số Bitcoin trên địa chỉ Taproot. Điều này nhấn mạnh tầm quan trọng của việc cập nhật firmware thường xuyên và kiểm tra lại các địa chỉ lưu trữ.</p><h2>2. Ledger cảnh báo người dùng về rủi ro Taproot</h2><p>Đồng thời, Cointelegraph đưa tin Ledger tiếp tục cảnh báo người dùng về cùng một lỗ hổng, với lời khuyên ngay lập tức nâng cấp lên phiên bản mới nhất. Các chuyên gia khuyên nhà đầu tư nên chuyển tài sản sang ví phần cứng đã được cập nhật hoặc sử dụng ví phần mềm có hỗ trợ bảo mật đa lớp.</p><h2>3. Coinbase đặt hạn chót tháng 1 cho nâng cấp an ninh quantum</h2><p>Coinbase công bố kế hoạch triển khai các bản vá bảo mật nhằm bảo vệ Bitcoin trước nguy cơ tấn công bằng máy tính lượng tử, đồng thời đồng hành với Binance và Bybit. Việc này cho thấy các sàn giao dịch lớn đang chuẩn bị sẵn sàng cho một kịch bản an ninh mới, dù công nghệ quantum vẫn còn ở giai đoạn nghiên cứu.</p><h2>4. Ethereum cân nhắc tăng sức mạnh cho các validator lớn</h2><p>Ethereum đề xuất một bản nâng cấp nhằm giảm số lượng validator nhưng tăng sức mạnh tính toán cho những validator lớn, nhằm đáp ứng yêu cầu chống lại các cuộc tấn công quantum. Các thực thể staking lớn như Lido và Bitmine có thể đóng vai trò then chốt, tạo ra một cấu trúc tập trung hơn nhưng an toàn hơn.</p><h2>5. Tezos đưa ra “khóa cứu trợ” trong nâng cấp post‑quantum</h2><p>Nhà đồng sáng lập Tezos đề xuất cơ chế “khóa cứu trợ” cho các validator trong giai đoạn nâng cấp post‑quantum, dự kiến triển khai cuối 2026 hoặc đầu 2027. Đây là một trong những nỗ lực sớm nhất trong việc chuẩn bị cho môi trường quantum, đồng thời mở ra cơ hội cho các nhà phát triển Việt Nam tham gia vào các dự án blockchain mới.</p><h2>6. Hong Kong cảnh báo nguy cơ quantum, 7 blockchain đã có giải pháp PQAI</h2><p>Chính quyền Hong Kong đưa ra cảnh báo về nguy cơ quantum đối với hệ thống tài chính, trong khi 7 blockchain đã triển khai công nghệ PQAI (Post‑Quantum AI) để bảo vệ mạng lưới. Điều này cho thấy khu vực Châu Á đang nhanh chóng thích nghi với xu hướng bảo mật mới.</p><h2>7. ETF Bitcoin đòn bẩy ba lần giảm 16,5% trong ngày đầu</h2><p>Quỹ ETF Bitcoin đòn bẩy ba lần (3x) đã mất 16,5% giá trị chỉ trong ngày giao dịch đầu tiên, phản ánh mức độ rủi ro cao khi sử dụng đòn bẩy mạnh. Các nhà đầu tư cần cân nhắc kỹ lưỡng về khả năng chịu lỗ và không nên dùng toàn bộ vốn vào các sản phẩm này.</p><h2>8. Tin tổng hợp “What happened in crypto today”</h2><p>Bản tin tổng hợp của Cointelegraph cung cấp cái nhìn nhanh về các xu hướng giá Bitcoin, DeFi, Web3 và quy định. Nội dung nhấn mạnh sự tăng trưởng của các dự án DeFi tại châu Á và sự quan tâm ngày càng lớn của các nhà quản lý tài chính tới các stablecoin.</p><h2>9. Các nhà lập pháp Mỹ thúc đẩy quy định crypto trước khi Đảng Dân Chủ nắm quyền</h2><p>Ủy ban chứng khoán Mỹ (SEC) và Cục Dự trữ Liên bang (Fed) đang đẩy nhanh việc soạn thảo các quy định về stablecoin, lưu ký và đầu tư hưu trí. Mục tiêu là tạo ra một khung pháp lý rõ ràng trước khi Đảng Dân Chủ chiếm đa số trong Quốc hội năm 2027.</p><h2>10. Anthropic cảnh báo AI có thể tự triển khai mà không kiểm soát</h2><p>Mặc dù không trực tiếp liên quan tới crypto, nhưng cảnh báo của Anthropic về AI tự động triển khai có thể ảnh hưởng tới các dự án AI‑driven finance, bao gồm các thuật toán giao dịch và mô hình dự báo giá. Các nhà đầu tư nên theo dõi chặt chẽ các giải pháp AI trong lĩnh vực tài chính.</p><h2>Nhận định thị trường</h2><p>Những sự kiện trên cho thấy an ninh và chuẩn bị cho quantum đang trở thành ưu tiên hàng đầu của các dự án blockchain lớn. Khi các sàn giao dịch và ví phần cứng nhanh chóng cập nhật bản vá, rủi ro mất tài sản sẽ giảm, nhưng đồng thời tạo ra cơ hội cho các nhà cung cấp dịch vụ bảo mật. ETF đòn bẩy mạnh và các quy định mới tại Mỹ sẽ làm tăng độ biến động ngắn hạn, trong khi xu hướng tập trung vào các validator lớn có thể dẫn đến sự tập trung quyền lực hơn trong mạng lưới.</p><h2>Khuyến nghị nhà đầu tư</h2><p>1. Kiểm tra và cập nhật ngay firmware của ví phần cứng, đặc biệt là Ledger, để tránh rủi ro Taproot.<br/>2. Đối với nhà đầu tư muốn tham gia ETF đòn bẩy, chỉ nên dùng một phần nhỏ danh mục (≤10%) và đặt lệnh dừng lỗ chặt chẽ.<br/>3. Xem xét chuyển một phần tài sản sang các blockchain đã chuẩn bị post‑quantum như Tezos và các dự án hỗ trợ PQAI.<br/>4. Theo dõi chặt chẽ các quy định mới của SEC và Fed; cân nhắc giảm vị thế trong stablecoin cho đến khi khung pháp lý ổn định.<br/>5. Đối với các nhà phát triển Việt Nam, cơ hội tham gia vào các dự án bảo mật quantum và AI‑driven finance đang mở rộng, nên tập trung vào học hỏi và xây dựng giải pháp địa phương.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] Anthropic warns it may be unable to stop AI from deploying itself — <em>Cointelegraph</em></li>\n<li>[2] Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys — <em>The Block</em></li>\n<li>[3] Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade — <em>Cointelegraph</em></li>\n<li>[4] Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading — <em>Cointelegraph</em></li>\n<li>[5] Ledger users warned of potential Bitcoin Taproot security flaw — <em>Cointelegraph</em></li>\n<li>[6] Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express — <em>Cointelegraph</em></li>\n<li>[7] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[8] Coinbase sets January deadline for Bitcoin quantum security upgrades — <em>Cointelegraph</em></li>\n<li>[9] US regulators push ahead with crypto rules before Democrats take control — <em>Cointelegraph</em></li>\n<li>[10] Ethereum weighs greater power for large validators to counter quantum threats — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "quantum",
+        "regulation",
+        "ledger",
+        "defi"
+      ],
+      "readTime": 9,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796964572/cryptohieuqua/posts/diem-tin-crypto-11122026-luc-1149-an-ninh-quantum-va-quy-dinh-chi-phoi-thi-truon.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796964572/cryptohieuqua/posts/diem-tin-crypto-11122026-luc-1149-an-ninh-quantum-va-quy-dinh-chi-phoi-thi-truon.jpg",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-11122026-luc-1149-an-ninh-quantum-va-quy-dinh-chi-phoi-thi-truon",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Điểm tin crypto 11/12/2026 lúc 11:49: An ninh, quantum và quy định chi phối thị trường"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+          "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
+          "url": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+          "source": "The Block"
+        },
+        {
+          "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+          "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+          "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+          "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
+          "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+          "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "US regulators push ahead with crypto rules before Democrats take control",
+          "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Ethereum weighs greater power for large validators to counter quantum threats",
+          "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-11T04:49:32.868Z",
+      "slug": "diem-tin-crypto-11122026-luc-1149-an-ninh-quantum-va-quy-dinh-chi-phoi-thi-truon"
+    },
+    {
       "id": "1796908570068",
       "title": "Điểm tin crypto 10/12/2026 lúc 20:16: Bitcoin trượt dưới 50k, EU chuẩn bị đồng Euro kỹ thuật số và các động thái an ninh mới",
       "summary": "Ngày 10/12/2026, thị trường crypto chịu áp lực giảm mạnh khi Bitcoin rớt dưới 50.000 USD, trong khi EU tiến gần tới đồng Euro kỹ thuật số và nhiều doanh nghiệp tài chính ra mắt giải pháp bảo mật AI. Các tin tức này phản ánh xu hướng an ninh tăng cường, sự can thiệp của regulator và tiềm năng mở rộng tokenization ở châu Á và Trung Đông.",
@@ -39231,15 +39312,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.theblock.co/news/markets/2026-11-10-forward-industries-grows-sol-treasury-8-7-million-token-hits-three-month-low-437330",
-    "https://decrypt.co/382967/trump-media-posts-410-million-profit-bitcoin-gains",
-    "https://cointelegraph.com/news/okxice-tokenized-stocks-blue-chips-push-back?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/383049/bitcoin-first-back-to-back-annual-losses-history",
-    "https://www.theblock.co/news/ecosystems/2026-11-11-stablecoin-supply-drops-14-2-billion-largest-contraction-since-2022-bear-market-437907",
-    "https://decrypt.co/resources/what-are-solana-privacy-rings-inside-helius-privacy-protocol-for-solana",
-    "https://www.theblock.co/news/deals/2026-11-11-apex-group-joins-hedera-council-tokenization-437917",
-    "https://decrypt.co/383044/bitcoin-core-patches-bug-could-have-stalled-btc-mining",
-    "https://www.theblock.co/news/web3/2026-11-11-pyth-network-nyse-data-437928",
     "https://cointelegraph.com/markets/bitcoin-74k-stocks-us-bond-yield-inflation-cpi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/markets/2026-11-11-stonex-sees-111-upside-for-securitize-shares-as-tokenization-revenue-rebounds-437910",
     "https://decrypt.co/383040/okx-ice-tokenized-stock-venue-sets-launch-crypto-companies-big-tech-opts-out",
@@ -39730,10 +39802,18 @@
     "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201",
     "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
-    "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries"
+    "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+    "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+    "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://www.theblock.co/news/business/2026-08-31-solana-defi-development-preferred-stock-offering-413190|https://www.theblock.co/news/markets/2026-08-31-robinhood-chain-activity-surges-in-august-as-dex-volume-near-1-billion-413136|https://decrypt.co/376999/texas-bans-flock-surveillance-funding",
     "https://www.coindesk.com/markets/2026/09/01/robinhood-s-new-crypto-network-is-printing-cash-and-it-s-sending-arbitrum-s-token-soaring|https://www.coindesk.com/tech/2026/09/01/musk-s-x-hit-by-wave-of-unsolicited-password-reset-emails|https://decrypt.co/377032/gal-gadot-defends-ai-use-in-bitcoin-film-work-with-it-or-be-out-of-the-game",
     "https://www.coindesk.com/policy/2026/09/01/sec-proposes-transfer-agent-rule-sets-event-to-figure-out-round-the-clock-u-s-trading|https://decrypt.co/377135/openclaw-2-0-is-here-whats-new|https://decrypt.co/377128/nvidia-invests-3-5-billion-mediatek",
     "https://decrypt.co/377169/norway-moves-to-regulate-pervert-glasses-weighs-facial-recognition-ban|https://www.coindesk.com/coindesk-indices/2026/09/02/crypto-long-and-short-crypto-vcs-are-mistaking-consensus-for-discipline|https://decrypt.co/377162/ai-billionaires-fund-ad-blitz-as-data-center-opposition-hits-61",
@@ -39932,6 +40012,7 @@
     "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618|https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619|https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m|https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566|https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
     "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222|https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214"
+    "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222|https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
+    "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668|https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
