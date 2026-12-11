@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1796997232301",
+      "title": "Điểm tin crypto 11/12/2026 lúc 20:53: Tổng hợp 10 sự kiện quan trọng ảnh hưởng thị trường",
+      "summary": "Ngày 11/12/2026, các tin tức từ Cointelegraph, Decrypt và The Block cho thấy xu hướng tăng cường an ninh sau quantum, hoạt động bất thường trên các chuỗi lớn và áp lực pháp lý đối với máy ATM Bitcoin. Những diễn biến này sẽ định hình chiến lược đầu tư trong tuần tới, đặc biệt đối với nhà đầu tư Việt Nam.",
+      "content": "<p>Thị trường tiền điện tử ngày 11/12/2026 đang trải qua một loạt sự kiện đa dạng, từ vấn đề bảo mật sau quantum đến hoạt động bất thường trên các chuỗi lớn và áp lực pháp lý đối với các máy ATM Bitcoin. Những tin tức này không chỉ ảnh hưởng tới giá cả mà còn tạo ra các xu hướng dài hạn về an ninh, quy định và cơ hội đầu tư mới. Dưới đây là phân tích chi tiết từng tin, kèm theo nhận định chung và khuyến nghị cho nhà đầu tư Việt Nam.</p>\n<h2>1. Ledger xác nhận lỗi Taproot và khuyến cáo di chuyển tiền ngay</h2>\n<p>Ledger, nhà cung cấp ví phần cứng lớn nhất thế giới, vừa công bố rằng các phiên bản ứng dụng Bitcoin dưới 2.6.0 có lỗ hổng ảnh hưởng tới địa chỉ Taproot. Người dùng đang sở hữu Bitcoin trên Taproot được yêu cầu chuyển tiền sang ví cập nhật ngay trong ngày để tránh rủi ro mất mát. Lỗ hổng này đã được vá vào tháng 11, nhưng việc công bố rộng rãi khiến cộng đồng lo ngại về khả năng khai thác trong thời gian ngắn. Đối với nhà đầu tư Việt Nam, việc nhanh chóng cập nhật firmware và di chuyển quỹ là bước cần thiết để bảo vệ tài sản.</p>\n<h2>2. Zcash triển khai địa chỉ post‑quantum trên testnet, tạm ngừng nạp Sapling</h2>\n<p>Zcash đang thử nghiệm địa chỉ chịu được tấn công quantum (Bonsai) trên testnet và đồng thời đóng băng các khoản nạp mới vào pool riêng tư Sapling cũ. Đây là một trong những nỗ lực đầu tiên của một dự án privacy‑coin hướng tới an ninh sau quantum. Mặc dù chưa có ngày ra mắt mainnet, nhưng xu hướng này cho thấy các dự án sẽ ưu tiên bảo mật dài hạn, tạo cơ hội cho các nhà đầu tư quan tâm tới công nghệ bảo mật mới.</p>\n<h2>3. Ba địa chỉ Ethereum ngủ đông di chuyển 133 triệu USD ETH</h2>\n<p>Ba địa chỉ Ethereum đã hoạt động sau hơn 10 năm không giao dịch, chuyển tổng cộng hơn 90.000 ETH, tương đương khoảng 133 triệu USD. Sự kiện này làm dấy lên câu hỏi về nguồn gốc và mục đích của khối lượng lớn này, đồng thời có khả năng tạo áp lực ngắn hạn lên giá ETH nếu các quỹ này được bán ra. Đối với nhà đầu tư Việt, cần theo dõi khối lượng giao dịch trên các sàn nội địa để kịp thời phản ứng.</p>\n<h2>4. Cuộc đua post‑quantum của Crypto tăng tốc</h2>\n<p>Theo Decrypt, Coinbase công bố chi tiết kế hoạch chuyển sang công nghệ post‑quantum, trong khi các nhà phát triển Ethereum đang hy sinh một số tính năng trong roadmap để đẩy nhanh tiến độ. Điều này phản ánh nhận thức chung rằng quantum computing sẽ là mối đe dọa thực tế trong vòng 5‑10 năm tới, và các dự án lớn đang chuẩn bị sẵn sàng.</p>\n<h2>5. Đề xuất THORChain cho phép node từ chối giao dịch bất hợp pháp</h2>\n<p>THORChain đề xuất cho phép các node operator tự động lọc ví liên quan tới hoạt động phi pháp mà không cần thay đổi quy tắc đồng thuận. Tuy nhiên, việc này có thể làm giảm phần thưởng cho node. Đối với nhà đầu tư Việt, đây là tín hiệu cho thấy các giao thức DeFi đang chịu áp lực từ cơ quan quản lý, và các dự án sẽ phải cân bằng giữa tính phi tập trung và tuân thủ pháp luật.</p>\n<h2>6. Robinhood tăng 117% hợp đồng sự kiện khi khối lượng giao dịch crypto giảm một nửa</h2>\n<p>Robinhood thấy sự quan tâm tăng mạnh vào các hợp đồng dự đoán (event contracts) khi khối lượng giao dịch crypto giảm gần 50% so với năm trước. Điều này cho thấy nhà đầu tư đang chuyển hướng sang các công cụ tài chính phức tạp hơn để tìm kiếm lợi nhuận trong môi trường giao dịch thắt chặt.</p>\n<h2>7. Baltimore kiện hai công ty máy ATM Bitcoin</h2>\n<p>Thành phố Baltimore kiện Bitstop và Express BTM vì không ngăn chặn các vụ lừa đảo tại các máy ATM của họ. Sự kiện này phản ánh xu hướng các địa phương ở Mỹ và châu Âu siết chặt quy định đối với máy ATM crypto, có thể dẫn đến giảm số lượng máy và tăng chi phí giao dịch tại chỗ.</p>\n<h2>8. Tổng quan tin tức ngày hôm nay</h2>\n<p>Bài viết \"Here’s what happened in crypto today\" của Cointelegraph tổng hợp các xu hướng chính: giá Bitcoin dao động nhẹ, DeFi tiếp tục thu hút vốn, và các quy định mới ở châu Âu đang được thảo luận. Đây là nguồn tin nhanh giúp nhà đầu tư cập nhật toàn cảnh thị trường.</p>\n<h2>9. Ledger khẳng định lỗ hổng Taproot đã được vá vào tháng 11</h2>\n<p>Ledger nhấn mạnh rằng bản vá đã được phát hành vào tháng 11 và khuyến cáo người dùng cập nhật ngay lập tức. Điều này giảm bớt lo ngại về việc lỗ hổng vẫn còn tồn tại, nhưng nhắc nhở cộng đồng không nên trì hoãn việc cập nhật phần mềm.</p>\n<h2>10. Zcash testnet bổ sung địa chỉ post‑quantum, đóng băng Sapling</h2>\n<p>Phiên bản testnet mới của Zcash không chỉ giới thiệu địa chỉ Bonsai mà còn tạm dừng nạp tiền vào pool Sapling, nhằm bảo vệ người dùng khỏi các rủi ro tiềm ẩn khi công nghệ quantum trở nên khả dụng. Đây là một bước đi chiến lược để duy trì tính riêng tư và an toàn.</p>\n<h2>Nhận định thị trường chung</h2>\n<p>Những sự kiện trên cho thấy ba xu hướng chính: (1) An ninh sau quantum đang trở thành ưu tiên hàng đầu, (2) Các dự án DeFi và nền tảng giao dịch đang tìm cách tạo ra sản phẩm tài chính mới để bù đắp giảm thanh khoản, và (3) Áp lực pháp lý ngày càng mạnh mẽ, đặc biệt đối với các kênh giao dịch truyền thống như máy ATM. Đối với thị trường Việt Nam, nơi mà khối lượng giao dịch crypto đang tăng trưởng ổn định, các xu hướng này sẽ ảnh hưởng trực tiếp tới quyết định đầu tư và chiến lược quản lý rủi ro.</p>\n<h2>Khuyến nghị nhà đầu tư</h2>\n<p>- Cập nhật ngay firmware ví phần cứng (Ledger, Trezor) và di chuyển Bitcoin từ địa chỉ Taproot cũ nếu chưa làm.<br>- Theo dõi sát sao các dự án đang triển khai công nghệ post‑quantum (Zcash, Ethereum) để cân nhắc đầu tư vào các token liên quan.<br>- Đối với ETH, nên quan sát khối lượng giao dịch lớn từ các địa chỉ ngủ đông; nếu có dấu hiệu bán tháo, cân nhắc giảm vị thế ngắn hạn.<br>- Tránh đầu tư vào các máy ATM Bitcoin tại các khu vực có rủi ro pháp lý cao; thay vào đó, ưu tiên sử dụng sàn giao dịch uy tín.<br>- Xem xét đa dạng hoá danh mục bằng các token DeFi có tính năng dự đoán (event contracts) để tận dụng xu hướng tăng trưởng của chúng.<br>- Luôn duy trì quản lý rủi ro chặt chẽ, đặt stop‑loss và không bỏ qua các cảnh báo bảo mật từ nhà cung cấp ví.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[2] Morning Minute: Crypto’s Race to Post-Quantum Accelerates — <em>Decrypt</em></li>\n<li>[3] Robinhood event contracts increase 117% as crypto trading volume nearly halves — <em>Cointelegraph</em></li>\n<li>[4] Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today — <em>The Block</em></li>\n<li>[5] Zcash testnet adds post-quantum addresses, freezes Sapling deposits — <em>Cointelegraph</em></li>\n<li>[6] Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears — <em>Decrypt</em></li>\n<li>[7] Ledger says Bitcoin Taproot flaw was patched in November — <em>Cointelegraph</em></li>\n<li>[8] Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years — <em>The Block</em></li>\n<li>[9] Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads — <em>Decrypt</em></li>\n<li>[10] THORChain proposal offers nodes a way to turn away illicit funds — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "zcash",
+        "thorchain",
+        "thị trường",
+        "đầu tư"
+      ],
+      "readTime": 9,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796997231/cryptohieuqua/posts/diem-tin-crypto-11122026-luc-2053-tong-hop-10-su-kien-quan-trong-anh-huong-thi-t.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796997231/cryptohieuqua/posts/diem-tin-crypto-11122026-luc-2053-tong-hop-10-su-kien-quan-trong-anh-huong-thi-t.jpg",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-11122026-luc-2053-tong-hop-10-su-kien-quan-trong-anh-huong-thi-t",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Điểm tin crypto 11/12/2026 lúc 20:53: Tổng hợp 10 sự kiện quan trọng ảnh hưởng thị trường"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / Decrypt / The Block",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+          "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+          "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+          "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+          "source": "The Block"
+        },
+        {
+          "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
+          "url": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
+          "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+          "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+          "source": "The Block"
+        },
+        {
+          "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+          "url": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+          "source": "Decrypt"
+        },
+        {
+          "title": "THORChain proposal offers nodes a way to turn away illicit funds",
+          "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-11T13:53:52.301Z",
+      "slug": "diem-tin-crypto-11122026-luc-2053-tong-hop-10-su-kien-quan-trong-anh-huong-thi-t"
+    },
+    {
       "id": "1796964572868",
       "title": "Điểm tin crypto 11/12/2026 lúc 11:49: An ninh, quantum và quy định chi phối thị trường",
       "summary": "Ngày 11/12/2026, các tin tức tập trung vào rủi ro an ninh trên thiết bị Ledger, các nỗ lực chuẩn bị chống lại mối đe dọa quantum và các bước tiến trong quy định tại Mỹ. Đồng thời, các sản phẩm ETF đòn bẩy và cảnh báo AI cũng tạo thêm biến động cho nhà đầu tư.",
@@ -39312,15 +39393,6 @@
     }
   ],
   "publishedUrls": [
-    "https://cointelegraph.com/markets/bitcoin-74k-stocks-us-bond-yield-inflation-cpi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/markets/2026-11-11-stonex-sees-111-upside-for-securitize-shares-as-tokenization-revenue-rebounds-437910",
-    "https://decrypt.co/383040/okx-ice-tokenized-stock-venue-sets-launch-crypto-companies-big-tech-opts-out",
-    "https://www.coindesk.com/tech/2026/11/12/zcash-holders-to-vote-on-pulling-50-000-zec-from-grants-treasury",
-    "https://www.coindesk.com/tech/2026/11/12/bitcoin-core-reveals-bug-that-made-thousands-of-nodes-trust-any-stranger-on-tor",
-    "https://www.coindesk.com/tech/2026/11/12/ripple-s-bank-lending-system-moves-closer-to-launch-on-the-xrp-ledger",
-    "https://cointelegraph.com/news/binance-cso-foreshadowed-6b-hack-tactic-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/newsletters/the-daily/2026-11-11-bitcoin-outlook-christmas-bitmine-net-loss-more-crypto-news-438430",
-    "https://www.coindesk.com/markets/2026/11/12/bitcoin-listless-nvidia-perps-crash-7-as-ceo-jensen-huang-reportedly-faces-the-axe",
     "https://www.theblock.co/news/business/2026-11-11-solana-company-reports-q3-revenue-growth-438448",
     "https://www.theblock.co/news/business/2026-11-11-nvidia-perps-board-weighs-ousting-jensen-huang-438447",
     "https://cointelegraph.com/news/msci-confirms-strategys-removal-from-indexes-end-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -39811,10 +39883,18 @@
     "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+    "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+    "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+    "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+    "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+    "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/markets/2026/09/01/robinhood-s-new-crypto-network-is-printing-cash-and-it-s-sending-arbitrum-s-token-soaring|https://www.coindesk.com/tech/2026/09/01/musk-s-x-hit-by-wave-of-unsolicited-password-reset-emails|https://decrypt.co/377032/gal-gadot-defends-ai-use-in-bitcoin-film-work-with-it-or-be-out-of-the-game",
     "https://www.coindesk.com/policy/2026/09/01/sec-proposes-transfer-agent-rule-sets-event-to-figure-out-round-the-clock-u-s-trading|https://decrypt.co/377135/openclaw-2-0-is-here-whats-new|https://decrypt.co/377128/nvidia-invests-3-5-billion-mediatek",
     "https://decrypt.co/377169/norway-moves-to-regulate-pervert-glasses-weighs-facial-recognition-ban|https://www.coindesk.com/coindesk-indices/2026/09/02/crypto-long-and-short-crypto-vcs-are-mistaking-consensus-for-discipline|https://decrypt.co/377162/ai-billionaires-fund-ad-blitz-as-data-center-opposition-hits-61",
     "https://decrypt.co/377232/anthropic-security-claude-ai-hacks|https://decrypt.co/377231/afterquery-ai-tradining-data-unicorn-y-combinator|https://decrypt.co/377230/fbi-seizes-560k-crypto-hamas",
@@ -40013,6 +40093,7 @@
     "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m|https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566|https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
     "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222|https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
-    "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668|https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668|https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates|https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
