@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797132124581",
+      "title": "Điểm tin crypto 13/12/2026 lúc 10:21: Bitcoin, AI và rủi ro an ninh chiếm ưu thế",
+      "summary": "Ngày 13/12/2026, các tin tức tập trung vào việc nâng cấp ký thuật Bitcoin, dòng tiền ròng vào ETF Bitcoin, cùng những lo ngại về an ninh và vai trò của AI trong crypto. Các diễn biến này tạo nên xu hướng tăng cường bảo mật và khai thác tiềm năng AI, đồng thời gây áp lực giá ngắn hạn cho Bitcoin tại thị trường Việt Nam.",
+      "content": "<p>Thị trường tiền mã hoá hôm nay đang chịu áp lực từ nhiều góc độ: an ninh mạng, đổi mới công nghệ ký thuật, dòng tiền vào quỹ ETF và sự can thiệp của trí tuệ nhân tạo (AI). Đối với nhà đầu tư Việt Nam, việc nắm bắt những tín hiệu này giúp điều chỉnh danh mục đầu tư một cách cân bằng giữa rủi ro và cơ hội.</p><h2>1. Bitcoin cryptographer khẳng định nâng cấp ký thuật là ưu tiên hàng đầu</h2><p>Tim Ruffing, một chuyên gia mật mã Bitcoin, cảnh báo rằng một cuộc tấn công mới được phát hiện bởi OpenAI và Anthropic có thể gây ra chi phí một lần lớn, sau đó việc phá vỡ mỗi khóa sẽ trở nên rẻ hơn. Điều này thúc đẩy cộng đồng Bitcoin cần chuyển sang các thuật toán ký thuật mới (post‑quantum) để bảo vệ mạng lưới trước các mối đe dọa từ máy tính lượng tử và AI.</p><p><strong>Giải thích:</strong> “Ký thuật” (cryptography) là phương pháp mã hoá dữ liệu; khi máy tính lượng tử mạnh lên, các thuật toán hiện tại (ECDSA) có thể bị phá vỡ, vì vậy cần chuyển sang các thuật toán chịu được lượng tử (post‑quantum).</p><h2>2. Bitcoin ETFs chấm dứt chuỗi rút vốn 6 tuần, thu về 571 triệu USD</h2><p>Trong tuần vừa qua, quỹ ETF Bitcoin và Hyperliquid là hai trong 15 danh mục duy nhất ghi nhận dòng tiền vào, với tổng cộng khoảng 571 triệu USD, trong đó ETF spot Mỹ đóng góp 493,3 triệu USD. Đây là dấu hiệu tích cực cho thanh khoản và niềm tin nhà đầu tư sau một giai đoạn rút vốn kéo dài.</p><p><strong>Ý nghĩa:</strong> Dòng tiền vào ETF thường kéo theo tăng nhu cầu mua Bitcoin thực tế, hỗ trợ giá ngắn hạn và tạo môi trường thuận lợi cho các nhà đầu tư Việt Nam muốn tiếp cận Bitcoin qua sản phẩm tài chính truyền thống.</p><h2>3. Scaramucci dự báo Bitcoin có thể giảm xuống mức 30.000 USD</h2><p>Nhà phân tích và cựu chính trị gia Anthony Scaramucci cho rằng Bitcoin có thể rơi vào mức giá thấp 30.000 USD trong thời gian tới, đồng thời nhắc tới việc đang nghiên cứu nâng cấp post‑quantum và post‑AI cho Bitcoin. Giá hiện tại của BTC ở mức 48.014 USD, tăng 1,27%.</p><p>Đối với nhà đầu tư Việt, mức giảm này có thể tạo cơ hội mua vào, nhưng cũng đồng thời phản ánh rủi ro từ bất ổn công nghệ và chính sách.</p><h2>4. CEO Coinbase cho rằng crypto sẽ trở thành tiền tệ ưu tiên cho AI</h2><p>Brian Armstrong, CEO Coinbase, khẳng định crypto có các bằng chứng toán học và bảo đảm mà tiền fiat không có, sẽ trở thành đồng tiền ưu tiên cho các hệ thống AI. Điều này mở ra tiềm năng tích hợp thanh toán tự động trong các mô hình AI, tăng nhu cầu sử dụng các token như ETH và các stablecoin.</p><h2>5. AI đang săn lùng lỗi trong mã nguồn crypto và mật mã</h2><p>Bài viết của Decrypt mô tả cách các mô hình AI đang được dùng để phát hiện lỗi trong code và thuật toán mật mã, vừa là công cụ hỗ trợ auditor, vừa là mối nguy hiểm nếu kẻ tấn công sử dụng trước. Đây là một xu hướng mới, đòi hỏi các dự án phải tăng cường kiểm thử bảo mật bằng AI.</p><h2>6. Ledger xác nhận lỗi trong ứng dụng Bitcoin</h2><p>Ledger công bố một lỗ hổng trong ứng dụng Bitcoin của mình, có thể ảnh hưởng tới việc ký giao dịch. Mặc dù không có báo cáo mất mát lớn, nhưng sự cố này nhắc nhở nhà đầu tư cần cập nhật firmware và sử dụng ví lạnh đáng tin cậy.</p><h2>7. ECB cân nhắc đồng Euro kỹ thuật số linh hoạt với “cryptoagility”</h2><p>Ngân hàng Trung ương châu Âu (ECB) đang nghiên cứu kiến trúc cho đồng Euro kỹ thuật số cho phép thay đổi thuật toán mật mã một cách nhanh chóng. Mặc dù chưa triển khai, nhưng xu hướng này cho thấy các ngân hàng trung ương đang học hỏi từ công nghệ crypto để tăng tính linh hoạt và bảo mật.</p><h2>8. Lập pháp Mỹ muốn hủy khung dự đoán thị trường của CFTC</h2><p>Đại biểu Dina Titus đề xuất hủy bỏ quy định mới của CFTC về thị trường dự đoán, cho rằng nó xâm phạm quyền của các bang và bộ lạc trong việc quản lý cá cược thể thao. Quy định này có thể ảnh hưởng tới các nền tảng dự đoán crypto, làm giảm sự hấp dẫn của các sản phẩm tài chính phi truyền thống.</p><h2>9. Hacker chiếm 5,2 triệu USD từ giao thức Solana Hylo trong 12 giây</h2><p>Trong một vụ tấn công nhanh chóng, hacker đã rút 5,2 triệu USD từ giao thức DeFi Hylo trên Solana chỉ trong 12 giây, để lại thông điệp “gg no re”. Sự kiện này nhấn mạnh rủi ro bảo mật trong các dự án DeFi, đặc biệt là trên chuỗi Solana có tốc độ cao nhưng đôi khi thiếu kiểm soát.</p><h2>10. Tổng hợp tin crypto hôm nay (Cointelegraph)</h2><p>Cointelegraph cung cấp bản tin tổng hợp các xu hướng giá, tin tức blockchain, DeFi, Web3 và quy định. Đây là nguồn tin nhanh cho nhà đầu tư muốn cập nhật mọi diễn biến trong ngày.</p><h2>Nhận định thị trường</h2><p>Ba xu hướng chính nổi bật: (1) Bảo mật và nâng cấp ký thuật đang trở thành ưu tiên chiến lược, (2) Dòng tiền vào ETF Bitcoin tạo nền tảng hỗ trợ giá ngắn hạn, (3) AI vừa là công cụ hỗ trợ kiểm thử, vừa là mối nguy hiểm tiềm tàng. Đối với Việt Nam, khi thị trường nội địa vẫn còn hạn chế về sản phẩm tài chính crypto, các nhà đầu tư sẽ dựa vào ETF, ví lạnh và các sàn giao dịch quốc tế để tham gia.</p><h2>Khuyến nghị nhà đầu tư</h2><p>- Đối với Bitcoin: Theo dõi mức hỗ trợ 45.000 USD và kháng cự 52.000 USD; nếu giá giảm dưới 45.000 USD, cân nhắc mua vào với mức rủi ro trung bình, đồng thời chuẩn bị cho khả năng nâng cấp post‑quantum trong 12‑18 tháng tới.</p><p>- Ethereum và các token DeFi: Lợi nhuận ngắn hạn vẫn khả thi nhờ nhu cầu AI và ETF; tuy nhiên, tránh các dự án DeFi chưa được audit AI đầy đủ (như Hylo).</p><p>- An ninh ví: Nâng cấp firmware Ledger, sử dụng ví lạnh và đa chữ ký để giảm rủi ro lỗ hổng.</p><p>- Theo dõi quy định: Các thay đổi của CFTC và ECB có thể tạo ra cơ hội hoặc rủi ro cho các sản phẩm phái sinh và stablecoin.</p><p>Nhìn chung, nhà đầu tư Việt Nam nên duy trì danh mục đa dạng, ưu tiên các tài sản có thanh khoản cao và bảo mật mạnh, đồng thời chuẩn bị cho các đợt điều chỉnh giá ngắn hạn do tin tức công nghệ và quy định.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’ — <em>The Block</em></li>\n<li>[2] Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses — <em>The Block</em></li>\n<li>[3] ‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds — <em>The Block</em></li>\n<li>[4] How AI Is Hunting Bugs in Crypto Code and Cryptography — <em>Decrypt</em></li>\n<li>[5] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[6] Coinbase chief Armstrong says crypto will become preferred currency of AI — <em>Cointelegraph</em></li>\n<li>[7] Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report — <em>Cointelegraph</em></li>\n<li>[8] ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says — <em>Cointelegraph</em></li>\n<li>[9] Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more — <em>The Block</em></li>\n<li>[10] US lawmaker moves to block CFTC’s prediction market framework — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "defi",
+        "nft",
+        "thị trường",
+        "crypto"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797132123/cryptohieuqua/posts/diem-tin-crypto-13122026-luc-1021-bitcoin-ai-va-rui-ro-an-ninh-chiem-uu-the.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797132123/cryptohieuqua/posts/diem-tin-crypto-13122026-luc-1021-bitcoin-ai-va-rui-ro-an-ninh-chiem-uu-the.jpg",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-13122026-luc-1021-bitcoin-ai-va-rui-ro-an-ninh-chiem-uu-the",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Điểm tin crypto 13/12/2026 lúc 10:21: Bitcoin, AI và rủi ro an ninh chiếm ưu thế"
+      },
+      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+      "sourceTitle": "The Block / Decrypt / Cointelegraph",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+          "source": "The Block"
+        },
+        {
+          "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+          "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+          "source": "The Block"
+        },
+        {
+          "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+          "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+          "source": "The Block"
+        },
+        {
+          "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+          "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+          "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+          "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+          "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+          "source": "The Block"
+        },
+        {
+          "title": "US lawmaker moves to block CFTC’s prediction market framework",
+          "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-13T03:22:04.581Z",
+      "slug": "diem-tin-crypto-13122026-luc-1021-bitcoin-ai-va-rui-ro-an-ninh-chiem-uu-the"
+    },
+    {
       "id": "1797083505315",
       "title": "Điểm tin crypto 12/12/2026 lúc 20:51: Thị trường biến động với AI, đồng Euro kỹ thuật số và rủi ro bảo mật",
       "summary": "Ngày 12/12/2026, các tin tức crypto nổi bật bao gồm quan điểm của Coinbase về tiền kỹ thuật số cho AI, ECB xem xét đồng Euro kỹ thuật số linh hoạt, và các lỗ hổng bảo mật của Ledger. Những diễn biến này tạo áp lực lên giá Bitcoin, đồng thời mở ra cơ hội cho các dự án DeFi và thanh toán xuyên biên giới tại Việt Nam.",
@@ -39555,10 +39636,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/383098/anchorage-digital-stablecoins-settle-payments-visa-network",
-    "https://www.coindesk.com/markets/2026/11/13/spacex-tesla-merger-talks-put-30-000-bitcoin-back-in-focus",
-    "https://www.theblock.co/news/defi/2026-11-13-trm-labs-beacon-concierge-439609",
-    "https://www.theblock.co/news/regulation/2026-11-12-white-house-crypto-picks-sec-cftc-439175",
     "https://www.theblock.co/newsletters/the-daily/2026-11-12-bitcoin-12-week-low-strategy-metaplanet-msci-more-crypto-news-439049",
     "https://www.coindesk.com/markets/2026/11/13/bitcoin-dips-below-usd70-000-as-selloff-gathers-pace",
     "https://cointelegraph.com/news/trump-nominates-hester-peirce-successor-among-sec-cftc-picks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -40054,10 +40131,13 @@
     "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
+    "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+    "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+    "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+    "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+    "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography"
   ],
   "publishedBatchKeys": [
-    "https://decrypt.co/377232/anthropic-security-claude-ai-hacks|https://decrypt.co/377231/afterquery-ai-tradining-data-unicorn-y-combinator|https://decrypt.co/377230/fbi-seizes-560k-crypto-hamas",
     "https://www.coindesk.com/coindesk-indices/2026/09/03/crypto-for-advisors-why-crypto-earnings-reports-can-be-misleading|https://www.coindesk.com/tech/2026/09/03/a-memecoin-making-app-becomes-crypto-s-top-fee-generators-as-robinhood-chain-activity-explodes|https://www.coindesk.com/business/2026/09/03/bitget-in-talks-with-wall-street-giants-including-blackrock-for-asian-distribution",
     "https://www.coindesk.com/business/2026/09/03/amc-ceo-blasts-robinhood-for-stock-token-putting-synthetic-shares-in-spotlight|https://cointelegraph.com/magazine/tether-sued-over-frozen-pig-butcher-coins-6600-students-get-crypto-loans-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/377370/utah-websites-check-vpn-age-verification",
     "https://decrypt.co/377411/bitmex-co-founder-ben-delo-gives-farages-reform-uk-another-4-million|https://www.coindesk.com/business/2026/09/04/amc-ceo-tells-robinhood-to-stop-issuing-stock-token-as-industry-executives-weigh-in|https://www.coindesk.com/business/2026/09/04/from-warning-to-listing-uk-s-largest-wealth-platform-opens-access-to-crypto-etns",
@@ -40256,6 +40336,7 @@
     "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668|https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates|https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046|https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042|https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
   ]
 }
