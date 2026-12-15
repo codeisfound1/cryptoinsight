@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797359665432",
+      "title": "Điểm tin crypto 15/12/2026 lúc 01:34: Các biến động quy định, giá Bitcoin và bước tiến công nghệ",
+      "summary": "Thị trường tiền mã hoá đang chịu áp lực từ quy định stablecoin ở Mỹ, giá Bitcoin giảm sâu và các nền tảng lớn như Google Cloud, Coinbase đưa ra những thay đổi chiến lược. Các tin tức này cho thấy xu hướng tập trung vào an ninh, token hoá tài sản truyền thống và sự giảm sức mua của nhà đầu tư Việt Nam.",
+      "content": "<p>Ngày 15/12/2026, thị trường tiền mã hoá toàn cầu đang trải qua một chuỗi biến động quan trọng, từ quy định mới ở Mỹ ảnh hưởng đến stablecoin, giá Bitcoin giảm mạnh, cho tới các bước tiến công nghệ của các ông lớn như Google Cloud và Coinbase. Những tin tức này không chỉ định hình xu hướng ngắn hạn mà còn mở ra các cơ hội và rủi ro cho nhà đầu tư Việt Nam, đặc biệt trong bối cảnh nền kinh tế nội địa vẫn đang tìm cách cân bằng giữa lãi suất cao và nhu cầu đa dạng hoá danh mục đầu tư.</p><h2>1. Quy định stablecoin ở Mỹ có thể đẩy Circle và SoFi sang Trái phiếu Kho bạc</h2><p>SEC đề xuất giới hạn 40% dự trữ cho stablecoin, buộc các nhà phát hành phải giữ phần lớn tài sản trong Trái phiếu Kho bạc Mỹ có lợi suất cao. Circle có thể chuyển sang mua nhiều Treasury hơn, trong khi SoFi mất lợi thế cạnh tranh khi không thể dùng tài sản phi truyền thống làm dự trữ. Đối với nhà đầu tư Việt, việc ổn định dự trữ giúp giảm rủi ro thanh khoản của USDC, nhưng đồng thời làm tăng chi phí vay mượn stablecoin, ảnh hưởng đến các dự án DeFi nội địa.</p><h2>2. Bitcoin giảm 4% khi chỉ số giá sản xuất Mỹ giảm ít hơn dự kiến</h2><p>Giá Bitcoin tụt xuống mức 44.000 USD, phản ánh lo ngại về lạm phát kéo dài và khả năng Fed sẽ duy trì mức lãi suất cao. Sự giảm nhẹ của chỉ số giá sản xuất (PPI) không đủ để xua tan áp lực lạm phát, khiến nhà đầu tư tìm đến các tài sản an toàn hơn. Đối với nhà đầu tư Việt, mức giảm này có thể tạo cơ hội mua vào với giá thấp, nhưng cần cân nhắc rủi ro tiếp tục giảm trong môi trường lãi suất tăng.</p><h2>3. Google Cloud ngừng cung cấp dịch vụ node blockchain</h2><p>Google Cloud quyết định đóng hai dịch vụ node blockchain dành cho nhà phát triển, đánh dấu sự rút lui của một trong những nhà cung cấp hạ tầng đám mây lớn nhất. Điều này phản ánh áp lực từ các quy định tài chính và nhu cầu bảo mật cao hơn. Các dự án Việt đang dựa vào Google Cloud sẽ phải chuyển sang các nhà cung cấp khác như AWS hoặc Azure, tăng chi phí vận hành và có thể gây gián đoạn ngắn hạn.</p><h2>4. Coinbase tăng tốc nâng cấp kho lưu trữ hậu lượng tử</h2><p>Coinbase công bố đẩy nhanh dự án nâng cấp vault sang công nghệ hậu lượng tử, nhằm chuẩn bị cho kỷ nguyên máy tính lượng tử có thể phá vỡ các thuật toán hiện tại. Việc này tăng cường an ninh cho tài sản người dùng, đồng thời tạo lợi thế cạnh tranh so với các sàn trong khu vực. Nhà đầu tư Việt nên ưu tiên sử dụng ví lưu trữ trên Coinbase để giảm thiểu rủi ro tấn công mạng.</p><h2>5. SEC không hành động đối với ETF token hoá 500 công ty của WisdomTree</h2><p>Thư không hành động (no‑action letter) của SEC mở đường cho WisdomTree phát hành ETF token hoá dựa trên chỉ số S&P 500. Đây là một bước tiến lớn trong việc đưa tài sản truyền thống lên chuỗi khối, tạo tính thanh khoản 24/7. Đối với nhà đầu tư Việt, ETF này có thể mua qua các broker quốc tế, giúp đa dạng hoá danh mục mà không cần mua từng cổ phiếu riêng lẻ.</p><h2>6. Các hợp đồng tương lai vô hạn (perps) được giao dịch mạnh trên Decrypt</h2><p>ANT, NVDA, BTC, ETH và NEAR là những tài sản được giao dịch nhiều nhất trên nền tảng Decrypt. Sự tăng trưởng của các perps cho phép nhà đầu tư khai thác đòn bẩy mà không cần sở hữu tài sản cơ sở, nhưng đồng thời tăng rủi ro thanh khoản. Nhà đầu tư Việt nên cân nhắc mức đòn bẩy không quá 5x và luôn đặt stop‑loss để bảo vệ vốn.</p><h2>7. Saylor’s Strategy thừa phát hành STRC để mua Bitcoin</h2><p>Chiến lược Saylor thừa phát hành cổ phiếu ưu đãi STRC trong năm 2026 để tài trợ mua Bitcoin, một lời thừa nhận hiếm hoi về sai lầm trong việc phát hành quá nhiều cổ phiếu. Điều này làm giảm giá trị cổ phiếu hiện có và tạo áp lực bán ra. Nhà đầu tư Việt cần thận trọng khi tiếp cận các quỹ đầu tư có cấu trúc cổ phiếu ưu đãi, tránh bị ảnh hưởng bởi việc phát hành quá mức.</p><h2>8. Bitcoin mất 64% so với đỉnh cao, hỗ trợ quan trọng đang tới</h2><p>Giá Bitcoin đang ở mức hỗ trợ mạnh quanh 40.000 USD, nhưng vẫn còn 64% so với đỉnh 2021. Lạm phát kéo dài và xu hướng giảm giá dài hạn khiến nhiều nhà đầu tư lo ngại về khả năng phục hồi nhanh. Tuy nhiên, nếu Fed giảm lãi suất trong 2027, Bitcoin có thể nhận được luồng vốn mới. Nhà đầu tư Việt nên xem đây là giai đoạn tích lũy dài hạn, không nên dựa vào giao dịch ngắn hạn.</p><h2>9. Tỷ lệ cung Bitcoin nắm giữ lỗ đạt mức cao 11 năm</h2><p>The Block báo cáo 60,7% Bitcoin lưu thông hiện đang ở mức lỗ, mức cao nhất từ 2015. Điều này phản ánh sự giảm giá mạnh và có thể dẫn tới áp lực bán ra khi nhà đầu tư cố gắng cắt lỗ. Tuy nhiên, trong dài hạn, mức nắm giữ lỗ cao thường đi kèm với khả năng mua vào giá rẻ, tạo tiềm năng tăng trưởng khi thị trường hồi phục. Nhà đầu tư Việt nên chuẩn bị kế hoạch giảm thiểu rủi ro bằng cách đa dạng hoá sang các đồng altcoin có tiềm năng tăng trưởng.</p><h2>10. Coinbase ra mắt 57 hợp đồng perpetual futures trên cổ phiếu Mỹ</h2><p>Coinbase mở 55 cổ phiếu và 2 ETF trên nền tảng hợp đồng perpetual futures, cho phép nhà đầu tư Mỹ (và quốc tế) giao dịch với đòn bẩy mà không cần sở hữu cổ phiếu thực tế. Điều này mở ra cơ hội cho nhà đầu tư Việt muốn tiếp cận thị trường chứng khoán Mỹ qua crypto, nhưng cần lưu ý quy định pháp lý Việt Nam về giao dịch phái sinh và thuế.</p><h2>Nhận định thị trường chung</h2><p>Những tin tức trên cho thấy xu hướng thị trường đang chuyển sang “an ninh và token hoá tài sản truyền thống”. Quy định stablecoin và các bước tiến công nghệ hậu lượng tử tăng cường niềm tin, trong khi giá Bitcoin tiếp tục chịu áp lực từ lãi suất cao. Đối với Việt Nam, môi trường đầu tư crypto vẫn còn hạn chế về pháp lý, nhưng các sản phẩm token hoá như ETF và perps đang mở ra kênh đa dạng hoá danh mục đầu tư.</p><h2>Khuyến nghị nhà đầu tư</h2><p>1. Đối với Bitcoin: xem xét mua vào ở mức 40‑45k USD, đặt stop‑loss 38k USD và chuẩn bị giữ ít nhất 12‑18 tháng.<br/>2. Đối với Ethereum và các altcoin DeFi: ưu tiên các dự án có nền tảng bảo mật mạnh, như các token đã được audit.<br/>3. Sử dụng ví lưu trữ hậu lượng tử (ví dụ Coinbase Vault) để bảo vệ tài sản.<br/>4. Khám phá ETF token hoá và hợp đồng perpetual futures để tiếp cận thị trường chứng khoán quốc tế, nhưng luôn tuân thủ quy định thuế và báo cáo tài chính.<br/>5. Theo dõi chặt chẽ các thay đổi quy định stablecoin ở Mỹ, vì chúng sẽ ảnh hưởng trực tiếp đến USDC và các dự án DeFi dựa trên stablecoin.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] US stablecoin rules could push Circle and SoFi toward Treasurys — <em>Cointelegraph</em></li>\n<li>[2] Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying — <em>Decrypt</em></li>\n<li>[3] US producer prices fall less than expected as Bitcoin slides to $44K — <em>Cointelegraph</em></li>\n<li>[4] Google Cloud shuts down blockchain node services amid institutional push — <em>Cointelegraph</em></li>\n<li>[5] SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF — <em>The Block</em></li>\n<li>[6] ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt — <em>Decrypt</em></li>\n<li>[7] Bitcoin Is Now Down 64% From Its Peak: What Happens Next? — <em>Decrypt</em></li>\n<li>[8] Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’ — <em>The Block</em></li>\n<li>[9] Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October — <em>The Block</em></li>\n<li>[10] Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla — <em>The Block</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "stablecoin",
+        "defi",
+        "regulation",
+        "thị trường"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797359664/cryptohieuqua/posts/diem-tin-crypto-15122026-luc-0134-cac-bien-dong-quy-dinh-gia-bitcoin-va-buoc-tie.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797359664/cryptohieuqua/posts/diem-tin-crypto-15122026-luc-0134-cac-bien-dong-quy-dinh-gia-bitcoin-va-buoc-tie.jpg",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-15122026-luc-0134-cac-bien-dong-quy-dinh-gia-bitcoin-va-buoc-tie",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Điểm tin crypto 15/12/2026 lúc 01:34: Các biến động quy định, giá Bitcoin và bước tiến công nghệ"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / Decrypt / The Block",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+          "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+          "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+          "source": "Decrypt"
+        },
+        {
+          "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+          "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Google Cloud shuts down blockchain node services amid institutional push",
+          "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
+          "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+          "source": "The Block"
+        },
+        {
+          "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+          "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+          "url": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
+          "source": "The Block"
+        },
+        {
+          "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
+          "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+          "source": "The Block"
+        },
+        {
+          "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
+          "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
+          "source": "The Block"
+        }
+      ],
+      "publishedAt": "2026-12-15T18:34:25.433Z",
+      "slug": "diem-tin-crypto-15122026-luc-0134-cac-bien-dong-quy-dinh-gia-bitcoin-va-buoc-tie"
+    },
+    {
       "id": "1797325105902",
       "title": "Điểm tin crypto 15/12/2026 lúc 15:58: Bitcoin trượt dưới $45K, Ethereum đề xuất bảo mật 160‑bit và các rủi ro pháp lý",
       "summary": "Bitcoin giảm mạnh dưới $45.000 do áp lực bán tài sản truyền thống, Ethereum hướng tới nâng cấp bảo mật 160‑bit để chống AI, trong khi các quy định Mỹ và vụ rò rỉ dữ liệu Trezor gây lo ngại cho nhà đầu tư Việt Nam.",
@@ -39959,16 +40040,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/business/2026/11/14/ethereum-scaling-project-megaeth-slashes-staff-by-20-as-it-pursues-ai-business",
-    "https://decrypt.co/resources/what-is-canton-network-the-privacy-blockchain-built-for-wall-street",
-    "https://www.coindesk.com/business/2026/11/14/kazakhstan-plans-tokenized-government-bonds-in-first-quarter-after-usd22-million-note-sale",
-    "https://www.coindesk.com/policy/2026/11/14/uk-singapore-and-thailand-central-banks-test-cross-border-fx-settlement-as-stablecoins-gain-ground",
-    "https://decrypt.co/383278/openai-chatgpt-wallet-ai-agents-shop-without-crypto",
-    "https://www.coindesk.com/policy/2026/11/13/britain-could-turn-wasted-scottish-wind-power-into-bitcoin-to-cut-its-usd1-3-billion-grid-bill",
-    "https://www.coindesk.com/markets/2026/11/14/a-behind-the-scenes-force-may-amplify-bitcoin-and-ether-price-volatility",
-    "https://www.coindesk.com/markets/2026/11/15/xrp-crashes-to-its-lowest-since-november-2024-as-money-leaves-crypto",
-    "https://www.theblock.co/news/defi/2026-11-14-kava-lend-loses-roughly-3-8-million-to-hack-sending-kava-token-down-nearly-40-440350",
-    "https://www.theblock.co/news/regulation/2026-11-14-louisiana-ag-calls-cftc-chair-an-obsequious-standard-bearer-for-prediction-markets-following-agency-lawsuit-440342",
     "https://decrypt.co/383280/the-week-jensen-huang-fell-how-spy-scandal-toppled-nvidia-ceo",
     "https://www.theblock.co/news/markets/2026-11-14-bitcoin-etfs-lose-1-billion-for-the-second-week-in-a-row-as-crypto-funds-except-one-continue-bleeding-440337",
     "https://decrypt.co/383284/how-wall-street-racing-onchain-dollar-stablecoins",
@@ -40458,10 +40529,19 @@
     "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
     "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto"
+    "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+    "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+    "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+    "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+    "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+    "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
+    "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+    "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631"
   ],
   "publishedBatchKeys": [
-    "https://decrypt.co/377491/ai-solved-350-year-old-math-problem|https://www.coindesk.com/business/2026/09/02/british-investor-thought-he-lost-usd2-000-in-bitcoin-in-2012-he-just-recovered-usd4-5-million|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/defi/2026-09-05-ubs-jane-street-among-firms-with-combined-75-million-in-hyperliquid-etf-holdings-bloomberg-413616|https://www.coindesk.com/markets/2026/09/05/why-crypto-experts-say-buying-and-holding-bitcoin-easily-beats-trying-to-time-the-market|https://decrypt.co/377510/ancient-bitcoin-wallet-3-million-wakes-up",
     "https://www.coindesk.com/business/2026/09/06/better-and-coinbase-s-bitcoin-backed-mortgages-can-reuse-borrowers-collateral|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/satoshi-era-bitcoin-wakes-16-years-600-btc-moves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/web3/2026-09-06-harmony-sunset-network-413635|https://www.theblock.co/news/markets/2026-09-06-bitcoin-etfs-987-million-weekly-inflow-413639|https://cointelegraph.com/magazine/white-hats-take-4000-btc-from-liquid-btc-etfs-best-week-of-2026-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -40660,6 +40740,7 @@
     "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
     "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware|https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-    "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411|https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403"
+    "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411|https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+    "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying|https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
