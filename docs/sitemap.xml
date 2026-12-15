@@ -2,9 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://cryptohieu.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://cryptohieu.com/#diem-tin-crypto-15122026-luc-1558-bitcoin-truot-duoi-45k-ethereum-de-xuat-bao-ma</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797325105/cryptohieuqua/posts/diem-tin-crypto-15122026-luc-1558-bitcoin-truot-duoi-45k-ethereum-de-xuat-bao-ma.jpg</image:loc>
+      <image:title>Điểm tin crypto 15/12/2026 lúc 15:58: Bitcoin trượt dưới $45K, Ethereum đề xuất bảo mật 160‑bit và các rủi ro pháp lý</image:title>
+      <image:caption>Điểm tin crypto 15/12/2026 lúc 15:58: Bitcoin trượt dưới $45K, Ethereum đề xuất bảo mật 160‑bit và các rủi ro pháp lý</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://cryptohieu.com/#diem-tin-crypto-14122026-luc-1943-bitcoin-truot-duoi-47k-vitalik-de-xuat-huy-gia</loc>
