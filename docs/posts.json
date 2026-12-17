@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797483036364",
+      "title": "Điểm tin crypto 17/12/2026 lúc 11:50: Tóm tắt xu hướng thị trường và ảnh hưởng tới nhà đầu tư Việt Nam",
+      "summary": "Ngày 17/12/2026, các tin tức crypto cho thấy áp lực an ninh mạng tăng cao, quy định DeFi được làm rõ, và sự quan tâm của các sàn giao dịch lớn tới giấy phép ngân hàng quốc gia. Những diễn biến này đồng thời mở ra cơ hội cho khai thác Bitcoin trong bối cảnh AI và tạo tiền đề cho các nhà đầu tư Việt Nam cân nhắc chiến lược dài hạn.",
+      "content": "<p>Thị trường tiền mã hoá ngày 17/12/2026 đang chịu ảnh hưởng mạnh mẽ từ ba trục chính: an ninh mạng (đặc biệt là nguy cơ quantum và AI), khung pháp lý đối với DeFi, và xu hướng tích hợp tài chính truyền thống qua việc xin cấp giấy phép ngân hàng. Các tin tức vừa được tổng hợp cho thấy những yếu tố này không chỉ tác động riêng lẻ mà còn tạo ra một chuỗi phản ứng lẫn nhau, ảnh hưởng trực tiếp tới quyết định đầu tư của nhà đầu tư Việt Nam.</p><h2>1. BTC holders giảm lượng Bitcoin có nguy cơ quantum, AI nghiên cứu cách phá mã (The Block)</h2><p>Theo CryptoQuant, 919.000 BTC đã được chuyển ra khỏi các địa chỉ được đánh giá là “quantum‑exposed”. Đây là hành động phòng ngừa trước nguy cơ máy tính lượng tử có thể phá vỡ thuật toán chữ ký ECDSA của Bitcoin. Đồng thời, một nghiên cứu AI tuyên bố đã tìm ra cách lý thuyết, nhưng chưa thực tiễn, để tấn công chữ ký Bitcoin mà không cần quantum. Mặc dù hiện tại phương pháp này chậm hơn các tấn công truyền thống, nhưng nó làm dấy lên lo ngại về an ninh lâu dài.</p><h2>2. SEC cho biết một số hoạt động cho vay DeFi không cần đăng ký (Cointelegraph)</h2><p>Nhân viên SEC xác nhận rằng một số giao thức cho vay phi tập trung (DeFi) không thuộc phạm vi yêu cầu đăng ký chứng khoán, miễn là chúng không cung cấp lợi nhuận dựa trên nỗ lực của người khác. Với tổng giá trị khóa (TVL) gần 37 tỷ USD, trong đó Aave và Morpho chiếm hơn một nửa, quyết định này có thể giảm áp lực tuân thủ cho các dự án DeFi, đồng thời tạo ra môi trường đầu tư linh hoạt hơn.</p><h2>3. Robinhood gia nhập nhóm các công ty crypto xin cấp giấy phép ngân hàng quốc gia (Cointelegraph)</h2><p>Robinhood, sau OKX và MoonPay, đang nộp đơn xin giấy phép ngân hàng quốc gia (national trust bank charter) tại Mỹ. Mục tiêu là tạo ra một “cầu nối” giữa tài sản truyền thống và crypto, cho phép khách hàng chuyển tiền fiat sang crypto và ngược lại một cách liền mạch, đồng thời được bảo vệ bởi các quy định ngân hàng nghiêm ngặt.</p><h2>4. SEC làm rõ một số pool cho vay không thuộc yêu cầu đăng ký chứng khoán (The Block)</h2><p>SEC công bố rằng một số pool cho vay, đặc biệt là những pool không tạo ra lợi nhuận dựa trên nỗ lực của người quản lý, sẽ không bị coi là chứng khoán. Điều này hỗ trợ việc phát triển các sản phẩm tài chính phi tập trung mà không phải chịu gánh nặng pháp lý, đồng thời giảm bớt lo ngại về việc bị xử phạt.</p><h2>5. Tổng hợp tin tức crypto hôm nay (Cointelegraph)</h2><p>Bản tin tổng hợp cung cấp cái nhìn nhanh về các xu hướng giá Bitcoin, các sự kiện Web3, và các thay đổi quy định. Nội dung này giúp nhà đầu tư nhanh chóng nắm bắt các yếu tố ngắn hạn ảnh hưởng tới giá và khối lượng giao dịch.</p><h2>6. GPT‑6.3 Astra có khả năng đọc môi và đoán PIN (Decrypt)</h2><p>Phiên bản mới của mô hình ngôn ngữ OpenAI, GPT‑6.3 Astra, được thử nghiệm có thể “đọc môi” và suy đoán các mã PIN thông qua video. Mặc dù vẫn còn hạn chế, nhưng khả năng này làm dấy lên lo ngại về quyền riêng tư và bảo mật dữ liệu, đặc biệt khi AI được tích hợp vào các ứng dụng tài chính.</p><h2>7. Khai thác Bitcoin có thể hồi sinh nhờ hợp đồng AI (Cointelegraph)</h2><p>Theo một nhà chiến lược của Schwab, các thợ mỏ Bitcoin đã ký hợp đồng trị giá khoảng 150 tỷ USD với các dự án AI. Khi nhu cầu tính toán AI tăng, việc sử dụng năng lượng và phần cứng khai thác Bitcoin có thể trở nên sinh lời hơn, tạo ra một vòng quay tích cực giữa AI và mining.</p><h2>8. Thị trường hàng hoá chia rẽ về giao dịch 24/7 khi nền tảng crypto chiếm ưu thế (Cointelegraph)</h2><p>Trong khi một số nhà giao dịch hàng hoá lo ngại về rủi ro giao dịch dầu thô liên tục, nền tảng crypto như Hyperliquid đã thu hút 4,15 tỷ USD khối lượng giao dịch hàng tháng trên hợp đồng dầu thô. Điều này cho thấy crypto đang dần xâm nhập vào các thị trường truyền thống, tạo ra mô hình giao dịch không ngừng nghỉ.</p><h2>9. Nghiên cứu Trung Quốc dùng OpenAI tấn công chữ ký Bitcoin (Decrypt)</h2><p>Một nhà nghiên cứu Tsinghua cho biết GPT‑6.3 Astra có thể tìm ra cách tấn công toán học phía sau chữ ký Bitcoin mà không cần máy tính lượng tử. Mặc dù tốc độ chậm hơn các phương pháp hiện có, nhưng nghiên cứu này chứng tỏ AI có tiềm năng trở thành công cụ tấn công mới, đòi hỏi cộng đồng phải tăng cường bảo mật.</p><h2>10. Drift Foundation tiếp tục nỗ lực thu hồi tài sản sau vụ đóng cửa Velocity (Cointelegraph)</h2><p>Trong khi hàng triệu đô la tài sản bị đóng băng vẫn chưa được giải phóng, quỹ thu hồi của Drift đã ghi nhận mức tăng gấp bốn lần số tiền rút từ pool hồi phục kể từ thứ Hai. Điều này cho thấy nhu cầu khôi phục tài sản vẫn còn mạnh mẽ và các dự án hỗ trợ thu hồi đang nhận được sự quan tâm lớn.</p><h2>Nhận định thị trường</h2><p>Ba xu hướng chính đang định hình thị trường: (1) An ninh mạng ngày càng nghiêm trọng, khi cả quantum và AI đều được xem là mối đe dọa tiềm tàng đối với Bitcoin; (2) Khung pháp lý DeFi được làm rõ, giúp các dự án phi tập trung hoạt động linh hoạt hơn mà không lo ngại về việc bị xếp vào chứng khoán; (3) Sự hội nhập giữa crypto và tài chính truyền thống qua việc xin giấy phép ngân hàng, đồng thời mở rộng giao dịch 24/7 vào các thị trường hàng hoá. Đối với nhà đầu tư Việt Nam, những yếu tố này đồng nghĩa với việc cần cân nhắc rủi ro an ninh, tận dụng cơ hội DeFi không bị ràng buộc, và theo dõi các sàn giao dịch có giấy phép ngân hàng để giảm thiểu rủi ro pháp lý.</p><h2>Khuyến nghị nhà đầu tư</h2><p>• <strong>Đa dạng hoá danh mục</strong>: Giữ một phần tài sản trong Bitcoin và các stablecoin để giảm rủi ro quantum, đồng thời bổ sung một phần vào các dự án DeFi uy tín như Aave, Morpho.</p><p>• <strong>Theo dõi các nền tảng có giấy phép ngân hàng</strong>: Đầu tư qua Robinhood, OKX hoặc các sàn đã có giấy phép sẽ giúp bảo vệ tài sản khỏi các rủi ro pháp lý.</p><p>• <strong>Quan tâm đến mining liên quan AI</strong>: Nếu có khả năng tiếp cận nguồn vốn, cân nhắc đầu tư vào các pool mining hoặc token liên quan tới năng lực tính toán AI, vì chúng có thể hưởng lợi từ xu hướng hợp đồng AI.</p><p>• <strong>Tăng cường bảo mật cá nhân</strong>: Sử dụng hardware wallet, tránh để private key trên các thiết bị có khả năng bị AI quét hình ảnh hoặc âm thanh.</p><p>• <strong>Giữ mắt tới các dự án thu hồi tài sản</strong>: Các quỹ như Drift có thể mang lại cơ hội hồi phục vốn trong các vụ hack hoặc sập sàn.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more — <em>The Block</em></li>\n<li>[2] SEC staff says certain DeFi lending activities don’t require registration — <em>Cointelegraph</em></li>\n<li>[3] Robinhood joins crypto firms seeking US national bank charters — <em>Cointelegraph</em></li>\n<li>[4] SEC clarifies certain lending pools fall outside securities registration requirements — <em>The Block</em></li>\n<li>[5] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[6] From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy — <em>Decrypt</em></li>\n<li>[7] Bitcoin mining could make a comeback as AI economics shift: Schwab strategist — <em>Cointelegraph</em></li>\n<li>[8] Commodity markets split on 24/7 trading as crypto platforms gain ground — <em>Cointelegraph</em></li>\n<li>[9] Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried? — <em>Decrypt</em></li>\n<li>[10] Drift Foundation says recovery efforts will continue despite Velocity closure — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "defi",
+        "regulation",
+        "ai",
+        "mining",
+        "crypto"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797483035/cryptohieuqua/posts/diem-tin-crypto-17122026-luc-1150-tom-tat-xu-huong-thi-truong-va-anh-huong-toi-n.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797483035/cryptohieuqua/posts/diem-tin-crypto-17122026-luc-1150-tom-tat-xu-huong-thi-truong-va-anh-huong-toi-n.jpg",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-17122026-luc-1150-tom-tat-xu-huong-thi-truong-va-anh-huong-toi-n",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Điểm tin crypto 17/12/2026 lúc 11:50: Tóm tắt xu hướng thị trường và ảnh hưởng tới nhà đầu tư Việt Nam"
+      },
+      "sourceUrl": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+      "sourceTitle": "The Block / Cointelegraph / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+          "source": "The Block"
+        },
+        {
+          "title": "SEC staff says certain DeFi lending activities don’t require registration",
+          "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Robinhood joins crypto firms seeking US national bank charters",
+          "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+          "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+          "source": "The Block"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+          "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+          "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+          "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+          "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+          "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-17T04:50:36.364Z",
+      "slug": "diem-tin-crypto-17122026-luc-1150-tom-tat-xu-huong-thi-truong-va-anh-huong-toi-n"
+    },
+    {
       "id": "1797452820834",
       "title": "Điểm tin crypto 16/12/2026 lúc 03:26: Các diễn biến quan trọng ảnh hưởng thị trường toàn cầu",
       "summary": "Ngày 16/12/2026, thị trường tiền mã hoá chứng kiến nhiều sự kiện trọng yếu: Robinhood xin giấy phép ngân hàng để cung cấp dịch vụ lưu ký, Gemini tìm kiếm vay nợ 50 triệu USD và có khả năng bán Bitcoin, cùng với dữ liệu giảm rủi ro lượng Bitcoin tiếp xúc với máy tính lượng tử. Các tin tức này cùng các thay đổi về thuế tại Hà Lan và nguồn cung stablecoin tạo nên xu hướng hỗ trợ giá và tăng áp lực pháp lý.",
@@ -40283,14 +40364,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/383356/clarity-act-defeat-failure-of-american-leadership-trumps-former-crypto-chief",
-    "https://cointelegraph.com/news/ex-robinhood-engineer-pleads-guilty-125k-crypto-trading-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/business/2026-11-17-ark-invest-buys-crypto-stocks-sells-nvidia-442080",
-    "https://www.theblock.co/newsletters/the-daily/2026-11-17-cz-binance-bitwise-solana-more-crypto-news-441584",
-    "https://www.coindesk.com/markets/2026/11/17/wells-fargo-s-reported-blackrock-bitcoin-etf-holdings-double-to-usd2-35-billion",
-    "https://www.coindesk.com/markets/2026/11/17/ripple-backed-evernorth-has-written-down-its-pre-listing-xrp-holdings-by-60",
-    "https://cointelegraph.com/news/trezor-customer-data-exposed-in-3rd-partner-breach-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/hackers-inject-malware-into-178-major-websites?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/nvidia-shares-fall-4-as-board-reportedly-rules-out-huang-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/regulation/2026-11-16-cftc-blockchain-derivatives-exchange-approval-backpack-tzero-441591",
     "https://decrypt.co/383463/cathie-wood-ark-sells-85-million-nvidia-buys-crypto-stocks",
@@ -40782,10 +40855,17 @@
     "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
     "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
-    "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785"
+    "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
+    "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+    "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+    "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+    "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography"
   ],
   "publishedBatchKeys": [
-    "https://decrypt.co/377581/hunter-biden-laptop-meme-coin-airdrop-trump|https://decrypt.co/377579/harmony-ai-threats-blockchain-shutdown|https://cointelegraph.com/markets/bitcoin-chips-away-at-weekend-upside-as-80k-hangs-in-the-balance?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/09/08/metaplanet-ceo-breaks-silence-but-shareholders-say-the-hard-questions-remain-unanswered|https://decrypt.co/377637/lg-tv-might-be-listening-even-when-off|https://decrypt.co/377635/openai-chief-scientist-warns-ai-slow-down",
     "https://www.theblock.co/news/markets/2026-09-08-strive-adds-1375-bitcoin-sata-approaches-billion-dollar-milestone-413800|https://www.theblock.co/news/ecosystems/2026-09-08-zksync-developer-matter-labs-open-sources-prividium-permissioning-engine-bundesbank-tests-platform-413814|https://decrypt.co/377672/tom-lee-bitmine-adds-70-million-ethereum",
     "https://www.theblock.co/news/defi/2026-09-08-hunter-biden-details-laptop-airdrop-413952|https://www.theblock.co/news/business/2026-09-08-stonex-sees-upside-robinhood-413955|https://www.theblock.co/news/ecosystems/2026-09-08-pons-propels-robinhood-chain-fees-record-6-million-daily-fees-dex-volume-doubles-413852",
@@ -40984,6 +41064,7 @@
     "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying|https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725|https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
     "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755|https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers|https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+    "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers|https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+    "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864|https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
