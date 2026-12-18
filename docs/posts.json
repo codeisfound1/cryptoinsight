@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797566973241",
+      "title": "Điểm tin crypto 18/12/2026 lúc 11:09: Coinbase đẩy AI, quy định AML và xu hướng stablecoin",
+      "summary": "Ngày 18/12/2026, các sàn lớn như Coinbase tiếp tục mở rộng dịch vụ AI và futures, trong khi Block (Cash App) phải trả gần 1 tỷ USD phạt vì vi phạm AML. Đồng thời, Nhật Bản chuẩn bị cho phép ngân hàng lớn giao dịch stablecoin, tạo động lực mới cho thị trường. Các tin này cho thấy xu hướng tích hợp AI, áp lực pháp lý và sự chín muồi của stablecoin đang định hình lại thị trường crypto toàn cầu.",
+      "content": "<p>Thị trường tiền mã hoá đang trải qua một giai đoạn chuyển mình mạnh mẽ, khi các nền tảng giao dịch lớn tích hợp trí tuệ nhân tạo (AI), các cơ quan quản lý tăng cường giám sát chống rửa tiền (AML) và các ngân hàng truyền thống bắt đầu thâm nhập vào lĩnh vực stablecoin. Những diễn biến này không chỉ ảnh hưởng đến các nhà đầu tư toàn cầu mà còn mở ra cơ hội và rủi ro mới cho nhà đầu tư Việt Nam.</p><h2>1. Coinbase đưa AI vào nền tảng giao dịch – “agentic finance”</h2><p>Coinbase công bố chiến lược mới mang tên “agentic finance”, cho phép người dùng tạo và kết nối các AI agents ngay trong ứng dụng. Các agents này có thể tự động thực hiện giao dịch, đưa ra phân tích kỹ thuật và thậm chí hỗ trợ khách hàng qua chat. Đây là bước tiến đáng kể trong việc đưa AI vào môi trường tài chính phi tập trung, hứa hẹn giảm thiểu thời gian phản hồi và tăng độ chính xác của các quyết định giao dịch.</p><p><strong>Thuật ngữ:</strong> “AI agent” – phần mềm tự động dựa trên trí tuệ nhân tạo, được lập trình để thực hiện các tác vụ cụ thể như giao dịch hay hỗ trợ khách hàng.</p><p>Đối với nhà đầu tư Việt Nam, việc tích hợp AI có thể giúp tiếp cận công cụ phân tích chuyên sâu mà không cần thuê chuyên gia, tuy nhiên cũng cần chú ý tới rủi ro về bảo mật và lỗi thuật toán.</p><h2>2. Coinbase và OKX mở bán futures perpetual cho người dùng bán lẻ tại Úc</h2><p>Coinbase hợp tác với OKX để cung cấp hợp đồng tương lai perpetual (perpetual futures) cho nhà đầu tư bán lẻ tại Úc. Sản phẩm này cho phép giao dịch với đòn bẩy mà không có ngày đáo hạn, thu hút nhà đầu tư muốn khai thác biến động giá ngắn hạn.</p><p><strong>Thuật ngữ:</strong> “Perpetual futures” – hợp đồng tương lai không có ngày hết hạn, giá được điều chỉnh dựa trên cơ chế funding fee.</p><p>Việc mở rộng sang thị trường Úc cho thấy xu hướng “everything exchange” – các sàn muốn trở thành một cửa duy nhất cho mọi dịch vụ tài chính. Nhà đầu tư Việt Nam có thể học hỏi mô hình này khi các sàn nội địa hoặc quốc tế mở dịch vụ tương tự tại khu vực Đông Nam Á.</p><h2>3. Block (Cash App) đồng ý trả phạt 964 triệu USD vì vi phạm AML</h2><p>Block, công ty mẹ của Cash App, đã thỏa thuận trả phạt gần 1 tỷ USD do không thực hiện đủ biện pháp chống rửa tiền trong giao dịch Bitcoin. Các cơ quan điều tra cho biết, Cash App đã cho phép kẻ xấu chuyển tiền bất hợp pháp qua nền tảng trong nhiều năm.</p><p><strong>Thuật ngữ:</strong> “AML (Anti-Money Laundering)” – các biện pháp, quy trình nhằm ngăn chặn việc sử dụng hệ thống tài chính để rửa tiền.</p><p>Đối với nhà đầu tư Việt Nam, đây là lời nhắc nhở quan trọng về việc lựa chọn nền tảng giao dịch có quy trình AML chặt chẽ, tránh rủi ro tài khoản bị đóng băng hoặc phạt.</p><h2>4. Ledger bị rò rỉ dữ liệu khách hàng qua nhà cung cấp đánh giá sản phẩm</h2><p>Ledger, nhà sản xuất ví phần cứng, phát hiện rò rỉ dữ liệu khách hàng thông qua nhà cung cấp dịch vụ đánh giá sản phẩm (Yotpo). Thông tin bị lộ bao gồm loại ví đã mua và thời gian mua, tạo điều kiện cho kẻ lừa đảo giả danh bộ phận hỗ trợ của Ledger.</p><p><strong>Thuật ngữ:</strong> “Hardware wallet” – ví phần cứng, thiết bị lưu trữ khóa riêng tư ngoại tuyến, an toàn hơn ví phần mềm.</p><p>Nhà đầu tư Việt Nam sử dụng Ledger cần thay đổi mật khẩu, bật xác thực hai yếu tố và luôn cảnh giác với các email hoặc tin nhắn không xác thực từ bộ phận hỗ trợ.</p><h2>5. Các hacker Bắc Triều Tiên thu lợi 8 tỷ USD từ crypto; IPO AI có thể hút vốn khỏi crypto</h2><p>Theo báo cáo, các nhóm hacker Bắc Triều Tiên đã chiếm đoạt gần 8 tỷ USD trong năm 2026, phần lớn qua các giao dịch Bitcoin. Đồng thời, các CEO sàn Bybit cảnh báo rằng các đợt IPO của DeepSeek và OpenAI có thể hút vốn đầu tư ra khỏi crypto trong 6 tháng tới.</p><p><strong>Thuật ngữ:</strong> “Stablecoin” – đồng tiền kỹ thuật số được neo giá vào một tài sản ổn định như USD, giúp giảm biến động giá.</p><p>Những rủi ro an ninh mạng và sự chuyển dịch vốn sang AI sẽ làm giảm thanh khoản và tăng áp lực lên giá Bitcoin, điều này cần được nhà đầu tư Việt Nam theo dõi.</p><h2>6. Base thành lập nhóm bảo mật lượng tử với Coinbase, Ledger và Uniswap</h2><p>Base, mạng layer‑2 của Ethereum, đã thành lập “Quantum Security Group” với 33 thành viên, trong đó có Coinbase, Ledger và Uniswap, nhằm chuẩn bị ra mắt tài khoản kháng lượng tử vào Q1/2027.</p><p><strong>Thuật ngữ:</strong> “Quantum‑resistant” – công nghệ mã hoá không bị phá vỡ bởi máy tính lượng tử.</p><p>Việc chuẩn bị này cho thấy cộng đồng Ethereum đang chủ động đối phó với mối đe dọa tương lai, mang lại sự an tâm cho nhà đầu tư dài hạn, kể cả ở Việt Nam.</p><h2>7. Thông tin tổng hợp ngày hôm nay từ Cointelegraph</h2><p>Bản tin tổng hợp cung cấp các xu hướng chính: giá Bitcoin duy trì trong khoảng $28,500‑$30,000, DeFi tiếp tục thu hút vốn ròng dương, và các quy định mới ở EU về stablecoin đang được thảo luận.</p><p>Những thông tin này giúp nhà đầu tư Việt Nam nắm bắt nhanh các biến động ngắn hạn và điều chỉnh chiến lược giao dịch.</p><h2>8. Thị trường chứng khoán Mỹ: Thượng viện yêu cầu Nvidia giải trình về xuất khẩu chip AI sang Trung Quốc</h2><p>Senate Panel yêu cầu Chủ tịch hội đồng quản trị Nvidia xuất hiện trước ủy ban để giải thích việc xuất khẩu chip AI có khả năng hỗ trợ công nghệ lượng tử cho Trung Quốc. Điều này có thể dẫn đến các biện pháp hạn chế xuất khẩu, ảnh hưởng đến chuỗi cung ứng chip AI và gián tiếp tới các dự án blockchain sử dụng GPU cao cấp.</p><p>Đối với nhà đầu tư Việt Nam, giá cổ phiếu Nvidia và các token liên quan đến AI có thể biến động mạnh.</p><h2>9. Các ngân hàng lớn Nhật Bản chuẩn bị nhận giấy phép giao dịch stablecoin</h2><p>Ba ngân hàng megabank của Nhật Bản đang tiến tới đăng ký giao dịch stablecoin, dự kiến sẽ bắt đầu giao dịch thương mại vào tháng 3/2027. Đây là lần đầu tiên các ngân hàng truyền thống ở Nhật Bản tham gia vào thị trường stablecoin, mở ra cơ hội hợp tác với các dự án DeFi và cung cấp dịch vụ thanh toán nhanh, rẻ.</p><p>Nhà đầu tư Việt Nam có thể xem xét việc hợp tác hoặc học hỏi mô hình này để đưa stablecoin vào các dịch vụ thanh toán nội địa.</p><h2>Nhận định thị trường chung</h2><p>Những tin tức trên cho thấy ba xu hướng chủ đạo: (1) tích hợp AI vào nền tảng giao dịch, (2) áp lực pháp lý mạnh mẽ đối với AML và bảo mật, (3) sự chín muồi của stablecoin và chuẩn bị cho công nghệ lượng tử. Khi AI và blockchain ngày càng giao thoa, các sàn sẽ cung cấp dịch vụ đa dạng hơn, nhưng đồng thời rủi ro an ninh và quy định sẽ tăng cao.</p><p>Đối với thị trường Việt Nam, việc các sàn quốc tế mở rộng dịch vụ và các ngân hàng châu Á chấp nhận stablecoin tạo cơ hội tiếp cận công nghệ mới, nhưng nhà đầu tư cần chú ý đến việc lựa chọn nền tảng có chuẩn AML, bảo mật mạnh và theo dõi các biến động liên quan đến AI và chip GPU.</p><h2>Khuyến nghị nhà đầu tư</h2><p>1. <strong>Ưu tiên nền tảng có AI và AML mạnh:</strong> Chọn sàn như Coinbase, Binance có tính năng AI và quy trình AML minh bạch.</p><p>2. <strong>Đa dạng hoá danh mục:</strong> Kết hợp Bitcoin, Ethereum với một vài stablecoin (USDT, USDC) và các token liên quan đến AI (ví dụ: SingularityNET).</p><p>3. <strong>Giám sát rủi ro bảo mật:</strong> Đối với ví phần cứng, luôn cập nhật firmware và tránh chia sẻ thông tin cá nhân.</p><p>4. <strong>Chuẩn bị cho công nghệ lượng tử:</strong> Theo dõi các dự án layer‑2 như Base, các giải pháp kháng lượng tử sẽ trở nên quan trọng từ 2027.</p><p>5. <strong>Thận trọng với dòng vốn AI:</strong> Khi các IPO AI thu hút vốn, có thể gây áp lực giảm thanh khoản cho crypto; cân nhắc giảm vị thế rủi ro cao trong giai đoạn này.</p><p>Với chiến lược trên, nhà đầu tư Việt Nam có thể tận dụng cơ hội tăng trưởng đồng thời giảm thiểu rủi ro trong môi trường thị trường đang biến động mạnh.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] ‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus — <em>The Block</em></li>\n<li>[2] Coinbase joins OKX in offering retail perpetual futures in Australia — <em>Cointelegraph</em></li>\n<li>[3] Block agrees to $964M penalty over Cash App anti-money laundering failures — <em>Cointelegraph</em></li>\n<li>[4] Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor — <em>Decrypt</em></li>\n<li>[5] Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures — <em>Decrypt</em></li>\n<li>[6] North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express — <em>Cointelegraph</em></li>\n<li>[7] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[8] Base forms quantum security group with Coinbase, Ledger and Uniswap — <em>Cointelegraph</em></li>\n<li>[9] Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China — <em>Decrypt</em></li>\n<li>[10] Japan’s megabanks near stablecoin trading approval: Report — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "stablecoin",
+        "AI",
+        "AML",
+        "thị trường"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797566972/cryptohieuqua/posts/diem-tin-crypto-18122026-luc-1109-coinbase-day-ai-quy-dinh-aml-va-xu-huong-stabl.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797566972/cryptohieuqua/posts/diem-tin-crypto-18122026-luc-1109-coinbase-day-ai-quy-dinh-aml-va-xu-huong-stabl.jpg",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-18122026-luc-1109-coinbase-day-ai-quy-dinh-aml-va-xu-huong-stabl",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Điểm tin crypto 18/12/2026 lúc 11:09: Coinbase đẩy AI, quy định AML và xu hướng stablecoin"
+      },
+      "sourceUrl": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+      "sourceTitle": "The Block / Cointelegraph / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+          "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+          "source": "The Block"
+        },
+        {
+          "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+          "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+          "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+          "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+          "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+          "source": "Decrypt"
+        },
+        {
+          "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+          "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+          "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+          "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Japan’s megabanks near stablecoin trading approval: Report",
+          "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-18T04:09:33.241Z",
+      "slug": "diem-tin-crypto-18122026-luc-1109-coinbase-day-ai-quy-dinh-aml-va-xu-huong-stabl"
+    },
+    {
       "id": "1797528102331",
       "title": "Điểm tin crypto 17/12/2026 lúc 00:21: Tổng hợp 10 sự kiện trọng tâm",
       "summary": "Thị trường tiền mã hoá đang chịu ảnh hưởng mạnh từ các diễn biến chính sách Mỹ, các sáng kiến token hoá tài sản tư nhân và những lo ngại về bảo mật. Bitcoin bật lại trên mức $45.000, Ethereum đạt xếp hạng rủi ro cao nhất, trong khi các dự án token hoá và AI đang tạo ra xu hướng mới cho nhà đầu tư Việt Nam.",
@@ -40445,15 +40526,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/business/2026/11/17/druckenmiller-says-he-is-short-copper-warns-of-economic-weakness-in-2027",
-    "https://www.theblock.co/news/business/2026-11-17-fomo-pays-creators-30-million-sharing-lions-share-revenue-park-says-442332",
-    "https://www.coindesk.com/policy/2026/11/18/u-s-judge-says-ethereum-has-no-terms-of-use-clears-mit-brothers-of-usd25-million-fraud",
-    "https://www.theblock.co/newsletters/the-daily/2026-11-18-ark-invest-crypto-stocks-nvidia-coinbase-loans-new-york-crypto-news-442902",
-    "https://www.coindesk.com/markets/2026/11/18/bitcoin-s-rare-12-crash-through-its-200-week-average-has-a-bullish-track-record",
-    "https://www.coindesk.com/markets/2026/11/18/xrp-whales-moved-usd270-million-during-the-selloff-the-coins-didn-t-go-to-exchanges",
-    "https://www.theblock.co/news/business/2026-11-17-world-bank-group-citi-circle-fund-disbursements-442924",
-    "https://www.theblock.co/news/defi/2026-11-17-coinbase-ai-defense-deepfake-elon-musk-442918",
-    "https://www.theblock.co/newsletters/the-funding/2026-11-17-crypto-startup-valuations-442903",
     "https://cointelegraph.com/news/ledger-hardware-implant-saga-reaches-dubais-virgin-megastore?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/policy/2026/11/17/nominee-says-u-s-cftc-must-think-hard-about-public-benefit-of-prediction-markets",
     "https://decrypt.co/383551/bitcoin-tanks-ahead-anthropics-ipo-should-we-really-blame-ai",
@@ -40944,10 +41016,18 @@
     "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
     "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
     "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
-    "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937"
+    "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+    "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+    "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+    "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+    "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+    "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://www.theblock.co/news/markets/2026-09-08-strive-adds-1375-bitcoin-sata-approaches-billion-dollar-milestone-413800|https://www.theblock.co/news/ecosystems/2026-09-08-zksync-developer-matter-labs-open-sources-prividium-permissioning-engine-bundesbank-tests-platform-413814|https://decrypt.co/377672/tom-lee-bitmine-adds-70-million-ethereum",
     "https://www.theblock.co/news/defi/2026-09-08-hunter-biden-details-laptop-airdrop-413952|https://www.theblock.co/news/business/2026-09-08-stonex-sees-upside-robinhood-413955|https://www.theblock.co/news/ecosystems/2026-09-08-pons-propels-robinhood-chain-fees-record-6-million-daily-fees-dex-volume-doubles-413852",
     "https://decrypt.co/377766/prediction-markets-abandon-cheap-oil-as-brent-passes-100|https://decrypt.co/377768/consensys-split-metamask-new-institutional-crypto-company|https://www.theblock.co/news/regulation/2026-09-09-crypto-industry-groups-escalate-fight-illinois-asking-court-block-crypto-tax-414036",
     "https://www.theblock.co/news/defi/2026-09-09-trezor-phishing-emails-414086|https://decrypt.co/377831/bitcoin-wallet-trezor-hackers-breach-email|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -41146,6 +41226,7 @@
     "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755|https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers|https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
     "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864|https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo|https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974"
+    "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo|https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
+    "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043|https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
