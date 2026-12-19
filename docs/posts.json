@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797653005123",
+      "title": "Điểm tin crypto 19/12/2026 lúc 11:03: Quy định, an ninh và xu hướng tài sản mới",
+      "summary": "Ngày 19/12/2026, thị trường crypto chứng kiến nhiều động thái quan trọng: SEC giảm áp lực cho token hoá cổ phiếu, Binance mở rộng sản phẩm USDC‑settled và áp dụng hạn chế giao dịch KuCoin, trong khi các vụ trộm tiền điện tử kỷ lục 10 tỷ USD làm dấy lên lo ngại an ninh. Các sự kiện này đồng thời phản ánh xu hướng token hoá tài sản truyền thống và áp lực quy định toàn cầu.",
+      "content": "<p>Thị trường tiền mã hoá đang bước vào giai đoạn chuyển đổi sâu rộng, khi các cơ quan quản lý ở Mỹ và châu Âu vừa siết chặt kiểm soát, vừa mở ra những lối đi mới cho token hoá tài sản truyền thống. Đồng thời, các rủi ro an ninh mạng tăng cao khi các nhóm tội phạm quốc gia như Triều Tiên thu thập hơn 10 tỷ USD trong năm 2026. Dưới đây là phân tích chi tiết 10 tin tức quan trọng nhất, kèm theo nhận định chung và khuyến nghị cho nhà đầu tư Việt Nam.</p><h2>1. SEC staff cấp thư không hành động cho Equiniti và Bullish (Token hoá cổ phiếu)</h2><p>SEC đã phát hành thư không hành động (no‑action letter) cho phép Equiniti và Bullish tiếp tục dự án chuyển đổi cổ phiếu truyền thống thành token trên blockchain. Đây là lần thứ hai trong tuần SEC giảm áp lực cho token hoá chứng khoán, sau quyết định hỗ trợ WisdomTree. Thông điệp chính: nếu dự án đáp ứng tiêu chuẩn công khai, minh bạch và không vi phạm luật chứng khoán, SEC sẽ không can thiệp. Đối với nhà đầu tư Việt Nam, đây mở ra cơ hội tiếp cận các token cổ phiếu Mỹ một cách an toàn hơn, nhưng vẫn cần chú ý tới quy định về giao dịch xuyên biên giới và thuế.</p><h2>2. Binance mở rộng sản phẩm perpetuals dựa trên USDC cho chip, vàng và bạc</h2><p>Binance khai trương bốn hợp đồng perpetual mới (chip stocks, vàng, bạc) thanh toán bằng USDC, đồng stablecoin được hỗ trợ bởi Circle. Việc tích hợp USDC giúp giảm rủi ro biến động so với USDT và tạo môi trường giao dịch tài sản truyền thống trên nền tảng crypto. Đối với nhà đầu tư Việt, đây là lối vào thị trường chứng khoán và kim loại quý mà không cần mở tài khoản môi giới truyền thống, tuy nhiên cần lưu ý phí giao dịch và quy định về chuyển tiền ra nước ngoài.</p><h2>3. Binance hạn chế giao dịch KuCoin sau lệnh trừng phạt EU</h2><p>Binance thông báo sẽ kiểm tra và có thể khóa ví người dùng thực hiện giao dịch với KuCoin nếu phát hiện liên quan tới các thực thể bị EU cấm. Quyết định này phản ánh xu hướng các sàn lớn tăng cường tuân thủ AML/KYC (chống rửa tiền, xác thực khách hàng). Nhà đầu tư Việt nên kiểm tra danh sách các địa chỉ bị cấm và chuẩn bị sẵn các tài khoản dự phòng để tránh gián đoạn giao dịch.</p><h2>4. Vụ trộm crypto kỷ lục 10 tỷ USD, Bắc Triều Tiên đứng đầu</h2><p>Theo Chainalysis, năm 2026 đã ghi nhận hơn 10 tỷ USD bị đánh cắp, gấp đôi năm 2025, trong đó 86 % do các nhóm tội phạm có liên quan tới Bắc Triều Tiên. Các cuộc tấn công tập trung vào các ví lớn (whale wallets) và nền tảng DeFi không đủ bảo mật. Đối với nhà đầu tư Việt, việc đa dạng hoá ví lưu trữ (sử dụng hardware wallet, ví lạnh) và tránh để số dư lớn trên sàn là biện pháp phòng ngừa thiết yếu.</p><h2>5. Bittensor nâng cấp chữ ký chống lượng tử với nút “kill switch” khẩn cấp</h2><p>Mạng lưới AI phi tập trung Bittensor đã triển khai chữ ký chống lượng tử (quantum‑resistant signatures) và cơ chế “kill switch” để ngăn chặn tấn công nếu phát hiện lỗ hổng. Đây là bước tiến quan trọng trong bảo mật blockchain trước mối đe dọa từ máy tính lượng tử. Nhà đầu tư quan tâm tới các dự án AI trên blockchain nên theo dõi cách Bittensor duy trì tính ổn định và khả năng tương thích với các token TAO hiện có.</p><h2>6. Texas áp dụng phí lưới điện mới cho các máy đào Bitcoin và trung tâm dữ liệu AI</h2><p>Bang Texas công bố mức phí mới cho các doanh nghiệp tiêu thụ điện năng lớn, bao gồm các trại đào Bitcoin và trung tâm dữ liệu AI. Mức phí cao hơn có thể làm giảm lợi nhuận của các nhà khai thác, đồng thời thúc đẩy chuyển sang các khu vực năng lượng rẻ hơn hoặc sử dụng năng lượng tái tạo. Đối với nhà đầu tư Việt, đây là tín hiệu cảnh báo về chi phí vận hành khi cân nhắc đầu tư vào máy đào hoặc các dự án AI trên blockchain.</p><h2>7. Quốc hội Pháp thông qua ngân sách 2027, không áp thuế swap stablecoin</h2><p>Pháp quyết định không đưa thuế vào giao dịch chuyển đổi stablecoin trong ngân sách 2027, nhưng sẽ áp thuế lợi nhuận khi chuyển đổi sang một số stablecoin nhất định và yêu cầu báo cáo ví nếu số dư tự quản vượt 50.000 € (≈1,3 tỷ VND). Điều này tạo môi trường thuận lợi cho giao dịch stablecoin tại châu Âu, nhưng đồng thời tăng gánh nặng báo cáo cho các nhà đầu tư lớn. Nhà đầu tư Việt có thể tận dụng môi trường pháp lý ổn định này để giao dịch USDC, USDT hoặc các stablecoin châu Âu.</p><h2>8. Kalshi và năm bộ lạc da đỏ Mỹ thành lập liên minh thị trường dự đoán</h2><p>Kalshi hợp tác với năm bộ lạc da đỏ để thành lập một liên minh thị trường dự đoán (prediction‑markets). Dự án nhằm khai thác tiềm năng tài chính của các hợp đồng dự đoán, đồng thời giải quyết các vấn đề pháp lý liên quan tới quyền tự quyết của các bộ lạc. Đây là một ví dụ cho thấy crypto đang được áp dụng trong các lĩnh vực tài chính truyền thống và pháp lý đặc thù.</p><h2>9. Bản tin tổng hợp \"What happened in crypto today\" (Cointelegraph)</h2><p>Bản tin hàng ngày của Cointelegraph cung cấp góc nhìn tổng quan về xu hướng giá Bitcoin, DeFi, Web3 và quy định. Trong ngày 19/12, các chỉ số Bitcoin duy trì mức ổn định quanh $28,500, trong khi ETH dao động quanh $1,800. Các tin tức này phản ánh sự ổn định ngắn hạn nhưng vẫn chịu áp lực từ các yếu tố pháp lý và an ninh.</p><h2>10. SEC staff cấp relief cho Bullish, Equiniti (token hoá chứng khoán)</h2><p>Đây là bản cập nhật bổ sung cho tin 1, khẳng định SEC tiếp tục duy trì chính sách không hành động đối với các dự án token hoá chứng khoán, tạo tiền đề cho việc mở rộng thị trường token hoá tại Mỹ.</p><h2>Nhận định thị trường chung</h2><p>Những sự kiện trên cho thấy thị trường crypto đang chuyển mình từ giai đoạn “đầu cơ” sang “hợp pháp hoá” và “bảo mật”. Các cơ quan quản lý Mỹ và EU đang cân bằng giữa việc thúc đẩy đổi mới (token hoá tài sản, stablecoin) và bảo vệ nhà đầu tư (hạn chế giao dịch, thuế). Đồng thời, các mối đe dọa an ninh mạng đang tăng mạnh, đòi hỏi các dự án phải đầu tư vào công nghệ chống lượng tử và cơ chế khẩn cấp. Đối với Việt Nam, môi trường pháp lý vẫn còn chưa rõ ràng, nhưng xu hướng toàn cầu cho thấy sẽ có nhiều cơ hội đầu tư vào token hoá chứng khoán, stablecoin và các sản phẩm perpetual dựa trên USDC.</p><h2>Khuyến nghị nhà đầu tư</h2><p>1. <strong>Đa dạng hoá danh mục</strong>: Kết hợp Bitcoin/ETH với các token hoá chứng khoán (ví dụ: token của Equiniti, Bullish) và stablecoin USDC để giảm rủi ro biến động.<br/>2. <strong>Ưu tiên bảo mật</strong>: Sử dụng ví lạnh, hardware wallet và tránh để số dư lớn trên sàn giao dịch.<br/>3. <strong>Theo dõi quy định</strong>: Đặc biệt là các thông báo của SEC và EU về token hoá tài sản và stablecoin; chuẩn bị sẵn sàng cho việc khai báo thuế nếu cần.<br/>4. <strong>Chọn sàn uy tín</strong>: Binance và các sàn được giám sát chặt chẽ sẽ giảm thiểu rủi ro bị khóa ví do lệnh trừng phạt.<br/>5. <strong>Quan tâm tới năng lượng</strong>: Nếu có kế hoạch đầu tư vào máy đào, cân nhắc chi phí điện năng và các khu vực có phí thấp hơn.<br/>6. <strong>Giáo dục</strong>: Nắm rõ các thuật ngữ như \"no‑action letter\", \"perpetual contract\", \"quantum‑resistant signatures\" để đưa ra quyết định thông minh.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens — <em>The Block</em></li>\n<li>[2] Binance restricts KuCoin transactions following EU sanctions — <em>Cointelegraph</em></li>\n<li>[3] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[4] Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It — <em>Decrypt</em></li>\n<li>[5] Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’ — <em>Cointelegraph</em></li>\n<li>[6] Binance adds USDC-settled perpetuals for chip stocks, gold and silver — <em>The Block</em></li>\n<li>[7] Texas adopts new power grid fees for Bitcoin miners, AI data centers — <em>Cointelegraph</em></li>\n<li>[8] French Parliament passes 2027 budget without stablecoin swap tax — <em>Cointelegraph</em></li>\n<li>[9] Kalshi and five Native American tribes launch prediction-markets consortium — <em>The Block</em></li>\n<li>[10] SEC staff grants relief for Bullish, Equiniti stock tokenization — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "thị trường",
+        "điểm tin",
+        "DeFi",
+        "stablecoin"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797653004/cryptohieuqua/posts/diem-tin-crypto-19122026-luc-1103-quy-dinh-an-ninh-va-xu-huong-tai-san-moi.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797653004/cryptohieuqua/posts/diem-tin-crypto-19122026-luc-1103-quy-dinh-an-ninh-va-xu-huong-tai-san-moi.jpg",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-19122026-luc-1103-quy-dinh-an-ninh-va-xu-huong-tai-san-moi",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Điểm tin crypto 19/12/2026 lúc 11:03: Quy định, an ninh và xu hướng tài sản mới"
+      },
+      "sourceUrl": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+      "sourceTitle": "The Block / Cointelegraph / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+          "source": "The Block"
+        },
+        {
+          "title": "Binance restricts KuCoin transactions following EU sanctions",
+          "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+          "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+          "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+          "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+          "source": "The Block"
+        },
+        {
+          "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+          "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+          "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+          "source": "The Block"
+        },
+        {
+          "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+          "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-19T04:03:25.123Z",
+      "slug": "diem-tin-crypto-19122026-luc-1103-quy-dinh-an-ninh-va-xu-huong-tai-san-moi"
+    },
+    {
       "id": "1797613061593",
       "title": "Điểm tin crypto 18/12/2026 lúc 23:57: An ninh hậu lượng tử, Arbitrum và các rủi ro mạng",
       "summary": "Ethereum và Bittensor tập trung chuyển sang chữ ký hậu lượng tử, Arbitrum vẫn được ngân hàng lớn ủng hộ, trong khi các vụ tấn công mạng và quy định pháp lý tiếp tục tạo áp lực. Các nhà đầu tư Việt Nam cần cân nhắc rủi ro bảo mật và cơ hội từ các dự án DeFi và nền tảng Layer‑2.",
@@ -40607,15 +40688,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.theblock.co/news/markets/2026-11-18-cryptoquant-bitcoin-bearish-value-zone-443471",
-    "https://cointelegraph.com/news/25m-ethereum-mev-acquittal-tests-criminal-enforcement-limits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/business/2026-11-18-bullishs-q3-adjusted-profit-rises-35-digital-asset-sales-fall-23-443456",
-    "https://cointelegraph.com/markets/sygnum-bitcoin-carry-trades-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/markets/2026-11-19-sygnum-bitcoin-carry-trades-beating-treasury-bills-2027-443547",
-    "https://www.theblock.co/newsletters/the-daily/2026-11-19-binance-gets-6-5-billion-freezing-order-cryptoquant-says-bitcoin-is-in-a-value-zone-and-more-443511",
-    "https://www.coindesk.com/tech/2026/11/19/ethereum-block-builders-received-the-most-in-a-usd3-4-million-vault-hack-data-shows",
-    "https://cointelegraph.com/news/us-senators-genius-act-rules-favor-federal-stablecoin-issuers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/binance-hackers-stole-192-tokens-across-11-networks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/11/19/bitcoin-miner-that-sold-its-last-btc-warns-it-may-run-short-of-cash-for-usd1-2-billion-ai-deal",
     "https://www.theblock.co/news/web3/2026-11-18-ledger-new-hardware-incidents-germany-uae-443530",
     "https://www.coindesk.com/markets/2026/11/19/cz-says-tokenized-anthropic-is-coming-to-bnb-chain-on-ipo-day",
@@ -41106,10 +41178,18 @@
     "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
     "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
     "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-    "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+    "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+    "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+    "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+    "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://decrypt.co/377766/prediction-markets-abandon-cheap-oil-as-brent-passes-100|https://decrypt.co/377768/consensys-split-metamask-new-institutional-crypto-company|https://www.theblock.co/news/regulation/2026-09-09-crypto-industry-groups-escalate-fight-illinois-asking-court-block-crypto-tax-414036",
     "https://www.theblock.co/news/defi/2026-09-09-trezor-phishing-emails-414086|https://decrypt.co/377831/bitcoin-wallet-trezor-hackers-breach-email|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/business/2026/09/10/a-quarter-of-bankrupt-bitcoin-depot-s-atms-snapped-up-for-less-than-usd1-million|https://www.theblock.co/news/business/2026-09-10-coinbase-moov-bring-stablecoin-payment-infrastructure-community-banks-credit-unions-414153|https://www.coindesk.com/coindesk-indices/2026/09/10/crypto-for-advisors",
     "https://cointelegraph.com/magazine/metaplanet-equity-backlash-se-asia-crypto-funding-doubles-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/377928/senate-republicans-revised-clarity-act-draft",
@@ -41308,6 +41388,7 @@
     "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864|https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo|https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
     "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043|https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203|https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
