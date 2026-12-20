@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797738693261",
+      "title": "Điểm tin crypto 20/12/2026 lúc 10:51: Tổng hợp các sự kiện quan trọng và tác động thị trường",
+      "summary": "Ngày 20/12/2026, thị trường tiền mã hoá chịu áp lực từ các vụ tấn công DeFi, kế hoạch nâng cấp quantum của Bitcoin và các dự án ví quantum‑proof. Đồng thời, vụ trộm tiền điện tử kỷ lục $10 tỷ và các biện pháp quy định mới của SEC làm thay đổi cục diện đầu tư tại Việt Nam.",
+      "content": "<p>Thị trường tiền mã hoá hôm nay đang trải qua một loạt sự kiện có tính chất đột phá và rủi ro cao, từ các vụ tấn công mạng, xu hướng chuyển sang công nghệ chống quantum, cho tới những thay đổi pháp lý quan trọng. Các nhà đầu tư Việt Nam cần nắm bắt nhanh chóng để điều chỉnh danh mục và giảm thiểu rủi ro.</p><h2>1. Crypto Thefts kỷ lục $10 tỷ năm 2026 – Bắc Triều Tiên là thủ phạm chính</h2><p>Theo báo cáo của Chainalysis, tổng giá trị tài sản bị đánh cắp trong năm 2026 đã vượt $10 tỷ, gấp đôi mức năm 2025. Khoảng 86% số tiền này được cho là do các nhóm hacker do Bắc Triều Tiên điều hành thực hiện. Các cuộc tấn công tập trung vào các ví lớn, các sàn giao dịch phi tập trung và các giao thức DeFi có bảo mật yếu. Đối với nhà đầu tư Việt Nam, rủi ro mất tài sản tăng cao, đặc biệt khi sử dụng ví không có tính năng bảo vệ đa chữ ký hoặc không cập nhật phần mềm bảo mật mới nhất.</p><h2>2. Kế hoạch quantum của Bitcoin – Waystone và việc di chuyển $92 triệu</h2><p>Nhóm phát triển Bitcoin đã công bố lại đề xuất Waystone sau khi nhận được phản hồi tiêu cực từ cộng đồng. Đề xuất mới loại bỏ cơ chế “Tripwire” và tập trung vào nâng cấp chữ ký quantum‑resistant trong các bản cập nhật tương lai. Đồng thời, các địa chỉ Bitcoin không hoạt động trong hơn 10 năm đã chuyển tổng cộng $92 triệu sang các ví mới, cho thấy nhu cầu bảo mật tăng cao. Nhà đầu tư Việt Nam nên cân nhắc chuyển tài sản sang ví hỗ trợ các chuẩn chữ ký mới để tránh rủi ro quantum trong dài hạn.</p><h2>3. Base và Arbitrum đẩy mạnh ví quantum‑proof trước 2027</h2><p>Các mạng mở rộng Ethereum – Base và Arbitrum – công bố lộ trình triển khai ví chống quantum, hứa hẹn sẽ hoàn thiện vào năm 2027. Hai dự án này đang nghiên cứu các thuật toán lattice‑based và hash‑based để thay thế ECDSA hiện tại. Việc này không chỉ bảo vệ người dùng trước nguy cơ phá vỡ bằng máy tính lượng tử mà còn tạo ra lợi thế cạnh tranh cho các dự án DeFi trên nền tảng này. Các nhà đầu tư Việt Nam nên theo dõi sớm các bản cập nhật ví và cân nhắc chuyển tài sản sang các mạng này nếu muốn bảo vệ dài hạn.</p><h2>4. Canton Network kích hoạt chữ ký post‑quantum – yêu cầu di chuyển tài sản</h2><p>Canton Network đã bật tính năng chữ ký post‑quantum chỉ 11 ngày sau khi đẩy nhanh rollout. Tuy nhiên, người nắm giữ token Canton vẫn phải chuyển tài sản sang ví tương thích mới để tận dụng bảo mật này. Điều này tạo áp lực chuyển đổi nhanh cho người dùng và có thể gây ra biến động ngắn hạn trên thị trường Canton. Đối với nhà đầu tư Việt, việc kiểm tra tính tương thích của ví và thực hiện chuyển đổi kịp thời là cần thiết.</p><h2>5. Hai giao thức DeFi đã bị tấn công – Panoptic và EVAA mất hơn $1,5 triệu</h2><p>Mặc dù đã được kiểm toán độc lập, Panoptic và EVAA vẫn chịu mất mát hơn $1,5 triệu trong các vụ tấn công riêng biệt. Các lỗ hổng mới không được các công cụ kiểm toán truyền thống phát hiện, cho thấy giới hạn của việc chỉ dựa vào audit để bảo mật. Nhà đầu tư Việt nên thận trọng khi tham gia các pool hoặc yield farming trên các giao thức mới, ưu tiên các dự án có chương trình bug bounty và cập nhật bảo mật thường xuyên.</p><h2>6. Hacker tấn công Gala Games – rút $4,5 triệu qua cầu Ethereum</h2><p>Hacker đã khai thác lỗ hổng trên cầu Ethereum của Gala Games, thu về $4,5 triệu. Dù Gala đã tạm dừng cầu, hacker nhanh chóng bật lại và rút tiền. Sự kiện này nhấn mạnh rủi ro khi các dự án sử dụng cầu (bridge) để chuyển tài sản giữa chuỗi. Các nhà đầu tư Việt nên tránh để lượng lớn tài sản trên các cầu chưa được kiểm chứng hoặc chưa có cơ chế bảo hiểm.</p><h2>7. Binance hạn chế giao dịch KuCoin sau lệnh trừng phạt EU</h2><p>Binance thông báo sẽ kiểm soát các giao dịch liên quan đến KuCoin sau khi EU áp dụng lệnh trừng phạt đối với một số thực thể. Điều này có thể gây gián đoạn lưu lượng giao dịch và tạo ra áp lực bán ra trên các cặp liên quan. Nhà đầu tư Việt cần theo dõi thông báo của sàn và chuẩn bị các kênh giao dịch dự phòng để tránh bị kẹt tài sản.</p><h2>8. SEC cấp thư không hành động cho Equiniti và Bullish – chuyển cổ phiếu sang token</h2><p>SEC đã không đề xuất khởi tố Equiniti và Bullish khi họ muốn chuyển đổi cổ phiếu truyền thống sang token. Đây là một bước tiến quan trọng trong việc hợp pháp hoá token hoá tài sản truyền thống tại Mỹ, mở ra cơ hội cho các nền tảng tương tự tại Việt Nam. Nhà đầu tư có thể kỳ vọng sẽ thấy nhiều sản phẩm token hoá cổ phiếu trong tương lai gần.</p><h2>9. Bittensor nâng cấp chữ ký quantum‑resistant với “kill switch” khẩn cấp</h2><p>Mạng lưới AI phi tập trung Bittensor đã triển khai chữ ký quantum‑resistant và bổ sung “kill switch” để ngắt kết nối nhanh nếu phát hiện tấn công. Đặc điểm này giúp bảo vệ hạ tầng mà không yêu cầu người nắm giữ TAO phải di chuyển ví. Đây là mô hình bảo mật mà các dự án khác có thể học hỏi.</p><h2>10. Tổng hợp tin tức trong ngày – xu hướng thị trường</h2><p>Cointelegraph cung cấp bản tóm tắt các tin tức quan trọng trong ngày, bao gồm biến động giá Bitcoin, xu hướng DeFi, Web3 và quy định. Đọc thường xuyên giúp nhà đầu tư cập nhật nhanh chóng và đưa ra quyết định kịp thời.</p><h2>Nhận định thị trường</h2><p>Những sự kiện trên cho thấy thị trường đang chuyển sang giai đoạn “bảo mật nâng cao” với trọng tâm là chống lại các mối đe dọa quantum và các cuộc tấn công mạng ngày càng tinh vi. Đồng thời, áp lực pháp lý và lệnh trừng phạt quốc tế đang làm giảm tính thanh khoản trên một số sàn giao dịch. Nhà đầu tư Việt Nam cần chú ý đến các dự án có lộ trình bảo mật rõ ràng và tuân thủ quy định, đồng thời đa dạng hoá danh mục để giảm thiểu rủi ro hệ thống.</p><h2>Khuyến nghị nhà đầu tư</h2><p>1. Ưu tiên chuyển tài sản sang ví hỗ trợ chữ ký quantum‑resistant (ví dụ: Ledger, Trezor với firmware mới).<br/>2. Tránh đặt quá nhiều vốn vào các cầu (bridge) và giao thức DeFi mới chưa có chương trình bảo hiểm hoặc bug bounty.<br/>3. Theo dõi sát sao các thông báo của sàn lớn (Binance, KuCoin) về quy định quốc tế để kịp thời di chuyển hoặc rút vốn.<br/>4. Xem xét đầu tư vào các dự án token hoá tài sản truyền thống (Equiniti, Bullish) khi chúng được chấp nhận bởi SEC, vì đây là xu hướng phát triển dài hạn.<br/>5. Đa dạng hoá danh mục giữa Bitcoin, Ethereum và các altcoin có tiềm năng phát triển công nghệ quantum‑proof (Base, Arbitrum, Bittensor).<br/>6. Luôn cập nhật kiến thức về bảo mật (multi‑sig, hardware wallet, cập nhật firmware) để bảo vệ tài sản trước các cuộc tấn công ngày càng tinh vi.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] Canton Network activates post-quantum signatures 11 days after fast-tracking rollout — <em>The Block</em></li>\n<li>[2] Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits — <em>The Block</em></li>\n<li>[3] Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack — <em>The Block</em></li>\n<li>[4] Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027 — <em>Decrypt</em></li>\n<li>[5] Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more — <em>The Block</em></li>\n<li>[6] SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens — <em>The Block</em></li>\n<li>[7] Binance restricts KuCoin transactions following EU sanctions — <em>Cointelegraph</em></li>\n<li>[8] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[9] Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It — <em>Decrypt</em></li>\n<li>[10] Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’ — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "decentralized",
+        "quantum",
+        "defi",
+        "thị trường"
+      ],
+      "readTime": 9,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797738692/cryptohieuqua/posts/diem-tin-crypto-20122026-luc-1051-tong-hop-cac-su-kien-quan-trong-va-tac-dong-th.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797738692/cryptohieuqua/posts/diem-tin-crypto-20122026-luc-1051-tong-hop-cac-su-kien-quan-trong-va-tac-dong-th.jpg",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-20122026-luc-1051-tong-hop-cac-su-kien-quan-trong-va-tac-dong-th",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Điểm tin crypto 20/12/2026 lúc 10:51: Tổng hợp các sự kiện quan trọng và tác động thị trường"
+      },
+      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "sourceTitle": "The Block / Decrypt / Cointelegraph",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+          "source": "The Block"
+        },
+        {
+          "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+          "source": "The Block"
+        },
+        {
+          "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+          "source": "The Block"
+        },
+        {
+          "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+          "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+          "source": "The Block"
+        },
+        {
+          "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+          "source": "The Block"
+        },
+        {
+          "title": "Binance restricts KuCoin transactions following EU sanctions",
+          "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+          "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+          "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-20T03:51:33.261Z",
+      "slug": "diem-tin-crypto-20122026-luc-1051-tong-hop-cac-su-kien-quan-trong-va-tac-dong-th"
+    },
+    {
       "id": "1797696339174",
       "title": "Điểm tin crypto 19/12/2026 lúc 23:05: Bitcoin quantum, quy định token và áp lực năng lượng",
       "summary": "Ngày 19/12/2026, cộng đồng crypto chứng kiến đề xuất nâng cấp quantum của Bitcoin, SEC cho phép token hoá cổ phiếu và Texas áp dụng phí lưới điện mới cho các miner. Các sàn lớn như Binance mở rộng sản phẩm USDC‑perpetual và thắt chặt giao dịch với KuCoin, trong khi các dự án AI và stablecoin đối mặt với quy định mới.",
@@ -40769,10 +40850,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.theblock.co/news/web3/2026-11-18-ledger-new-hardware-incidents-germany-uae-443530",
-    "https://www.coindesk.com/markets/2026/11/19/cz-says-tokenized-anthropic-is-coming-to-bnb-chain-on-ipo-day",
-    "https://decrypt.co/383655/bitcoin-enters-death-cross-anthropic-ipo",
-    "https://www.theblock.co/news/regulation/2026-11-19-ripple-alderoty-elizabeth-warren-wont-set-crypto-policy-backs-durable-agency-rules-444105",
     "https://cointelegraph.com/news/ethereum-glamsterdam-could-slip-to-may-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/policy/2026/11/19/trump-s-democratic-sec-pick-suggests-tokenization-policy-deserves-full-rule-process",
     "https://cointelegraph.com/news/why-higher-rates-could-slow-bitcoin-buying-at-treasury-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -41268,10 +41345,13 @@
     "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
     "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+    "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+    "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+    "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+    "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+    "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/business/2026/09/10/a-quarter-of-bankrupt-bitcoin-depot-s-atms-snapped-up-for-less-than-usd1-million|https://www.theblock.co/news/business/2026-09-10-coinbase-moov-bring-stablecoin-payment-infrastructure-community-banks-credit-unions-414153|https://www.coindesk.com/coindesk-indices/2026/09/10/crypto-for-advisors",
     "https://cointelegraph.com/magazine/metaplanet-equity-backlash-se-asia-crypto-funding-doubles-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/377928/senate-republicans-revised-clarity-act-draft",
     "https://decrypt.co/377959/blockstream-refuses-ransom-for-return-of-47m-in-bitcoin-from-liquid-hack-it-is-theft|https://www.coindesk.com/business/2026/09/11/metaplanet-cuts-executive-reward-pool-by-41-extinguishes-usd220-million-in-value|https://cointelegraph.com/news/metaplanet-executive-stock-pool-hong-kong-subsidiary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/09/11/robinhood-ceo-says-companies-shouldn-t-get-veto-over-stock-tokens-in-amc-feud|https://decrypt.co/378094/cyberattacks-law-firms-stolen-documents-dark-web|https://www.theblock.co/news/business/2026-09-11-former-alameda-ceo-caroline-ellison-joins-nonprofit-charity-manifund-414310",
@@ -41470,6 +41550,7 @@
     "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043|https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203|https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197|https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203|https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197|https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203|https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221|https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225|https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
   ]
 }
