@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797826504285",
+      "title": "Điểm tin crypto 21/12/2026 lúc 11:14: Tổng hợp các sự kiện quan trọng ảnh hưởng thị trường",
+      "summary": "Ngày 21/12/2026, thị trường crypto chứng kiến nhiều diễn biến lớn: tranh luận về nâng cấp quantum cho Bitcoin, cảnh báo rủi ro AI từ Microsoft, và các vụ tấn công trên bridge. Những tin này đồng thời phản ánh áp lực pháp lý và an ninh ngày càng tăng, tạo ra những cơ hội và thách thức cho nhà đầu tư Việt Nam.",
+      "content": "<p>Thị trường tiền mã hoá đang bước vào giai đoạn chuyển đổi mạnh mẽ khi các yếu tố công nghệ, pháp lý và an ninh đồng thời tác động. Các tin tức trong ngày 21/12/2026 cho thấy xu hướng quan tâm tới bảo mật quantum, rủi ro AI, và sự can thiệp của các cơ quan quản lý. Đối với nhà đầu tư Việt Nam, việc nắm bắt những thay đổi này là chìa khóa để đưa ra quyết định đầu tư hợp lý.</p><h2>1. Tranh luận về nâng cấp quantum cho Bitcoin (Hashstone vs Waystone)</h2><p>Nhà phát triển Bitcoin đang chia rẽ giữa hai đề xuất nâng cấp Hashstone và Waystone nhằm bảo vệ ví mới trước các cuộc tấn công quantum. Waystone, do một đồng tác giả cảnh báo rủi ro hệ thống, cho rằng Hashstone chưa đủ an toàn. Đây là một trong những vấn đề kỹ thuật quan trọng nhất hiện nay, vì nếu quantum thực sự phá vỡ thuật toán ECDSA hiện dùng, toàn bộ mạng lưới Bitcoin có thể bị đe dọa.</p><p><strong>Thuật ngữ:</strong> <em>Quantum attack</em> – cuộc tấn công sử dụng máy tính lượng tử để giải mã khóa riêng (private key) của ví Bitcoin, làm mất tính bất biến của giao dịch.</p><p>Đối với nhà đầu tư Việt, việc theo dõi tiến độ triển khai nâng cấp này là cần thiết. Nếu nâng cấp được chấp nhận và triển khai nhanh, sẽ giảm lo ngại về an ninh và có thể hỗ trợ giá Bitcoin duy trì ổn định.</p><h2>2. Michael Saylor khẳng định không có lý do buộc người nắm giữ Bitcoin phải di chuyển</h2><p>Michael Saylor, CEO MicroStrategy, cho rằng các cuộc tấn công quantum còn xa vời, vì vậy người dùng có đủ thời gian tự nguyện chuyển tiền nếu cần. Lời phát biểu này giảm áp lực lên thị trường, tránh hoảng loạn bán tháo.</p><p>Đối với nhà đầu tư Việt, quan điểm này giúp củng cố niềm tin vào Bitcoin như một tài sản lưu trữ giá trị dài hạn, đặc biệt khi các ngân hàng trong nước đang xem xét tích hợp Bitcoin vào danh mục đầu tư.</p><h2>3. North Korea có thể rút tiền từ sàn giao dịch trong vài phút</h2><p>Theo Chainalysis, các nhóm hacker của Bắc Triều Tiên đã sử dụng bridge, mixer và tự động hoá để chuyển stablecoin ra khỏi sàn giao dịch chỉ trong vài phút, trong khi việc rút tiền ra tài khoản ngân hàng vẫn mất tháng. Đây là minh chứng cho sức mạnh của công nghệ cross‑chain và các công cụ rửa tiền.</p><p><strong>Thuật ngữ:</strong> <em>Bridge</em> – cầu nối giữa các blockchain cho phép chuyển tài sản từ chuỗi này sang chuỗi khác; <em>Mixer</em> – dịch vụ làm ẩn danh giao dịch bằng cách trộn các khoản tiền.</p><p>Nhà đầu tư Việt cần chú ý đến rủi ro bảo mật khi giao dịch trên các sàn có tính thanh khoản cao và luôn sử dụng ví lạnh để lưu trữ tài sản quan trọng.</p><h2>4. Microsoft CEO cảnh báo rủi ro AI cho an ninh mạng</h2><p>Satya Nadella nhấn mạnh mỗi khi một mô hình AI mạnh hơn được công bố, doanh nghiệp sẽ phải chi nhiều hơn cho bảo mật. Điều này đồng nghĩa với việc các dự án DeFi và Web3, vốn dựa vào AI để tối ưu hoá giao dịch, sẽ đối mặt với chi phí bảo mật tăng.</p><p>Đối với nhà đầu tư Việt, các dự án có nền tảng AI cần có chiến lược bảo mật rõ ràng, tránh bị tấn công và mất vốn.</p><h2>5. Giá token ONDO giảm 14% sau phán quyết Delaware</h2><p>Vụ tranh chấp quyền kiểm soát công ty token hoá ONDO đã khiến token này sụt giảm 14% trong 24 giờ. Đây là một ví dụ điển hình cho rủi ro pháp lý khi đầu tư vào các dự án token hoá chưa có cơ cấu quản trị chặt chẽ.</p><p>Nhà đầu tư Việt nên ưu tiên các dự án có giấy phép rõ ràng và đội ngũ quản trị minh bạch để giảm thiểu rủi ro pháp lý.</p><h2>6. Tấn công mint 2 septillion DOGE giả trên bridge doge.gay</h2><p>Nhóm hacker đã khai thác lỗ hổng trên bridge doge.gay, tạo ra 2 septillion (10^24) DOGE giả và rút được khoảng 5 triệu USD. Sự kiện này làm nổi bật vấn đề an ninh của các bridge, vốn thường là điểm yếu trong hệ sinh thái DeFi.</p><p>Đối với nhà đầu tư Việt, nên tránh giao dịch qua các bridge chưa được kiểm chứng và ưu tiên sử dụng các cầu nối đã qua audit bảo mật.</p><h2>7. Thông tin về việc Thượng viện Mỹ xác nhận ủy viên SEC và CFTC</h2><p>Việc Thượng viện xác nhận các ủy viên mới cho SEC và CFTC mở ra khả năng tăng cường giám sát thị trường crypto và các thị trường dự đoán. Điều này có thể dẫn tới quy định chặt chẽ hơn, ảnh hưởng tới các sàn giao dịch và token có tính chất chứng khoán.</p><p>Nhà đầu tư Việt cần theo dõi các quy định mới để điều chỉnh danh mục đầu tư, tránh các token có nguy cơ bị xếp vào danh sách chứng khoán.</p><h2>8. Hodler’s Digest 2026: Tổng kết năm AI, chu kỳ Bitcoin và chính trị</h2><p>Bản tổng hợp năm 2026 của Cointelegraph nhấn mạnh chu kỳ Bitcoin đã chứng kiến sự hồi phục sau các đợt giảm mạnh, đồng thời cảnh báo về “AI apocalypse”. Bài viết cũng đề cập đến ảnh hưởng của chính trị Mỹ tới thị trường crypto.</p><p>Đối với nhà đầu tư Việt, việc nhận thức chu kỳ Bitcoin giúp xác định thời điểm mua vào hoặc chốt lời hợp lý.</p><h2>9. Cuộc chiến chống tội phạm tài chính lại vô tình giúp tội phạm</h2><p>Bài viết trên Cointelegraph chỉ ra rằng việc công khai địa chỉ Bitcoin và số dư có thể khiến người dùng trở thành mục tiêu của tội phạm bạo lực. Điều này nhấn mạnh tầm quan trọng của việc bảo mật thông tin cá nhân và tài sản.</p><p>Nhà đầu tư Việt nên ẩn danh địa chỉ ví khi không cần thiết và sử dụng các công cụ bảo vệ danh tính.</p><h2>10. Tổng hợp tin tức crypto hôm nay</h2><p>Phần tổng hợp nhanh của Cointelegraph cung cấp các xu hướng giá Bitcoin, DeFi, Web3 và quy định. Những tin này cho thấy thị trường đang dao động mạnh, nhưng vẫn duy trì sức hút lớn.</p><h2>Nhận định thị trường chung</h2><p>Trong tuần này, các yếu tố an ninh (quantum, AI, bridge) và pháp lý (SEC/CFTC, tranh chấp quyền kiểm soát) chiếm ưu thế, đẩy thị trường vào giai đoạn “điều chỉnh”. Bitcoin có thể duy trì mức hỗ trợ quanh $30,000 nếu không có bất ngờ lớn về quantum. Các altcoin liên quan tới DeFi và bridge sẽ chịu áp lực giảm, trong khi các token có nền tảng pháp lý vững chắc (Ethereum, Binance Coin) có khả năng giữ giá ổn định.</p><h2>Khuyến nghị nhà đầu tư</h2><p>1. Ưu tiên các dự án có audit bảo mật và cơ cấu quản trị rõ ràng.<br/>2. Giữ phần lớn danh mục trong Bitcoin và Ethereum để giảm rủi ro biến động.<br/>3. Sử dụng ví lạnh và công cụ ẩn danh để bảo vệ tài sản khỏi các cuộc tấn công và rủi ro pháp lý.<br/>4. Theo dõi tiến độ nâng cấp quantum của Bitcoin và các thông báo từ SEC/CFTC để kịp thời điều chỉnh chiến lược.<br/>5. Đối với nhà đầu tư muốn khai thác DeFi, nên chọn các nền tảng đã được audit và có cơ chế bảo hiểm tài sản.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate — <em>Cointelegraph</em></li>\n<li>[2] Microsoft CEO warns AI risks tipping the scales in favor of hackers — <em>Cointelegraph</em></li>\n<li>[3] ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ — <em>The Block</em></li>\n<li>[4] Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million — <em>The Block</em></li>\n<li>[5] Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything — <em>Cointelegraph</em></li>\n<li>[6] Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’ — <em>The Block</em></li>\n<li>[7] North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months — <em>Decrypt</em></li>\n<li>[8] Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms — <em>The Block</em></li>\n<li>[9] How the fight against financial crime is helping criminals — <em>Cointelegraph</em></li>\n<li>[10] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "defi",
+        "regulation",
+        "crypto",
+        "việt nam"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797826502/cryptohieuqua/posts/diem-tin-crypto-21122026-luc-1114-tong-hop-cac-su-kien-quan-trong-anh-huong-thi-.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797826502/cryptohieuqua/posts/diem-tin-crypto-21122026-luc-1114-tong-hop-cac-su-kien-quan-trong-anh-huong-thi-.jpg",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-21122026-luc-1114-tong-hop-cac-su-kien-quan-trong-anh-huong-thi-",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Điểm tin crypto 21/12/2026 lúc 11:14: Tổng hợp các sự kiện quan trọng ảnh hưởng thị trường"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+          "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+          "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+          "source": "The Block"
+        },
+        {
+          "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+          "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+          "source": "The Block"
+        },
+        {
+          "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+          "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+          "source": "The Block"
+        },
+        {
+          "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+          "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+          "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+          "source": "The Block"
+        },
+        {
+          "title": "How the fight against financial crime is helping criminals",
+          "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-21T04:15:04.285Z",
+      "slug": "diem-tin-crypto-21122026-luc-1114-tong-hop-cac-su-kien-quan-trong-anh-huong-thi-"
+    },
+    {
       "id": "1797783760074",
       "title": "Điểm tin crypto 20/12/2026 lúc 23:22: An ninh, quy định và chuẩn lượng tử chi phối thị trường",
       "summary": "Ngày 20/12/2026, các tin tức crypto tập trung vào rủi ro an ninh mạng khi Bắc Triều Tiên tấn công sàn giao dịch, tiến trình chuẩn lượng tử của Ethereum và Microsoft, cùng các vụ tấn công DeFi và hành động quy định tại Mỹ. Những diễn biến này tạo áp lực lên nhà đầu tư Việt Nam, đặc biệt trong bối cảnh thị trường đang giảm.",
@@ -40931,12 +41012,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/resources/what-are-perpetual-futures-how-cryptos-most-popular-derivative-works",
-    "https://www.theblock.co/newsletters/tokenization-briefing/2026-11-19-tokenized-stocks-shrug-off-crypto-selloff-442829",
-    "https://www.coindesk.com/markets/2026/11/20/this-bitcoin-miner-sold-267-btc-to-clear-usd22-million-debt-it-still-may-not-survive",
-    "https://www.coindesk.com/markets/2026/11/20/big-money-bought-a-net-usd4-billion-of-bitcoin-funds-in-q3-ending-9-months-of-selling",
-    "https://www.coindesk.com/tech/2026/11/20/ethereum-s-next-big-upgrade-is-pushed-into-2027-by-apps-it-would-break",
-    "https://www.coindesk.com/markets/2026/11/20/vaneck-drops-gemini-as-custodian-of-its-bitcoin-ether-and-sol-etfs",
     "https://www.theblock.co/news/business/2026-11-19-coinbase-backs-cftc-prediction-markets-444152",
     "https://cointelegraph.com/markets/institutional-bitcoin-etf-holdings-clock-record-quarter-after-selling-streak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/11/20/bitcoin-hits-four-month-low-after-anthropic-s-ipo-as-tech-stocks-wilt",
@@ -41430,10 +41505,15 @@
     "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+    "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+    "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236"
   ],
   "publishedBatchKeys": [
-    "https://decrypt.co/377959/blockstream-refuses-ransom-for-return-of-47m-in-bitcoin-from-liquid-hack-it-is-theft|https://www.coindesk.com/business/2026/09/11/metaplanet-cuts-executive-reward-pool-by-41-extinguishes-usd220-million-in-value|https://cointelegraph.com/news/metaplanet-executive-stock-pool-hong-kong-subsidiary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/09/11/robinhood-ceo-says-companies-shouldn-t-get-veto-over-stock-tokens-in-amc-feud|https://decrypt.co/378094/cyberattacks-law-firms-stolen-documents-dark-web|https://www.theblock.co/news/business/2026-09-11-former-alameda-ceo-caroline-ellison-joins-nonprofit-charity-manifund-414310",
     "https://www.coindesk.com/opinion/2026/09/12/staked-ether-should-be-seen-as-the-benchmark-of-the-decentralized-economy|https://decrypt.co/377998/chatgpt-images-2-5-vs-nano-banana-2-review|https://www.coindesk.com/tech/2026/09/12/bitcoin-activity-passports-exposed-after-revolut-falls-for-fake-government-request",
     "https://www.theblock.co/news/markets/2026-09-12-cryptoquant-bitcoin-resistance-support-levels-414519|https://www.coindesk.com/markets/2026/09/12/openai-ipo-won-t-happen-this-year-says-sam-altman|https://www.coindesk.com/business/2026/09/12/bitcoin-suisse-plans-to-cut-up-to-half-its-swiss-jobs-as-it-shifts-work-abroad",
@@ -41632,6 +41712,7 @@
     "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203|https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197|https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203|https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221|https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225|https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-    "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months|https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179|https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months|https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179|https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249"
   ]
 }
