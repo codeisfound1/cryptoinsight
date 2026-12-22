@@ -1,6 +1,86 @@
 {
   "posts": [
     {
+      "id": "1797918266289",
+      "title": "Điểm tin crypto 22/12/2026 lúc 12:44: Cảnh báo quantum, tranh chấp pháp lý và rủi ro an ninh mạng",
+      "summary": "Ngày 22/12/2026, thị trường crypto chứng kiến cảnh báo về nâng cấp quantum của Bitcoin, vụ tranh chấp pháp lý giữa BitGo và Galaxy Digital, cùng loạt sự kiện an ninh mạng và quy định mới. Những tin tức này ảnh hưởng tới tâm lý nhà đầu tư và xu hướng phát triển công nghệ blockchain trong năm tới.",
+      "content": "<p>Thị trường tiền mã hoá đang trải qua một giai đoạn chuyển động mạnh mẽ với nhiều yếu tố ảnh hưởng đồng thời: công nghệ mới (quantum, AI), rủi ro an ninh mạng, và áp lực pháp lý từ các cơ quan quản lý. Dưới đây là phân tích chi tiết 10 tin tức quan trọng nhất trong ngày 22/12/2026, kèm theo nhận định chung và khuyến nghị dành cho nhà đầu tư Việt Nam.</p>\n<h2>1. Cảnh báo của Michael Saylor về nâng cấp quantum của Bitcoin</h2>\n<p>Trong bản tin của The Block, Michael Saylor – người sáng lập MicroStrategy – nhấn mạnh rằng việc phá vỡ khóa Bitcoin bằng máy tính quantum sẽ mất tới 4 tỷ triệu triệu năm, tức là thời gian vượt qua tuổi thọ của vũ trụ hiện tại. Đây là lời nhắc nhở rằng, dù công nghệ quantum đang tiến nhanh, nhưng Bitcoin vẫn có khả năng bảo mật cao nhờ thuật toán SHA‑256 và mạng lưới khai thác phi tập trung. Tuy nhiên, cộng đồng Bitcoin đang chuẩn bị một “quantum upgrade” để chuyển sang thuật toán chống quantum trong tương lai gần.</p>\n<p><strong>Ảnh hưởng:</strong> Nhà đầu tư không cần hoảng loạn bán tháo, nhưng nên theo dõi tiến độ nghiên cứu và các đề xuất nâng cấp (ví dụ: Lamport signatures). Các quỹ đầu tư nên cân nhắc bổ sung vị thế BTC trong danh mục để tận dụng lợi thế an toàn dài hạn.</p>\n<h2>2. BitGo thắng kiện Galaxy Digital, thu được 100 triệu USD</h2>\n<p>The Block báo cáo một quyết định của tòa án Delaware yêu cầu Galaxy Digital bồi thường 100 triệu USD cho BitGo vì vi phạm hợp đồng và không tuân thủ chuẩn kế toán SEC. Vụ việc cho thấy rủi ro pháp lý trong việc hợp nhất các công ty crypto, đặc biệt là khi các bên không đồng nhất về chuẩn báo cáo tài chính.</p>\n<p><strong>Ảnh hưởng:</strong> Các công ty dịch vụ lưu ký và nền tảng giao dịch tại Việt Nam cần tăng cường tuân thủ quy định tài chính, tránh những tranh chấp tương tự. Nhà đầu tư nên ưu tiên các nền tảng có minh bạch tài chính và được kiểm toán độc lập.</p>\n<h2>3. Casa cảnh báo phishing sau rò rỉ dữ liệu khách hàng</h2>\n<p>Cointelegraph đưa tin về vụ rò rỉ dữ liệu của nhà cung cấp ví Bitcoin Casa. Thông tin bị lộ bao gồm email và chi tiết đăng ký, nhưng không có số điện thoại hay địa chỉ cá nhân. Dù mức độ nhạy cảm chưa cao, nhưng vụ việc làm dấy lên lo ngại về phishing – các cuộc tấn công lừa đảo dựa trên email giả mạo.</p>\n<p><strong>Giải thích:</strong> Phishing là kỹ thuật lừa người dùng cung cấp thông tin đăng nhập hoặc chuyển tiền bằng cách giả danh tổ chức đáng tin cậy. Người dùng nên bật xác thực hai yếu tố (2FA) và kiểm tra URL trước khi nhập thông tin.</p>\n<h2>4. Ngân hàng Bangladesh khôi phục dịch vụ online sau lo ngại tấn công mạng</h2>\n<p>Cointelegraph đưa tin rằng hàng chục ngân hàng tại Bangladesh tạm ngừng dịch vụ ngân hàng điện tử để phòng ngừa rủi ro mạng. Ngân hàng trung ương khẳng định chưa có dấu hiệu tấn công thực tế hoặc thiệt hại tài chính.</p>\n<p><strong>Liên hệ:</strong> Sự kiện này phản ánh xu hướng các ngân hàng trên toàn cầu tăng cường phòng thủ trước các mối đe dọa mạng, trong đó crypto và AI là những yếu tố mới nổi.</p>\n<h2>5. Số vụ tấn công mạng vào ngân hàng châu Âu tăng gấp đôi, ECB cảnh báo AI và crypto</h2>\n<p>The Block và Cointelegraph đưa tin về việc ECB (Ngân hàng Trung ương châu Âu) cảnh báo rằng AI đang làm cho các cuộc tấn công mạng trở nên tinh vi hơn, đồng thời crypto cũng được xem là “đối tượng tiềm năng” cho các hacker. ECB đề xuất thành lập cơ quan an ninh mạng châu Âu riêng để giám sát.</p>\n<p><strong>Ý nghĩa:</strong> Các ngân hàng và công ty fintech tại Việt Nam cần chuẩn bị các giải pháp AI‑defense, đồng thời tuân thủ chuẩn KYC/AML để giảm rủi ro liên quan đến crypto.</p>\n<h2>6. DOJ đóng cửa 48 website liên quan đến mô hình Ponzi crypto</h2>\n<p>The Block công bố rằng DOJ (Bộ Tư pháp Mỹ) đã tịch thu 48 trang web được cho là vận hành mô hình Ponzi trong lĩnh vực tiền mã hoá, nhằm bảo vệ nhà đầu tư Mỹ. Các trang web này thường hứa lợi nhuận “đảm bảo” thông qua các token mới hoặc giao dịch tự động.</p>\n<p><strong>Hướng dẫn:</strong> Nhà đầu tư Việt Nam nên tránh các dự án không có whitepaper rõ ràng, không công bố đội ngũ phát triển, hoặc yêu cầu đầu tư qua các nền tảng không được kiểm chứng.</p>\n<h2>7. Quốc hội Mỹ thông qua dự luật cấm cược dự đoán chiến tranh và tử vong</h2>\n<p>Cointelegraph báo cáo rằng Thượng viện và Hạ viện Mỹ đã thông qua “DEATH BETS Act”, cấm các nền tảng dự đoán (prediction markets) cho các sự kiện như chiến tranh, thảm họa và tử vong. Dự luật đang chờ ký của Tổng thống Donald Trump.</p>\n<p><strong>Ảnh hưởng:</strong> Các sàn dự đoán dựa trên blockchain (ví dụ: Augur) sẽ mất một phần thị trường ở Mỹ. Tuy nhiên, ở châu Á và châu Âu, các nền tảng này vẫn có tiềm năng phát triển.</p>\n<h2>8. Mô hình AI đặt câu hỏi về tiềm năng thanh toán tự động (agentic payments) năm 2027</h2>\n<p>Cointelegraph đưa tin về nghiên cứu của HashKey và các học giả Hồng Kông, cho rằng mô hình thanh toán tự động – nơi AI quyết định và thực hiện giao dịch mà không cần con người can thiệp – vẫn còn nhiều bất định về nhu cầu thực tế, tần suất sử dụng và lợi nhuận chi phí.</p>\n<p><strong>Giải thích:</strong> “Agentic payments” là thanh toán được thực hiện bởi các tác nhân AI độc lập, ví dụ: một bot tự động mua bán token dựa trên tín hiệu thị trường. Hiện tại, chưa có bằng chứng rõ ràng về việc doanh nghiệp sẽ áp dụng rộng rãi vì rủi ro pháp lý và bảo mật.</p>\n<h2>9. JPMorgan mở rộng dịch vụ ký quỹ blockchain cho các ngân hàng Nhật Bản</h2>\n<p>Cointelegraph cho biết JPMorgan đã triển khai dịch vụ ký quỹ dựa trên blockchain (Kinexys) cho các ngân hàng Nhật Bản, giúp giảm thời gian thanh toán và chi phí giao dịch. Đây là một bước tiến quan trọng trong việc đưa công nghệ blockchain vào hệ thống tài chính truyền thống.</p>\n<p><strong>Ý nghĩa đối với VN:</strong> Các ngân hàng Việt Nam có thể học hỏi mô hình này để phát triển dịch vụ ký quỹ nội địa, giảm phụ thuộc vào hệ thống SWIFT truyền thống.</p>\n<h2>10. Hạ viện Mỹ gửi dự luật cấm cược dự đoán chiến tranh và tử vong tới Trump</h2>\n<p>The Block nhắc lại rằng dự luật đã được Hạ viện thông qua và đang chờ ký. Điều này củng cố xu hướng quy định chặt chẽ hơn đối với các nền tảng dự đoán, đặc biệt là những nền tảng dựa trên tiền mã hoá.</p>\n<h2>Nhận định thị trường chung</h2>\n<p>Những tin tức trên cho thấy ba xu hướng chính: (1) <strong>Rủi ro an ninh mạng và pháp lý</strong> đang gia tăng, đòi hỏi các dự án và nhà đầu tư phải tăng cường bảo mật và tuân thủ; (2) <strong>Công nghệ mới (quantum, AI)</strong> vẫn còn trong giai đoạn nghiên cứu, nhưng đã tạo ra áp lực lên các nhà phát triển để chuẩn bị các nâng cấp; (3) <strong>Quy định</strong> ở Mỹ và châu Âu đang siết chặt, đặc biệt với các sản phẩm dự đoán và mô hình Ponzi.</p>\n<p>Đối với thị trường Việt Nam, khi nhà đầu tư vẫn chiếm phần lớn là cá nhân, việc hiểu rõ các rủi ro này là yếu tố quyết định lợi nhuận dài hạn. Đồng thời, môi trường pháp lý trong nước vẫn chưa có quy định chi tiết về crypto, tạo ra không gian cho các dự án nội địa phát triển nhưng cũng tiềm ẩn rủi ro.</p>\n<h2>Khuyến nghị nhà đầu tư</h2>\n<p>1. <strong>Đa dạng hoá danh mục</strong>: Giữ tỷ trọng BTC và ETH ổn định (khoảng 40‑50% tổng danh mục) để giảm thiểu rủi ro công nghệ; bổ sung các altcoin có tiềm năng DeFi và NFT tại Việt Nam.</p>\n<p>2. <strong>Ưu tiên nền tảng có kiểm toán và tuân thủ</strong>: Chọn các sàn giao dịch và ví có chứng nhận bảo mật (ISO 27001, SOC 2) và hỗ trợ 2FA.</p>\n<p>3. <strong>Theo dõi tin tức pháp lý</strong>: Đặc biệt là các dự luật ở Mỹ và EU có thể ảnh hưởng tới thanh khoản của các token dự đoán và các dự án liên quan đến AI.</p>\n<p>4. <strong>Chuẩn bị cho công nghệ quantum</strong>: Đối với nhà đầu tư tổ chức, cân nhắc đầu tư vào các quỹ nghiên cứu hoặc dự án đang phát triển giải pháp chống quantum.</p>\n<p>5. <strong>Quản lý rủi ro phishing</strong>: Không bao giờ chia sẻ mật khẩu, seed phrase và luôn kiểm tra địa chỉ URL khi nhận email liên quan đến ví hoặc sàn giao dịch.</p>\n<p>Với các biện pháp trên, nhà đầu tư Việt Nam có thể giảm thiểu rủi ro và tận dụng cơ hội trong môi trường crypto đang biến động mạnh.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more — <em>The Block</em></li>\n<li>[2] BitGo wins $100M ruling against Galaxy Digital over failed merger — <em>Cointelegraph</em></li>\n<li>[3] Bitcoin wallet provider Casa warns of phishing after customer data breach — <em>Cointelegraph</em></li>\n<li>[4] Bangladesh banks begin restoring online services after cyberattack fears — <em>Cointelegraph</em></li>\n<li>[5] Bank cyber incidents double in Europe as ECB flags AI, crypto risks — <em>Cointelegraph</em></li>\n<li>[6] DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme — <em>The Block</em></li>\n<li>[7] US Congress passes bill to ban prediction market bets on war, death — <em>Cointelegraph</em></li>\n<li>[8] AI models cast doubt on agentic payments gaining traction in 2027 — <em>Cointelegraph</em></li>\n<li>[9] JPMorgan extends blockchain deposit services to Japanese lenders: Report — <em>Cointelegraph</em></li>\n<li>[10] House passes bill banning prediction market bets on war and death, sending it to Trump’s desk — <em>The Block</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "an ninh mạng",
+        "quy định",
+        "đầu tư"
+      ],
+      "readTime": 9,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797918265/cryptohieuqua/posts/diem-tin-crypto-22122026-luc-1244-canh-bao-quantum-tranh-chap-phap-ly-va-rui-ro-.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797918265/cryptohieuqua/posts/diem-tin-crypto-22122026-luc-1244-canh-bao-quantum-tranh-chap-phap-ly-va-rui-ro-.jpg",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-22122026-luc-1244-canh-bao-quantum-tranh-chap-phap-ly-va-rui-ro-",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Điểm tin crypto 22/12/2026 lúc 12:44: Cảnh báo quantum, tranh chấp pháp lý và rủi ro an ninh mạng"
+      },
+      "sourceUrl": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+      "sourceTitle": "The Block / Cointelegraph",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+          "source": "The Block"
+        },
+        {
+          "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+          "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+          "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+          "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+          "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+          "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+          "source": "The Block"
+        },
+        {
+          "title": "US Congress passes bill to ban prediction market bets on war, death",
+          "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+          "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+          "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
+          "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+          "source": "The Block"
+        }
+      ],
+      "publishedAt": "2026-12-22T05:44:26.289Z",
+      "slug": "diem-tin-crypto-22122026-luc-1244-canh-bao-quantum-tranh-chap-phap-ly-va-rui-ro-"
+    },
+    {
       "id": "1797884924087",
       "title": "Điểm tin crypto 21/12/2026 lúc 03:28: Tổng hợp 10 tin nóng và phân tích thị trường",
       "summary": "Ngày 21/12/2026, Bitcoin giảm tới mức $45K khi căng thẳng địa chính trị gia tăng, Bitmine đạt 5% nguồn cung Ether, và các quỹ lớn như BlackRock, VanEck nhận xếp hạng rủi ro cao cho Solana. Các sự kiện này tạo xu hướng tìm kiếm tài sản an toàn, mua vào BTC và áp lực quy định trong khu vực châu Á.",
@@ -41093,16 +41173,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/383733/google-gives-gemini-control-mac-apps-ai-agent",
-    "https://www.coindesk.com/markets/2026/11/20/bitcoin-plunges-below-usd59-000-as-rush-to-cash-puts-new-bear-market-lows-back-in-play",
-    "https://decrypt.co/383732/wrapped-monero-token-collapses-99-after-13-million-hack-blamed-on-web-host",
-    "https://cointelegraph.com/markets/bitcoin-falls-below-60k-for-first-time-since-july-amid-broader-market-selloff?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/383702/bitcoin-breaks-below-60k-crypto-fear-greed-index-lowest",
-    "https://www.theblock.co/news/defi/2026-11-20-wagyus-xmr1-wrapped-monero-plunges-99-after-13-million-hack-founder-promises-refunds-444747",
-    "https://cointelegraph.com/news/hong-kong-crypto-custody-advisory-licensing-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/newsletters/the-daily/2026-11-20-jpmorgan-bitcoin-price-drop-miners-senate-passes-death-bets-act-more-crypto-news-444786",
-    "https://www.coindesk.com/markets/2026/11/21/bitcoin-tanks-below-usd57-000-for-the-first-time-in-two-years-and-its-not-alone",
-    "https://www.coindesk.com/policy/2026/11/20/kalshi-races-to-get-ahead-of-new-york-order-that-could-shut-down-exchange",
     "https://www.coindesk.com/business/2026/11/20/fairmint-plans-tokenized-stock-venue-on-canton-ethereum-under-sec-experiment",
     "https://www.theblock.co/news/business/2026-11-20-dcgs-zcash-miner-fortitude-clears-vote-nasdaq-listing-zec-retreats-all-time-high-444784",
     "https://decrypt.co/383747/claude-historic-math-breakthrough-anthropic-ipo",
@@ -41592,10 +41662,19 @@
     "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
     "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-    "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310"
+    "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+    "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+    "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+    "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/opinion/2026/09/12/staked-ether-should-be-seen-as-the-benchmark-of-the-decentralized-economy|https://decrypt.co/377998/chatgpt-images-2-5-vs-nano-banana-2-review|https://www.coindesk.com/tech/2026/09/12/bitcoin-activity-passports-exposed-after-revolut-falls-for-fake-government-request",
     "https://www.theblock.co/news/markets/2026-09-12-cryptoquant-bitcoin-resistance-support-levels-414519|https://www.coindesk.com/markets/2026/09/12/openai-ipo-won-t-happen-this-year-says-sam-altman|https://www.coindesk.com/business/2026/09/12/bitcoin-suisse-plans-to-cut-up-to-half-its-swiss-jobs-as-it-shifts-work-abroad",
     "https://decrypt.co/378103/ai-agents-spending-money-research|https://www.coindesk.com/markets/2026/09/13/fed-rate-hike-is-about-wall-street-not-inflation-says-economist|https://www.coindesk.com/business/2026/09/13/circle-s-usd400m-tazapay-deal-buys-emerging-market-links-that-take-years-to-build",
     "https://cointelegraph.com/news/us-republicans-send-final-clarity-act-offer-to-democrats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/revolut-attackers-threaten-daily-customer-data-leaks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/magazine/cryptos-biggest-week-ever-swarm-fears-prompt-ai-slowdown-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -41794,6 +41873,7 @@
     "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221|https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225|https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
     "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months|https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179|https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
-    "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026|https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026|https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446|https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
