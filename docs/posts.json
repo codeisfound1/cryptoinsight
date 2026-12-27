@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1798392700784",
+      "title": "Điểm tin crypto 27/12/2026 lúc 00:31: Tổng hợp 10 tin nóng và phân tích thị trường",
+      "summary": "Thị trường crypto ngày 27/12/2026 chịu áp lực từ các vụ hack lớn, quy định pháp lý toàn cầu và biến động giá Bitcoin, trong khi một số dự án như Ripple và các nền tảng dự đoán đạt khối lượng kỷ lục.",
+      "content": "<p><b>The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers</b></p><p><b>The West is building walls. Build your plan B first</b></p><p><b>Bitcoin’s government adoption came with a hefty price tag in 2026</b></p><p><b>UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports</b></p><p><b>North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ</b></p><p><b>Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data</b></p><p><b>US crypto regulation: The year in review and what’s at stake in 2027</b></p><p><b>The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1</b></p><p><b>Every AI Tool You Need in 2027</b></p><p><b>EU’s MiCA crypto register shows cracks 2 years after rollout</b></p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers — <em>Decrypt</em></li>\n<li>[2] The West is building walls. Build your plan B first — <em>Cointelegraph</em></li>\n<li>[3] Bitcoin’s government adoption came with a hefty price tag in 2026 — <em>Cointelegraph</em></li>\n<li>[4] UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports — <em>The Block</em></li>\n<li>[5] North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ — <em>The Block</em></li>\n<li>[6] Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data — <em>The Block</em></li>\n<li>[7] US crypto regulation: The year in review and what’s at stake in 2027 — <em>Cointelegraph</em></li>\n<li>[8] The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1 — <em>Decrypt</em></li>\n<li>[9] Every AI Tool You Need in 2027 — <em>Decrypt</em></li>\n<li>[10] EU’s MiCA crypto register shows cracks 2 years after rollout — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "xrp",
+        "regulation",
+        "crypto",
+        "việt nam",
+        "defi"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1798392700/cryptohieuqua/posts/diem-tin-crypto-27122026-luc-0031-tong-hop-10-tin-nong-va-phan-tich-thi-truong.png",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1798392700/cryptohieuqua/posts/diem-tin-crypto-27122026-luc-0031-tong-hop-10-tin-nong-va-phan-tich-thi-truong.png",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-27122026-luc-0031-tong-hop-10-tin-nong-va-phan-tich-thi-truong",
+        "width": 1280,
+        "height": 720,
+        "format": "png",
+        "alt": "Điểm tin crypto 27/12/2026 lúc 00:31: Tổng hợp 10 tin nóng và phân tích thị trường"
+      },
+      "sourceUrl": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+      "sourceTitle": "Decrypt / Cointelegraph / The Block",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+          "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+          "source": "Decrypt"
+        },
+        {
+          "title": "The West is building walls. Build your plan B first",
+          "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+          "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+          "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+          "source": "The Block"
+        },
+        {
+          "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+          "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+          "source": "The Block"
+        },
+        {
+          "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+          "source": "The Block"
+        },
+        {
+          "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+          "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+          "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Every AI Tool You Need in 2027",
+          "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+          "source": "Decrypt"
+        },
+        {
+          "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+          "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-27T17:31:40.784Z",
+      "slug": "diem-tin-crypto-27122026-luc-0031-tong-hop-10-tin-nong-va-phan-tich-thi-truong"
+    },
+    {
       "id": "1798346152322",
       "title": "Điểm tin crypto 27/12/2026 lúc 11:35: An ninh mạng, quy định và bước ngoặt của XRP",
       "summary": "Ngày 27/12/2026, thị trường tiền mã hoá chịu áp lực mạnh từ các vụ tấn công mạng quy mô lớn, đồng thời các khung pháp lý ở Mỹ và EU tiếp tục thay đổi. Ripple giành được giấy phép ngân hàng, trong khi XRP trượt dưới 1 USD, tạo ra một chuỗi phản ứng lan tỏa tới nhà đầu tư Việt Nam.",
@@ -41980,9 +42061,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/383999/another-bitcoin-mining-firm-hashrate-hijacking-attacks",
-    "https://decrypt.co/383997/what-is-artex-ai-hacking-tool-us-spy-agency-breach",
-    "https://www.theblock.co/news/ecosystems/2026-11-25-bitcoin-miners-hit-hashrate-hijacking-attack-exploiting-unencrypted-connections-446723",
     "https://www.theblock.co/news/business/2026-11-25-fidelity-chainlink-etf-nasdaq-listing-446735",
     "https://decrypt.co/383994/nvidia-290-million-settle-crypto-mining-disclosure-lawsuit",
     "https://cointelegraph.com/news/ethereum-foundation-keccak-256-counter-quantum-ai-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -42479,10 +42557,12 @@
     "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
     "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
     "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
+    "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+    "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+    "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/markets/2026/09/17/boj-rate-hike|https://cointelegraph.com/news/us-sanctions-irans-bitbank-saying-it-processes-hormuz-safe-bitcoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/magazine/north-korea-drives-onchain-malware-surge-coinex-shuts-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/markets/2026-09-18-grayscales-zcash-etf-plans-3-for-1-split-233-million-inflow-surge-415520|https://www.coindesk.com/business/2026/09/18/crypto-tech-provider-haruko-hit-by-cyberattack-affecting-15-clients-some-funds-lost|https://cointelegraph.com/news/banks-double-eu-mica-crypto-register-esma?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/378681/coinbase-single-stock-perps-apple-tesla-nvidia|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/coinbase-files-to-bring-single-stock-perpetual-futures-to-us-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/09/17/we-have-lost-control-crypto-pioneer-warns-ai-could-trigger-systemic-banking-and-infrastructure-shocks|https://www.coindesk.com/tech/2026/09/19/ripple-says-asset-managers-are-preparing-for-xrp-ledger-s-next-payments-upgrade|https://decrypt.co/378674/solana-heartbeat-quickens-speed-upgrade",
@@ -42681,6 +42761,7 @@
     "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking|https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
     "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061|https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
     "https://decrypt.co/385526/every-ai-tool-you-need-2027|https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863|https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856|https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+    "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863|https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856|https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+    "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers|https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
