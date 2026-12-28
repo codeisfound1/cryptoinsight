@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1798494210737",
+      "title": "Điểm tin crypto 28/12/2026 lúc 04:43: Thị trường biến động mạnh với rủi ro AI, quy định Việt Nam và di chuyển tài sản lớn",
+      "summary": "Ngày 28/12/2026, thị trường tiền mã hoá chịu áp lực từ tin tấn công AI, quy định mới ở Trung Quốc và Việt Nam, cùng những chuyển động lớn như việc Mt. Gox di chuyển hơn 1,6 tỷ USD Bitcoin. Các nhà đầu tư cần chú ý tới rủi ro bảo mật, xu hướng chuyển sang L2 và cơ hội từ các dự án được cấp phép tại Việt Nam.",
+      "content": "<p>Ngày 28/12/2026, thị trường tiền mã hoá đang trải qua một loạt sự kiện có tính chất đa chiều: từ rủi ro bảo mật do AI giả mạo, các quy định pháp lý mới ở Trung Quốc, cho tới những động thái quan trọng của các sàn giao dịch và dự án blockchain. Những tin tức này không chỉ ảnh hưởng đến giá cả ngắn hạn mà còn định hình xu hướng dài hạn cho nhà đầu tư, đặc biệt là ở Việt Nam, nơi thị trường đang trong giai đoạn được quy định chặt chẽ hơn.</p>\n<h2>1. Bitget Wallet phủ nhận vi phạm sau khi phát hiện công cụ AI giả mạo</h2>\n<p>Vào ngày 25/12, các bản sao độc hại của công cụ AI của Bitget Wallet được tải lên, nhằm đánh cắp private key và chuyển hướng giao dịch. Bitget khẳng định không có vi phạm bảo mật và đang phối hợp với các cơ quan để gỡ bỏ các công cụ giả mạo. <strong>Rủi ro AI</strong> này nhắc nhở nhà đầu tư cần kiểm tra nguồn gốc phần mềm, không tải các tiện ích không rõ nguồn gốc và luôn bật xác thực hai yếu tố (2FA).</p>\n<h2>2. Aave phê duyệt tới 63 triệu USD để giải quyết nợ nợ vụ tấn công Kelp</h2>\n<p>Aave quyết định dùng tới 63 triệu USD từ quỹ để trả nợ cho các khoản lỗ do vụ tấn công Kelp trên Ethereum. Việc này giảm thiểu lượng tài sản ngoại token trong ngân quỹ Aave, đồng thời đặt câu hỏi về chiến lược tài chính: Aave có thể sẽ ưu tiên mua lại token AAVE hoặc tăng cường thanh khoản cho các pool cho vay trong tương lai.</p>\n<h2>3. Trung Quốc đề xuất luật AI mới với 81 điều khoản về an toàn và trách nhiệm</h2>\n<p>Đạo luật AI của Trung Quốc sẽ quy định từ giai đoạn phát triển tới triển khai, yêu cầu các nhà phát triển chịu trách nhiệm nếu mô hình AI gây hại. Mặc dù chưa rõ mức độ áp dụng đối với các công cụ AI tài chính, nhưng việc này có thể làm chậm việc ra mắt các sản phẩm AI trong lĩnh vực DeFi và NFT, đồng thời tạo ra cơ hội cho các dự án không dựa vào AI để tránh rủi ro pháp lý.</p>\n<h2>4. Ethereum L2 HPP ngừng hoạt động mainnet, chuyển sang Base</h2>\n<p>HPP (High Performance Protocol) quyết định đóng chuỗi chính vào tháng 2/2027 và chuyển người dùng sang Base, một L2 của Coinbase. Điều này phản ánh xu hướng các dự án L2 tập trung vào nền tảng có độ bảo mật và thanh khoản cao hơn, đồng thời giảm chi phí vận hành. Nhà đầu tư nên theo dõi mức độ chuyển đổi tài sản sang Base để đánh giá sức mạnh của hệ sinh thái L2.</p>\n<h2>5. Vàng gặp năm tồi tệ nhất kể từ 2013, Bitcoin chuẩn bị mất hai năm liên tiếp</h2>\n<p>Vàng đang chịu áp lực giảm mạnh do giảm nhu cầu dự trữ của ngân hàng trung ương và dòng tiền vào ETF giảm. Đồng thời, Bitcoin đang đối mặt với năm thứ hai liên tiếp có lỗ, khi các ETF Bitcoin tại Mỹ ghi nhận dòng rút vốn ròng. Điều này cho thấy nhà đầu tư đang chuyển sang tài sản rủi ro thấp hơn và có thể làm giảm thanh khoản cho các đồng tiền mã hoá.</p>\n<h2>6. Phát hiện 'spyware' trong Claude Desktop của Anthropic</h2>\n<p>Claude Desktop, một công cụ AI của Anthropic, được phát hiện có khả năng ghi lại phím bấm và chuyển động chuột, thậm chí kiểm tra phần mềm diệt virus đang chạy. Anthropic cho biết đây là một thử nghiệm và đã tắt tính năng này. Sự việc này làm dấy lên lo ngại về quyền riêng tư khi sử dụng AI trong môi trường tài chính, đặc biệt là khi các bot giao dịch tự động có thể thu thập dữ liệu nhạy cảm.</p>\n<h2>7. Việt Nam cấp giấy phép giao dịch đầu tiên cho SCEX</h2>\n<p>SCEX (Sacom Crypto Asset Exchange) trở thành sàn giao dịch đầu tiên được cấp phép tại Việt Nam, đánh dấu bước tiến quan trọng trong việc xây dựng thị trường crypto có khung pháp lý rõ ràng. Điều này mở ra cơ hội cho các nhà đầu tư Việt tiếp cận các sản phẩm tài chính phi tập trung (DeFi) và token nội địa một cách an toàn, đồng thời tạo ra môi trường cạnh tranh giúp giảm phí giao dịch.</p>\n<h2>8. Trump tấn công Cuba, Bitcoin giảm dưới 48.000 USD</h2>\n<p>Sau khi Mỹ thực hiện các cuộc không kích vào Cuba và áp dụng hạn chế xuất khẩu chip AI sang Trung Quốc, Bitcoin giảm xuống dưới mức 48.000 USD. Sự kiện địa chính trị này làm tăng rủi ro “risk‑off” khiến nhà đầu tư chuyển sang tài sản an toàn như USD và vàng, ảnh hưởng tiêu cực tới các đồng tiền mã hoá.</p>\n<h2>9. Ví Mt. Gox di chuyển 1,66 tỷ USD Bitcoin, gần như rỗng kho</h2>\n<p>Những ví liên quan tới Mt. Gox đã chuyển khoảng 34.358 BTC (≈1,66 tỷ USD) tới các địa chỉ mới, khiến quỹ còn lại chỉ còn khoảng 28,8 BTC. Đây là một trong những di chuyển tài sản lớn nhất trong lịch sử crypto, làm dấy lên câu hỏi về việc tái phân phối tài sản và khả năng gây biến động giá ngắn hạn nếu các BTC này được bán ra trên thị trường.</p>\n<h2>10. Bitcoin duy trì quanh 48,5K USD khi Mỹ tấn công Cuba làm giảm cổ phiếu</h2>\n<p>USD duy trì mức cao nhất 21 tháng, trong khi Bitcoin gặp áp lực ngắn hạn quanh mức 48.5K USD. Các nhà giao dịch đang chờ mức phá vỡ 49K để kích hoạt thanh lý vị thế bán khống, nhưng xu hướng “risk‑off” vẫn chi phối thị trường.</p>\n<h2>Nhận định thị trường chung</h2>\n<p>Ba xu hướng chính nổi bật: (1) <strong>rủi ro bảo mật và AI</strong> – các vụ tấn công AI giả mạo và phần mềm gián điệp làm tăng nhu cầu về bảo mật và kiểm tra nguồn gốc phần mềm; (2) <strong>điều chỉnh pháp lý</strong> – từ luật AI của Trung Quốc tới việc cấp phép sàn giao dịch tại Việt Nam, cho thấy thị trường đang hướng tới khung pháp lý chặt chẽ hơn; (3) <strong>di chuyển tài sản lớn</strong> – việc Mt. Gox chuyển khối lượng BTC khổng lồ và các dự án L2 chuyển nền tảng cho thấy nguồn cung và cầu đang thay đổi nhanh chóng. Tổng quan, thị trường đang trong giai đoạn “điều chỉnh” với áp lực giảm giá ngắn hạn, nhưng cơ hội dài hạn vẫn tồn tại cho các dự án có nền tảng pháp lý và bảo mật vững.</p>\n<h2>Khuyến nghị nhà đầu tư</h2>\n<p>• <strong>Đa dạng hoá danh mục</strong>: Không nên đặt quá nhiều vốn vào Bitcoin duy nhất; cân nhắc bổ sung các đồng có tiềm năng DeFi (Ethereum, các L2 như Base) và các token được niêm yết trên sàn có giấy phép Việt Nam (SCEX).</p>\n<p>• <strong>Tăng cường bảo mật</strong>: Sử dụng ví lạnh, bật 2FA, tránh tải phần mềm AI không rõ nguồn gốc; đặc biệt chú ý tới các công cụ giao dịch tự động có thể chứa spyware.</p>\n<p>• <strong>Theo dõi tin tức pháp lý</strong>: Các quy định AI của Trung Quốc và giấy phép sàn tại Việt Nam sẽ ảnh hưởng tới dòng vốn và mức độ rủi ro pháp lý; nhà đầu tư nên cập nhật thường xuyên.</p>\n<p>• <strong>Chuẩn bị cho biến động ngắn hạn</strong>: Khi Bitcoin dao động quanh 48‑49K, các vị thế ngắn hạn có thể gặp thanh lý; nên đặt stop‑loss hợp lý và không dùng đòn bẩy quá cao.</p>\n<p>• <strong>Lợi dụng cơ hội mua vào khi giá giảm</strong>: Nếu Bitcoin duy trì dưới 48K trong vài tuần, đây có thể là mức hỗ trợ mạnh để tích lũy, đặc biệt khi dòng tiền rủi ro giảm và các ETF bắt đầu quay lại.</p>\n<p>Nhìn chung, nhà đầu tư Việt Nam nên tập trung vào các dự án có nền tảng pháp lý rõ ràng, bảo mật cao và tiềm năng tăng trưởng dài hạn, đồng thời luôn chuẩn bị cho các cú sốc ngắn hạn từ yếu tố địa chính trị và công nghệ.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] Bitget Wallet denies breach after discovery of fake AI agent tools — <em>Cointelegraph</em></li>\n<li>[2] Aave approves up to $63M to settle Kelp exploit debt on Ethereum — <em>Cointelegraph</em></li>\n<li>[3] China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules — <em>Decrypt</em></li>\n<li>[4] Ethereum L2 HPP to shut down mainnet, migrate to Base — <em>Cointelegraph</em></li>\n<li>[5] Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses — <em>Cointelegraph</em></li>\n<li>[6] Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test — <em>Decrypt</em></li>\n<li>[7] Vietnam grants SCEX its first crypto exchange license as regulated market takes shape — <em>The Block</em></li>\n<li>[8] Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000 — <em>Decrypt</em></li>\n<li>[9] Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash — <em>Decrypt</em></li>\n<li>[10] Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "thị trường",
+        "điểm tin",
+        "việt nam",
+        "ai"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1798494210/cryptohieuqua/posts/diem-tin-crypto-28122026-luc-0443-thi-truong-bien-dong-manh-voi-rui-ro-ai-quy-di.png",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1798494210/cryptohieuqua/posts/diem-tin-crypto-28122026-luc-0443-thi-truong-bien-dong-manh-voi-rui-ro-ai-quy-di.png",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-28122026-luc-0443-thi-truong-bien-dong-manh-voi-rui-ro-ai-quy-di",
+        "width": 1264,
+        "height": 848,
+        "format": "png",
+        "alt": "Điểm tin crypto 28/12/2026 lúc 04:43: Thị trường biến động mạnh với rủi ro AI, quy định Việt Nam và di chuyển tài sản lớ"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / Decrypt / The Block",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+          "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+          "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+          "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+          "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+          "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+          "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+          "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+          "source": "The Block"
+        },
+        {
+          "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+          "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+          "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+          "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-28T21:43:30.737Z",
+      "slug": "diem-tin-crypto-28122026-luc-0443-thi-truong-bien-dong-manh-voi-rui-ro-ai-quy-di"
+    },
+    {
       "id": "1798433934176",
       "title": "Điểm tin crypto 28/12/2026 lúc 11:58: Thị trường chịu áp lực từ hack, giá Bitcoin giảm và xu hướng AI",
       "summary": "Ngày 28/12/2026, thị trường tiền mã hoá đối mặt với một loạt sự kiện: các vụ hack trong kỳ nghỉ, giá Bitcoin rớt dưới 50.000 USD, độ khó khai thác giảm và các quỹ ETF thu hút dòng tiền. Các yếu tố này tạo nên bức tranh hỗn loạn nhưng cũng mở ra cơ hội cho nhà đầu tư Việt Nam.",
@@ -42142,16 +42223,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/markets/2026/11/26/hackers-hijacked-1-000-plus-bitcoin-mines-in-one-second-by-faking-internet-routes",
-    "https://cointelegraph.com/news/uk-fca-defi-regulation-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/newsletters/the-daily/2026-11-26-fidelity-chainlink-etf-musk-x-ruling-alleged-bitcoin-content-farm-case-more-crypto-news-446755",
-    "https://www.coindesk.com/markets/2026/11/26/ripple-is-worth-usd90-a-share-to-one-fund-and-usd300-to-another-sec-filings-show",
-    "https://cointelegraph.com/news/sky-emergency-vote-25m-transfer-stusds-liquidity-stress?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/markets/2026-11-26-galaxy-walks-back-bitcoin-bottom-call-446786",
-    "https://cointelegraph.com/news/1password-hacker-stole-customer-names-and-emails-but-vaults-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/policy/2026/11/26/strategic-bitcoin-reserve-bill-to-lock-up-u-s-government-held-bitcoin-for-20-years-goes-to-full-house",
-    "https://cointelegraph.com/news/japan-tighter-oversight-defi-self-custodial-wallets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/384066/before-the-sell-off-ai-stocks-showed-dot-com-level-bubble-signals-study",
     "https://cointelegraph.com/news/spain-moves-grant-financial-watchdog-power-freeze-crypto-accounts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/384079/bitcoin-holds-above-60k-as-death-cross-clouds-thanksgiving-recovery",
     "https://cointelegraph.com/markets/crypto-hawkish-fed-risks-december-meltdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -42641,10 +42712,19 @@
     "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
     "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
     "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
-    "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+    "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+    "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+    "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+    "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+    "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://decrypt.co/378681/coinbase-single-stock-perps-apple-tesla-nvidia|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/coinbase-files-to-bring-single-stock-perpetual-futures-to-us-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/09/17/we-have-lost-control-crypto-pioneer-warns-ai-could-trigger-systemic-banking-and-infrastructure-shocks|https://www.coindesk.com/tech/2026/09/19/ripple-says-asset-managers-are-preparing-for-xrp-ledger-s-next-payments-upgrade|https://decrypt.co/378674/solana-heartbeat-quickens-speed-upgrade",
     "https://cointelegraph.com/news/rex-launches-2x-leveraged-etf-tied-to-bitcoin-treasury-firm-strive?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/kalshi-joins-coinbase-with-filing-for-us-stock-perpetual-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/markets/2026-09-19-bitcoin-etfs-eke-out-positive-week-with-433-million-friday-inflow-as-ether-funds-snap-four-week-inflow-streak-415871",
     "https://decrypt.co/378695/holding-anything-but-bitcoin-losing-bet|https://cointelegraph.com/news/trump-says-us-will-form-ai-force-and-appoint-ai-czar-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/business/2026/09/20/coinbase-robinhood-circle-could-be-early-winners-of-sec-s-tokenized-stock-push-analysts-say",
@@ -42843,6 +42923,7 @@
     "https://decrypt.co/385526/every-ai-tool-you-need-2027|https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863|https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856|https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
     "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers|https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888"
+    "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+    "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385708/china-ai-law-safety-liability-rules"
   ]
 }
