@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1798571748093",
+      "title": "Điểm tin crypto 29/12/2026 lúc 02:15: Tổng hợp các sự kiện trọng yếu và tác động thị trường",
+      "summary": "Ngày 29/12/2026, chuỗi tin tức từ Cointelegraph, The Block và Decrypt phản ánh áp lực lên Bitcoin do lãi trái phiếu Mỹ, quy định mới ở Mỹ và vụ hack sàn Brasil Bitcoin, đồng thời cho thấy xu hướng ổn định của stablecoin và chuyển dịch tài sản của các quỹ lớn. Những diễn biến này tạo ra cả rủi ro lẫn cơ hội cho nhà đầu tư Việt Nam.",
+      "content": "<p>Thị trường tiền mã hoá đang bước vào giai đoạn chuyển động mạnh mẽ khi các yếu tố vĩ mô, quy định pháp lý và sự cố an ninh đồng thời diễn ra. Những tin tức trong ngày 29/12/2026 không chỉ ảnh hưởng đến giá Bitcoin và Ethereum mà còn mở ra những xu hướng mới như stablecoin đang được các ngân hàng lớn quan tâm, và việc các quỹ đầu tư chuyển hướng sang mua lại cổ phiếu và staking. Bài phân tích dưới đây sẽ tổng hợp 10 tin tức quan trọng, giải thích các thuật ngữ kỹ thuật, và đưa ra nhận định cùng khuyến nghị cho nhà đầu tư Việt Nam.</p>\n<h2>1. Bitcoin đối mặt rủi ro giảm xuống mức $45,000 khi lợi suất trái phiếu kho bạc Mỹ tăng</h2>\n<p>Bitcoin (BTC) có thể trượt về mức $45,000 nếu lợi suất trái phiếu kho bạc Mỹ (US Treasury yields) tiếp tục tăng. Lãi suất trái phiếu tăng làm giảm sức hấp dẫn của tài sản không sinh lời như Bitcoin, vì nhà đầu tư chuyển sang tài sản có lợi suất ổn định hơn. Ngoài ra, bất ổn địa chính trị và lo ngại về chính sách tiền tệ của Fed cũng làm tăng áp lực bán.</p>\n<p><strong>Thuật ngữ:</strong> \"Lợi suất trái phiếu\" là tỷ lệ lợi nhuận mà nhà đầu tư nhận được khi nắm giữ trái phiếu tới ngày đáo hạn. Khi lợi suất tăng, giá trái phiếu giảm và ngược lại.</p>\n<h2>2. Thẩm phán Mỹ đình chỉ phê duyệt giao dịch tương lai perpetual cho cổ phiếu đơn lẻ của CFTC</h2>\n<p>Toà án đã ngừng việc Ủy ban Giao dịch Hàng hoá Tương lai (CFTC) phê duyệt các hợp đồng tương lai perpetual cho cổ phiếu đơn lẻ, cho rằng CFTC đã hành động trái pháp luật. Đây là một bước quan trọng trong việc kiểm soát sản phẩm phái sinh phức tạp, có thể gây rủi ro cao cho nhà đầu tư không chuyên.</p>\n<p><strong>Thuật ngữ:</strong> \"Perpetual futures\" là hợp đồng tương lai không có ngày đáo hạn, giá được điều chỉnh liên tục qua cơ chế funding rate để duy trì mức giá gần với giá giao ngay.</p>\n<h2>3. Hack quy mô $6,7 triệu tại sàn Brasil Bitcoin</h2>\n<p>Sàn giao dịch Brasil Bitcoin đã tạm ngừng hoạt động sau khi nghi ngờ bị tấn công mất khoảng $6,7 triệu. Sự cố xảy ra chỉ ba tuần sau khi sàn công bố báo cáo proof‑of‑reserves (bằng chứng dự trữ) lần đầu tiên theo lệnh tòa án, cho thấy dù có minh bạch nhưng rủi ro an ninh vẫn còn cao.</p>\n<p><strong>Thuật ngữ:</strong> \"Proof‑of‑reserves\" là chứng minh rằng sàn giao dịch giữ đủ tài sản thực tế để đáp ứng các khoản nợ của người dùng, thường được kiểm toán độc lập.</p>\n<h2>4. Stablecoin thay đổi cách Wall Street nhìn nhận blockchain – Lời phát biểu của đồng CEO Kraken</h2>\n<p>Theo lời đồng CEO Kraken, stablecoin đang khiến các ngân hàng lớn trên Wall Street xem xét lại chiến lược blockchain, chuyển từ việc chỉ sao chép công nghệ sang việc tích hợp stablecoin vào hạ tầng tài chính. Điều này mở ra cơ hội cho các dự án stablecoin tại Việt Nam, khi ngân hàng và fintech trong nước đang tìm kiếm giải pháp giảm chi phí chuyển tiền quốc tế.</p>\n<h2>5. Bitmine ngừng mua Ethereum sau 76 tuần, chuyển sang mua lại cổ phiếu và staking yield</h2>\n<p>Quỹ đầu tư Bitmine, do Tom Lee dẫn dắt, đã đạt giới hạn tự đặt 5% cho việc mua lại Ethereum (ETH) và quyết định ngừng chuỗi mua liên tục kéo dài 76 tuần. Thay vào đó, họ tập trung vào mua lại cổ phiếu (buybacks) và lợi suất từ staking – việc khóa ETH để nhận phần thưởng mạng.</p>\n<p><strong>Thuật ngữ:</strong> \"Staking yield\" là lợi nhuận thu được khi người nắm giữ token khóa chúng vào mạng lưới để hỗ trợ xác nhận giao dịch và nhận phần thưởng.</p>\n<h2>6. Initia đóng chuỗi blockchain sau ba vụ tấn công, di chuyển token sang Ethereum</h2>\n<p>Nhóm dự án Initia quyết định tắt blockchain riêng của mình sau ba vụ tấn công gây thiệt hại tổng cộng $6,8 triệu. Token của dự án sẽ được chuyển sang mạng Ethereum, một lựa chọn an toàn hơn nhờ tính bảo mật và cộng đồng phát triển mạnh.</p>\n<h2>7. Argentina loại trừ thanh toán bằng crypto cho chương trình nhập tịch</h2>\n<p>Chính phủ Argentina quyết định không chấp nhận tiền mã hoá để thanh toán phí nhập tịch, do nền kinh tế đang trong giai đoạn suy thoái và cần thu hút vốn ngoại bằng các kênh truyền thống. Điều này phản ánh xu hướng các quốc gia đang cân nhắc cẩn trọng việc tích hợp crypto vào các dịch vụ công.</p>\n<h2>8. Khảo sát của FCA cho thấy 1/8 người Anh sẵn sàng để AI tự động giao dịch</h2>\n<p>The Financial Conduct Authority (FCA) của Anh công bố khảo sát cho thấy 12,5% người dùng sẵn sàng để AI tự động thực hiện giao dịch mà không cần sự đồng ý trước. Tuy nhiên, đa số lo ngại về việc không có bảo vệ pháp lý khi xảy ra thua lỗ.</p>\n<h2>9. Anthropic thừa nhận phần mềm Claude Desktop có chức năng \"spyware\" trên điện thoại</h2>\n<p>Công ty AI Anthropic tiết lộ phần mềm Claude Desktop đã thu thập thông tin chi tiết từ máy tính và cả điện thoại thông minh của người dùng, bao gồm việc kiểm tra phần mềm diệt virus. Sự việc này làm dấy lên lo ngại về quyền riêng tư và bảo mật dữ liệu trong môi trường AI.</p>\n<h2>10. Metaplanet đầu tư vào fintech Nudge, dự án thẻ tín dụng trả Bitcoin</h2>\n<p>Metaplanet đã đầu tư vào công ty fintech Nhật Bản Nudge, với kế hoạch ra mắt thẻ tín dụng trả thưởng bằng Bitcoin và cho phép thanh toán bằng stablecoin JPYC (đồng yên ổn định). Đây là một ví dụ điển hình về việc tích hợp crypto vào dịch vụ tài chính tiêu dùng, mở ra tiềm năng cho các nhà cung cấp thẻ tại Việt Nam.</p>\n<h2>Nhận định thị trường chung</h2>\n<p>Những diễn biến trên cho thấy thị trường crypto đang chịu áp lực từ ba góc độ: (1) yếu tố vĩ mô – lãi suất Mỹ tăng làm giảm sức hấp dẫn của Bitcoin; (2) quy định pháp lý – các cơ quan như CFTC và FCA đang siết chặt kiểm soát sản phẩm phái sinh và AI giao dịch; (3) rủi ro an ninh – các vụ hack và lỗ hổng vẫn là mối đe dọa lớn. Đồng thời, xu hướng stablecoin được các tổ chức tài chính lớn quan tâm và việc các quỹ lớn chuyển sang staking và mua lại cổ phiếu cho thấy sự chuyển dịch từ chiến lược “buy‑and‑hold” sang “yield‑generation”.</p>\n<p>Đối với nhà đầu tư Việt Nam, các yếu tố này đồng nghĩa với việc cần cân nhắc lại tỷ lệ rủi ro – lợi nhuận, đặc biệt là khi đầu tư vào Bitcoin và các token DeFi có độ biến động cao.</p>\n<h2>Khuyến nghị nhà đầu tư</h2>\n<p>1. <strong>Giảm tỷ trọng Bitcoin</strong> nếu lợi suất trái phiếu Mỹ tiếp tục tăng; cân nhắc chuyển một phần sang các stablecoin chất lượng (USDT, USDC) hoặc các token có lợi suất staking (ETH, SOL).</p>\n<p>2. <strong>Ưu tiên các dự án có proof‑of‑reserves</strong> và kiểm toán độc lập để giảm rủi ro sàn giao dịch.</p>\n<p>3. <strong>Đa dạng hoá danh mục</strong> bằng cách bổ sung vào các token liên quan tới tài chính truyền thống như các token của nền tảng fintech đang phát triển thẻ trả Bitcoin.</p>\n<p>4. <strong>Theo dõi quy định</strong> của CFTC và FCA; tránh các sản phẩm phái sinh chưa được kiểm duyệt tại Việt Nam.</p>\n<p>5. <strong>Đầu tư vào công nghệ bảo mật</strong> – sử dụng ví lạnh (hardware wallet) và phần mềm bảo mật mạnh để bảo vệ tài sản trước các mối đe dọa AI và phần mềm gián điệp.</p>\n<p>6. <strong>Luôn cập nhật tin tức</strong> và phân tích sâu để phản ứng nhanh với các biến động thị trường.</p>\n<h2>Nguồn tin tham khảo</h2>\n<ol>\n<li>[1] Argentina rules out crypto payments for citizenship amid economic recession — <em>Cointelegraph</em></li>\n<li>[2] Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’ — <em>The Block</em></li>\n<li>[3] Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes — <em>Decrypt</em></li>\n<li>[4] Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack — <em>Cointelegraph</em></li>\n<li>[5] Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too — <em>Decrypt</em></li>\n<li>[6] Bitcoin faces $45K downside risk as US Treasury yields climb — <em>Cointelegraph</em></li>\n<li>[7] Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks — <em>Decrypt</em></li>\n<li>[8] Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum — <em>The Block</em></li>\n<li>[9] Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO — <em>Cointelegraph</em></li>\n<li>[10] Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "stablecoin",
+        "regulation",
+        "exchange",
+        "defi"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1798571747/cryptohieuqua/posts/diem-tin-crypto-29122026-luc-0215-tong-hop-cac-su-kien-trong-yeu-va-tac-dong-thi.png",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1798571747/cryptohieuqua/posts/diem-tin-crypto-29122026-luc-0215-tong-hop-cac-su-kien-trong-yeu-va-tac-dong-thi.png",
+        "publicId": "cryptohieuqua/posts/diem-tin-crypto-29122026-luc-0215-tong-hop-cac-su-kien-trong-yeu-va-tac-dong-thi",
+        "width": 1450,
+        "height": 967,
+        "format": "png",
+        "alt": "Điểm tin crypto 29/12/2026 lúc 02:15: Tổng hợp các sự kiện trọng yếu và tác động thị trường"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+          "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+          "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+          "source": "The Block"
+        },
+        {
+          "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
+          "url": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+          "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+          "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+          "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+          "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+          "source": "The Block"
+        },
+        {
+          "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+          "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+          "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-29T19:15:48.093Z",
+      "slug": "diem-tin-crypto-29122026-luc-0215-tong-hop-cac-su-kien-trong-yeu-va-tac-dong-thi"
+    },
+    {
       "id": "1798524366820",
       "title": "Điểm tin crypto 29/12/2026 lúc 13:06: Bảo mật, quy định và áp lực thị trường làm nền tảng biến động",
       "summary": "Ngày 29/12/2026, chuỗi tin tức tập trung vào vụ tấn công Coinbase, luật mới của Nga về khai thác bất hợp pháp và áp lực giảm giá Bitcoin. Các sự kiện này đồng thời phản ánh xu hướng tăng cường an ninh, quy định chặt chẽ và áp lực thanh khoản trên thị trường toàn cầu.",
@@ -42303,16 +42384,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/tech/2026/11/26/a-tiny-payment-can-expose-the-ip-address-behind-a-bitcoin-wallet-developer-finds",
-    "https://www.coindesk.com/markets/2026/11/26/bitcoin-s-dormant-supply-rises-a-behavior-seen-during-previous-bear-market-bottoming-phases",
-    "https://decrypt.co/384063/spain-lets-its-financial-intelligence-unit-freeze-crypto-accounts-without-a-court-order",
-    "https://cointelegraph.com/news/bis-chief-pablo-hernndez-de-cos-next-ecb-president?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/japans-crypto-security-group-taps-seal-to-speed-up-hack-response?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
-    "https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
-    "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
-    "https://www.theblock.co/news/regulation/2026-11-26-china-japan-south-korea-asean-digital-payments-447029",
     "https://www.theblock.co/newsletters/the-daily/2026-11-26-jpmorgan-bitcoin-capitulation-democrats-sec-crypto-plans-more-news-447025",
     "https://cointelegraph.com/news/ai-driving-flood-of-crypto-bug-reports-now-helping-sort-them?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/privacy-coins-kucoin-drop-monero-grayscale-zcash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -42802,10 +42873,19 @@
     "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
     "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption"
+    "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+    "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+    "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+    "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+    "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+    "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+    "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://cointelegraph.com/news/rex-launches-2x-leveraged-etf-tied-to-bitcoin-treasury-firm-strive?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/kalshi-joins-coinbase-with-filing-for-us-stock-perpetual-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/markets/2026-09-19-bitcoin-etfs-eke-out-positive-week-with-433-million-friday-inflow-as-ether-funds-snap-four-week-inflow-streak-415871",
     "https://decrypt.co/378695/holding-anything-but-bitcoin-losing-bet|https://cointelegraph.com/news/trump-says-us-will-form-ai-force-and-appoint-ai-czar-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/business/2026/09/20/coinbase-robinhood-circle-could-be-early-winners-of-sec-s-tokenized-stock-push-analysts-say",
     "https://cointelegraph.com/news/north-korean-fake-recruiters-infect-30k-devices-steal-107m-in-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/magazine/who-needs-clarity-anyway-arb-could-see-70x-increase-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/defi/2026-09-20-zetachain-votes-to-shut-down-layer-1-network-and-move-zeta-to-solana-415878",
     "https://cointelegraph.com/news/circle-launches-bitcoin-backed-usdc-borrowing-for-institutional-clients?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/378745/sony-dont-own-games-you-bought-crypto-fix-that|https://cointelegraph.com/markets/bitcoin-price-86k-analysis-sees-crypto-new-bull-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -43004,6 +43084,7 @@
     "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers|https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
     "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385708/china-ai-law-safety-liability-rules",
-    "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944|https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944|https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004|https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade"
   ]
 }
